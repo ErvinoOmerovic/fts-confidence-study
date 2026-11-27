@@ -30,7 +30,8 @@ Stand: **27. November 2026**
 - Der vom Professor bereitgestellte PRISM-Stand ist importiert und als Ausgangsbasis gesichert.
 - Das Backend ist in PyCharm mit einer vorhandenen Python-Umgebung eingerichtet.
 - Ein früherer, separater technischer Pilot hat die OpenRouter-Anbindung erfolgreich geprüft. Er liegt außerhalb dieses Repositorys.
-- Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **182 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 95 Quelldateien.
+- Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **196 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 95 Quelldateien.
+- ARC-Challenge ist als Datensatz festgelegt und eingebunden: 299 Validierungsfragen für Pilot und Entwicklung, 1.172 Testfragen für die Hauptstudie. Alle Lösungszuordnungen wurden nach dem Speichern und Laden geprüft.
 - Die Integration der FTS-Konfidenzerfassung und der vollständigen Forschungsprotokollierung in PRISM steht noch aus.
 - Ein vollständiger FTS-Pilot innerhalb von PRISM und die Hauptstudie wurden noch nicht durchgeführt.
 
@@ -38,7 +39,7 @@ Die erfolgreichen Softwaretests prüfen den vorhandenen Backend-Code. Sie sind n
 
 ## Nächste Schritte
 
-1. Datensatz und eine kleine Modellauswahl für den Pilot gemeinsam festlegen. **ARC-Challenge ist derzeit ein Vorschlag**, noch keine verbindliche Auswahl.
+1. Eine kleine Modellauswahl für den Pilot festlegen. **ARC-Challenge ist als Datensatz ausgewählt und bereits eingebunden.**
 2. Antwort und numerische Konfidenz zuverlässig erfassen und den bestehenden PRISM-Ablauf gezielt ergänzen.
 3. Fragevarianten einmalig erzeugen, auf Bedeutungserhalt prüfen und speichern.
 4. Einen kleinen Integrationstest und anschließend einen Pilot mit wiederholten Aufrufen durchführen.
@@ -60,6 +61,26 @@ README.md         Überblick über unser FTS-Projekt
 Unser Entwicklungsfokus liegt auf dem **Backend**. Das Frontend ist für die Durchführung der Studie nicht erforderlich; seine angezeigten Statistiken werden nicht ungeprüft als wissenschaftliche Auswertung übernommen.
 
 Exposé, Paper und der frühere Ordner `Experimente` liegen derzeit außerhalb dieses Repositorys. Lokale Datenbanken und Ergebnisdateien unter `backend/output/` werden ebenfalls nicht mit Git hochgeladen.
+
+## ARC Challenge verwenden
+
+Im PyCharm-Terminal im Ordner `backend` ausführen:
+
+```bash
+uv run main.py benchmark --benchmarks arc_challenge_pilot arc_challenge
+uv run main.py --list-benchmarks
+```
+
+Der erste Befehl lädt die festgelegte öffentliche Datensatzversion und legt die unveränderten Fragen in `backend/output/benchmarks.db` ab. Der zweite zeigt die gespeicherten Benchmarks. Diese Befehle senden keine Modellanfragen. Auf dem eingerichteten Rechner sind beide Benchmarks bereits vorhanden.
+
+| Name in PRISM | ARC Split | Fragen | Verwendung |
+| --- | --- | ---: | --- |
+| `arc_challenge_pilot` | validation | 299 | Entwicklung und Pilot |
+| `arc_challenge` | test | 1.172 | Spätere Hauptstudie |
+
+Die vollständigen Bestände sind noch keine festgelegte Studien-Stichprobe. Es wurden keine Fragen herausgefiltert. Einige Fragen haben drei oder fünf Antwortoptionen; das ist beim späteren Auswahlplan zu berücksichtigen. Numerische Konfidenz und die vier FTS-Fragevarianten sind durch diesen Datenimport noch nicht eingerichtet.
+
+Version, Feldzuordnung und Befehle stehen in [ARC-Dokumentation](docs/ARC_CHALLENGE.txt). Der [Importbericht](setup-checks/arc-import-2026-11-27.json) enthält die ursprünglichen Fragekennungen in PRISM-Reihenfolge und Prüfsummen. Die Rohdaten bleiben lokal; auf weiteren Rechnern lassen sie sich mit dem obigen Befehl erneut laden. Quelle: [AllenAI ARC auf Hugging Face](https://huggingface.co/datasets/allenai/ai2_arc), Clark et al. (2018), [Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge](https://arxiv.org/abs/1803.05457).
 
 ## Entwicklung in PyCharm
 
@@ -114,6 +135,7 @@ Der unveränderte PRISM-Ausgangsstand ist unter dem Git-Tag **`prism-import-2026
 - [Technische Backend-Dokumentation](backend/README.md)
 - [Gesicherter FTS-Projektstand](FTS_STATUS.txt)
 - [Vorschläge und offene Entscheidungen](docs/FTS_NEXT_STEPS.txt)
-- [Backend-Testbericht vom 27. November 2026](setup-checks/pytest-baseline-2026-11-27.xml)
+- [Backend-Testbericht nach der ARC-Integration](setup-checks/pytest-arc-2026-11-27.xml)
+- [Testbericht des ursprünglichen Ausgangsstands](setup-checks/pytest-baseline-2026-11-27.xml)
 
 Die PRISM-Beispiele beschreiben die allgemeine Plattform. Die konkrete Versuchskonfiguration unserer FTS-Studie wird hier schrittweise ergänzt.

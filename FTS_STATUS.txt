@@ -54,3 +54,19 @@ Repository-Updates bei Bedarf statt nach einem festen Zeitplan.
 
 Naechste Entscheidungen und begruendete Vorschlaege stehen in
 docs/FTS_NEXT_STEPS.txt. Diese Vorschlaege sind noch keine Studienfestlegung.
+
+ARC-INTEGRATION AM 27. NOVEMBER 2026
+ARC-Challenge wurde von der Gruppe als Datensatz festgelegt.
+Die bestehenden Datenkonverter unterstuetzen jetzt verschachtelte Optionsfelder
+und explizite Antwortlabels. Kein separates Versuchsframework hinzugefuegt.
+arc_challenge_pilot: validation, 299 Fragen.
+arc_challenge: test, 1.172 Fragen.
+Beide vollstaendig und unveraendert in backend/output/benchmarks.db gespeichert.
+Alle 1.471 Frage-/Options-/Loesungszuordnungen nach DB-Roundtrip verifiziert.
+Revision: 210d026faf9955653af8916fad021475a3f00453.
+Quell-IDs in Reihenfolge und Pruefsummen im versionierten ARC-Importbericht.
+196 Backend-Tests bestanden; Ruff und Mypy erfolgreich.
+Die oben aufgefuehrten 182 Tests beziehen sich auf den Ausgangsstand.
+Neue Berichte: setup-checks/pytest-arc-2026-11-27.xml und
+setup-checks/arc-import-2026-11-27.json.
+Keine Modellanfragen. Noch keine Konfidenzerfassung oder FTS-Varianten erzeugt.

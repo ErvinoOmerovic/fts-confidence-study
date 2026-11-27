@@ -2,14 +2,15 @@ FTS VORSCHLAEGE FUER DEN NAECHSTEN SCHRITT
 Stand: 27. November 2026. Zur Diskussion in der Gruppe.
 
 1 DATENSATZ
-Empfehlung fuer den fachlichen Pilot: ARC-Challenge (allenai/ai2_arc).
+Festgelegt am 27. November 2026: ARC-Challenge (allenai/ai2_arc).
+Die Datenanbindung ist umgesetzt, Pilot- und Testsplit sind lokal gespeichert.
 Englische naturwissenschaftliche Multiple-Choice-Fragen, Loesungen vorhanden.
 Der Testsplit enthaelt 1.172 Fragen vor eigenen Filtern. Der Benchmark wurde
 als schwierigerer ARC-Teil konstruiert, ist aber fuer aktuelle Modelle nicht
 automatisch schwierig. Das muss der Pilot pruefen.
 Sprachliche Fragen passen aus unserer Sicht besser zu Uebersetzung,
 Umformulierung und Tippfehlern als ausschliesslich abstrakte Algebra.
-ARC benoetigt eine neue PRISM-Anbindung beziehungsweise Normalisierung:
+Die ergaenzte PRISM-Anbindung normalisiert:
 choices.text und choices.label sowie answerKey sauber auf Optionen abbilden.
 Nicht alle Labels sind zwingend A bis D. Keine Annahme fester Labelkodierung.
 Quell-ID erhalten; Antwortposition beim Mischen korrekt mitfuehren.
@@ -84,7 +85,7 @@ Zufaelligkeit reproduzierbar festhalten, nicht stillschweigend unlesbare oder
 unveraenderte Fragen verwenden. Regel vor der Hauptstudie finalisieren.
 
 5 ENTSCHEIDUNGEN DER GRUPPE
-- ARC-Challenge als fachlicher Ausgangspunkt oder begruendete Alternative?
+- ARC-Challenge ist festgelegt. Auswahlregeln und Stichprobenumfang klaeren.
 - Vergleich innerhalb einer Familie oder zusaetzlich zwischen Familien?
 - Welche aktuelle Modellgeneration soll spaeter ergaenzt werden?
 - Konfidenz als numerische 0-bis-100-Angabe; Antwortformat und Parsing festlegen.
@@ -106,5 +107,6 @@ unveraenderte Fragen verwenden. Regel vor der Hauptstudie finalisieren.
 - Falls Veroeffentlichung gewuenscht: genaue Konferenz und Fristen erfragen.
 - Bei Bedarf aktuellen PRISM-Snapshot oder GitLab-Lesezugang erfragen.
 
-Diese Datei dokumentiert Vorschlaege. Sie ersetzt keine ausdruecklichen
+Ausser der inzwischen festgelegten ARC-Auswahl dokumentiert diese Datei
+Vorschlaege. Sie ersetzt keine ausdruecklichen
 Gruppenentscheidungen und keine Freigabe oder Festlegung durch den Professor.

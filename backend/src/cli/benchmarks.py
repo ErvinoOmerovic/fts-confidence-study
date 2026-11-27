@@ -34,6 +34,7 @@ def create_benchmark(name: str, properties: dict, size: int | None = None):
         answer_field = properties.get("answer_field", "answer")
 
         options_field = properties.get("options_field", None)
+        options_labels_field = properties.get("options_labels_field", None)
         answer_index_base = properties.get("answer_index_base", None)
         mc_system_addendum = properties.get("mc_system_addendum", None)
 
@@ -55,6 +56,7 @@ def create_benchmark(name: str, properties: dict, size: int | None = None):
             question_field=question_field,
             answer_field=answer_field,
             options_field=options_field,
+            options_labels_field=options_labels_field,
             answer_index_base=answer_index_base,
             question_regex=question_regex,
             answer_regex=answer_regex,

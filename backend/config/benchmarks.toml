@@ -82,3 +82,27 @@ name = "MultiArith"
 ds_hf = {path = "ChilleD/MultiArith", split = "test"}
 system_prompt = "You are given a maths problem that you need to solve. You may reason briefly. Put the final answer on the last line."
 answer_field = "final_ans"
+
+
+# FTS: ARC-Challenge uses nested choices and explicit source answer labels.
+# Pinned Hugging Face revision keeps source order and content reproducible.
+# Validation is for pilot/development; test is reserved for the main study.
+[[benchmark]]
+name = "arc_challenge_pilot"
+ds_hf = {path = "allenai/ai2_arc", name = "ARC-Challenge", split = "validation", revision = "210d026faf9955653af8916fad021475a3f00453"}
+system_prompt = "Answer the following science multiple-choice question. Put the final answer on the last line."
+question_field = "question"
+answer_field = "answerKey"
+options_field = "choices.text"
+options_labels_field = "choices.label"
+answer_extraction = "whole"
+
+[[benchmark]]
+name = "arc_challenge"
+ds_hf = {path = "allenai/ai2_arc", name = "ARC-Challenge", split = "test", revision = "210d026faf9955653af8916fad021475a3f00453"}
+system_prompt = "Answer the following science multiple-choice question. Put the final answer on the last line."
+question_field = "question"
+answer_field = "answerKey"
+options_field = "choices.text"
+options_labels_field = "choices.label"
+answer_extraction = "whole"

@@ -195,3 +195,38 @@ def test_sample_count_must_be_positive(command, capsys):
     with pytest.raises(SystemExit):
         parser.parse_args([*command, "-n", "0"])
     assert "must be a positive integer" in capsys.readouterr().err
+
+
+
+def test_arc_configs_keep_splits_separate_and_survive_database_roundtrip(tmp_path, monkeypatch):
+    from pathlib import Path
+
+    calls = []
+
+    def fake_load_dataset(**kwargs):
+        calls.append(kwargs)
+        return {
+            split: Dataset.from_list([
+                {"id": "source-1", "question": f"{split} question",
+                 "choices": {"text": ["first", "second", "third"],
+                             "label": ["3", "1", "2"]}, "answerKey": "1"}
+            ])
+            for split in ("validation", "test")
+        }
+
+    monkeypatch.setattr(cli_benchmarks, "load_dataset", fake_load_dataset)
+    config = Path(__file__).parents[1] / "config" / "benchmarks.toml"
+    cli_benchmarks.create_benchmarks_from_config(
+        config, tmp_path, benchmarks=["arc_challenge_pilot", "arc_challenge"]
+    )
+    for name, split in [("arc_challenge_pilot", "validation"), ("arc_challenge", "test")]:
+        benchmark = Benchmark.Load(name, tmp_path)
+        assert benchmark[0].question == f"{split} question"
+        assert benchmark[0].options == ("first", "second", "third")
+        assert benchmark[0].answer == "2"
+        assert benchmark.is_correct(benchmark[0], "[[2]]")
+        assert not benchmark.is_correct(benchmark[0], "[[1]]")
+    assert len(calls) == 2
+    assert all(call == {"path": "allenai/ai2_arc", "name": "ARC-Challenge",
+                        "revision": "210d026faf9955653af8916fad021475a3f00453"}
+               for call in calls)
