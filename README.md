@@ -1,68 +1,119 @@
-# PRISM
+# FTS – Antwortgenauigkeit und Konfidenz von Sprachmodellen
 
-**PRISM – Performance Robustness Insights through Systematic Modulation**
+Dieses Repository enthält unser FTS-Forschungsprojekt. Wir untersuchen, wie sich sprachliche Veränderungen einer Frage auf die **Antwortgenauigkeit** und die **vom Modell selbst angegebene numerische Konfidenz** auswirken. Mit Konfidenz meinen wir die Sicherheit, die das Modell für seine eigene Antwort auf einer Skala von 0 bis 100 angibt.
 
-PRISM is a research project for evaluating how robust large language models remain when exposed to context factors that are often treated as irrelevant, such as language, position, formatting, or emotional framing. The project focuses on making hidden performance degradation visible even when headline benchmark scores look strong.
+Als technische Grundlage verwenden und erweitern wir **PRISM** (*Performance Robustness Insights through Systematic Modulation*). PRISM ist ein eigenständiges Framework des betreuenden Forschungsteams. Dieses Repository dokumentiert unsere darauf aufbauende FTS-Studie und die dafür nötigen Ergänzungen.
 
-## Quick Start
+## Forschungsfrage
 
-### Backend
+Verändern Übersetzungen, Umformulierungen und Tippfehler die Antwortgenauigkeit und die selbst angegebene Konfidenz eines Sprachmodells, obwohl die Frage inhaltlich gleich bleibt? Wir möchten insbesondere prüfen, ob Veränderungen der Konfidenz mit Veränderungen der tatsächlichen Genauigkeit zusammenpassen.
+
+## Geplante Versuchsbedingungen
+
+Dieselben Ursprungsfragen sollen in vier Varianten untersucht werden:
+
+| Bedingung | Geplante Veränderung |
+| --- | --- |
+| Englisches Original | Unveränderte Ausgangsfrage mit Antwortoptionen |
+| Deutsche Übersetzung | Frage und Antwortoptionen auf Deutsch, bei gleicher Bedeutung |
+| Englische Umformulierung | Anders formulierter englischer Fragetext mit gleicher Bedeutung |
+| Tippfehler | Zeichenfehler im Fragetext, bei erhaltener Bedeutung und Lesbarkeit |
+
+Die englische Systemanweisung bleibt über die Sprachvarianten hinweg gleich. Antwortoptionen und ihre Zuordnung werden innerhalb eines Vergleichs konsistent gehalten. Veränderte Fragen werden vor den Experimenten geprüft, gespeichert und anschließend wiederverwendet. Jeder Modellaufruf erfolgt mit frischem Gesprächskontext.
+
+Zusätzlich ist ein Vergleich **mit und ohne Konfidenzanforderung** vorgesehen, um zu prüfen, ob bereits die Aufforderung zur Sicherheitsangabe das Antwortverhalten verändert. Der Umfang dieser Kontrolle und die endgültigen Regeln für die Veränderungen sind noch festzulegen.
+
+## Aktueller Stand
+
+Stand: **27. November 2026**
+
+- Der vom Professor bereitgestellte PRISM-Stand ist importiert und als Ausgangsbasis gesichert.
+- Das Backend ist in PyCharm mit einer vorhandenen Python-Umgebung eingerichtet.
+- Ein früherer, separater technischer Pilot hat die OpenRouter-Anbindung erfolgreich geprüft. Er liegt außerhalb dieses Repositorys.
+- Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **182 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 95 Quelldateien.
+- Die Integration der FTS-Konfidenzerfassung und der vollständigen Forschungsprotokollierung in PRISM steht noch aus.
+- Ein vollständiger FTS-Pilot innerhalb von PRISM und die Hauptstudie wurden noch nicht durchgeführt.
+
+Die erfolgreichen Softwaretests prüfen den vorhandenen Backend-Code. Sie sind noch kein Nachweis für die wissenschaftliche Gültigkeit unserer geplanten Studie. Eine bestehende Warnung betrifft die Starlette/httpx-TestClient-Kompatibilität.
+
+## Nächste Schritte
+
+1. Datensatz und eine kleine Modellauswahl für den Pilot gemeinsam festlegen. **ARC-Challenge ist derzeit ein Vorschlag**, noch keine verbindliche Auswahl.
+2. Antwort und numerische Konfidenz zuverlässig erfassen und den bestehenden PRISM-Ablauf gezielt ergänzen.
+3. Fragevarianten einmalig erzeugen, auf Bedeutungserhalt prüfen und speichern.
+4. Einen kleinen Integrationstest und anschließend einen Pilot mit wiederholten Aufrufen durchführen.
+5. Anhand von Durchführbarkeit, Antwortstreuung und tatsächlichen Kosten die Hauptstudie planen und offene methodische Fragen klären.
+
+Datensatz, Modellkennungen, Stichprobenumfang, Generationseinstellungen und Ausschlussregeln werden vor der Hauptstudie dokumentiert. Die bisherigen Vorschläge sind in [Nächste Schritte und offene Entscheidungen](docs/FTS_NEXT_STEPS.txt) zusammengefasst.
+
+## Projektstruktur
+
+```text
+backend/          PRISM-Backend und Ansatzpunkt für die FTS-Erweiterungen
+frontend/         Mitgeliefertes PRISM-Frontend
+docs/             Projektdokumentation und ursprüngliche PRISM-README
+setup-checks/     Berichte zur technischen Einrichtung und Prüfung
+FTS_STATUS.txt    Dokumentierter Ausgangsstand und Prüfergebnisse
+README.md         Überblick über unser FTS-Projekt
+```
+
+Unser Entwicklungsfokus liegt auf dem **Backend**. Das Frontend ist für die Durchführung der Studie nicht erforderlich; seine angezeigten Statistiken werden nicht ungeprüft als wissenschaftliche Auswertung übernommen.
+
+Exposé, Paper und der frühere Ordner `Experimente` liegen derzeit außerhalb dieses Repositorys. Lokale Datenbanken und Ergebnisdateien unter `backend/output/` werden ebenfalls nicht mit Git hochgeladen.
+
+## Entwicklung in PyCharm
+
+### Bestehendes Projekt weiterverwenden
+
+In PyCharm den Ordner `backend` öffnen und als Python-Interpreter **`backend/.venv/bin/python`** auswählen. Wenn diese Umgebung bereits funktioniert, wird sie weiterverwendet.
+
+### Einrichtung auf einem weiteren Rechner
+
+Voraussetzungen sind Git, PyCharm, `uv` und Python 3.12 für die bisher geprüfte Umgebung. Nach dem Klonen dieses privaten Repositorys im Projektordner ausführen:
 
 ```bash
 cd backend
-uv sync
-```
-Generate benchmark assets if needed:
-```bash
-cd backend
-uv run main.py benchmark --benchmarks gsm8k
+uv sync --locked
 ```
 
-Run an evaluation:
-```bash
-cd backend
-uv run main.py evaluate \
-  --provider ollama \
-  --models smollm2:1.7b \
-  --benchmarks gsm8k \
-  --modulations plain de \
-  -n 10
-```
+Anschließend in PyCharm die dadurch eingerichtete Umgebung unter `backend/.venv/bin/python` auswählen. Die Datei `uv.lock` hält die verwendeten Abhängigkeitsversionen fest.
 
-Run the backend API:
-```bash
-cd backend
-uv run main.py server --reload
-```
+### Lokale Zugangsdaten
 
-Prerequisites:
-- Python 3.12, which is required by the backend code
-- Provider/model definitions in `backend/config/models.toml`
-- For Ollama or LM Studio: for running LLMs locally
-- For OpenRouter: `OPENROUTER_API_KEY` set if used in config
+Für OpenRouter wird der API-Key ausschließlich lokal als Umgebungsvariable `OPENROUTER_API_KEY` oder in `backend/.env` hinterlegt. Die Datei ist durch `.gitignore` ausgeschlossen. Zugangsdaten gehören weder in Quellcode noch in Prompts, Ergebnisdateien, Screenshots oder Git-Commits.
 
-### Frontend
+### Vorhandene Backend-Prüfungen
+
+Im Ordner `backend` ausführen:
 
 ```bash
-cd frontend
-npm install
-npm run dev
+uv run pytest
+uv run ruff check
+uv run mypy src tests
 ```
 
-This starts the development server on `http://localhost:5173`.
+Das sind Softwareprüfungen und keine Anleitung zum Start der FTS-Experimente. Eine konkrete Anleitung zur Reproduktion der FTS-Läufe wird ergänzt, sobald die dafür nötigen Erweiterungen und Einstellungen feststehen.
 
-### Docker
+## Nachvollziehbarkeit der Experimente
 
-Run the frontend and backend API together:
+Für jeden späteren Versuch sollen mindestens folgende Angaben gespeichert werden:
 
-```bash
-docker compose up --build
-```
+- Ursprungsfrage, Variantenkennung, Antwortoptionen und richtige Lösung;
+- vollständige System- und Benutzerprompts sowie die rohe Modellantwort;
+- extrahierte Antwort, numerische Konfidenz und Ergebnis der Korrektheitsprüfung;
+- Modellkennung, verfügbarer Provider, Einstellungen, Wiederholung und Zeitstempel;
+- Tokenverbrauch, verfügbare Kostenangaben und aufgetretene Fehler.
 
-The frontend is built and served at `http://localhost:5173`.
-The FastAPI backend is available at `http://localhost:8000`
+Fehlende oder ungültige Konfidenzwerte sowie technische Fehler werden gesondert ausgewiesen. Die Archivierung der Forschungsdaten ist noch festzulegen; ein Git-Commit sichert derzeit **nicht** die ausgeschlossenen lokalen Ergebnisdateien.
 
-The backend creates `backend/output/results.db` with the required schema on
-startup when it does not exist yet. The backend container sets a minimal
-`NO_PROXY` value because some Docker
-runtimes inject unbracketed IPv6 entries that `httpx` cannot parse.
+## Technische Grundlage und weitere Dokumentation
+
+Der unveränderte PRISM-Ausgangsstand ist unter dem Git-Tag **`prism-import-2026-11-27`** erhalten. Er stammt aus dem bereitgestellten ZIP-Archiv; eine ursprüngliche Git-Historie war darin nicht enthalten. Die bisherige Haupt-README wurde unverändert separat aufbewahrt.
+
+- [Ursprüngliche PRISM-README](docs/PRISM_README.md) mit den allgemeinen Backend-, Frontend- und Docker-Beispielen
+- [Technische Backend-Dokumentation](backend/README.md)
+- [Gesicherter FTS-Projektstand](FTS_STATUS.txt)
+- [Vorschläge und offene Entscheidungen](docs/FTS_NEXT_STEPS.txt)
+- [Backend-Testbericht vom 27. November 2026](setup-checks/pytest-baseline-2026-11-27.xml)
+
+Die PRISM-Beispiele beschreiben die allgemeine Plattform. Die konkrete Versuchskonfiguration unserer FTS-Studie wird hier schrittweise ergänzt.
