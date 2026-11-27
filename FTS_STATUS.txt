@@ -70,3 +70,21 @@ Die oben aufgefuehrten 182 Tests beziehen sich auf den Ausgangsstand.
 Neue Berichte: setup-checks/pytest-arc-2026-11-27.xml und
 setup-checks/arc-import-2026-11-27.json.
 Keine Modellanfragen. Noch keine Konfidenzerfassung oder FTS-Varianten erzeugt.
+
+PILOT-VORBEREITUNG AM 27. NOVEMBER 2026
+Die vorgeschlagenen beiden Qwen-Modelle und die vier Fragebedingungen wurden
+als Basis fuer die Vorbereitung akzeptiert. Noch keine Live-Ausfuehrung.
+Fuenf gespeicherte Fragegruppen aus ARC validation: Indizes 0, 1, 3, 4, 5.
+Varianten vom Assistenten vorbereitet; unabhaengige menschliche Pruefung offen.
+Geplanter Umfang: 120 Konfidenzanfragen und 30 Original-Kontrollen.
+Separate Einstellungen: backend/config/fts_pilot.toml.
+Separate Daten: backend/data/fts_pilot/questions.json.
+Kleines Pilotmodul nutzt PRISM-Samples, Antwortvergleich und Provider-Clients.
+Vorbereitung und Standardmodus senden keine Modellanfragen.
+Pruefunterlagen: docs/pilot-review/ mit Word-Datei, Plan und Pruefanleitung.
+222 Tests bestanden; Ruff erfolgreich; Mypy ohne Fehler in 97 Quelldateien.
+Testbericht: setup-checks/pytest-pilot-preparation-2026-11-27.xml.
+Transport des Pilots: Zeitlimit 60 Sekunden, SDK-Wiederholungen 0.
+API-Response-Metadaten werden im bestehenden nicht gestreamten Client erhalten.
+Die generische PRISM-Datenbank und das Frontend erfassen damit weiterhin
+nicht automatisch die zusaetzlichen Konfidenzfelder des separaten Pilots.

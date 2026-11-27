@@ -14,6 +14,8 @@ class ProviderConfig:
     headers: dict[str, str] = field(default_factory=dict)
     request_body: dict[str, Any] = field(default_factory=dict)
     pull: bool = False
+    timeout: float | None = None
+    max_retries: int | None = None
 
 
 @dataclass(frozen=True)
@@ -68,6 +70,8 @@ def load_model_registry(path: str | Path) -> ModelRegistry:
             headers=dict(spec.get("headers", {})),
             request_body=dict(spec.get("request_body", {})),
             pull=bool(spec.get("pull", False)),
+            timeout=spec.get("timeout"),
+            max_retries=spec.get("max_retries"),
         )
         for name, spec in providers_raw.items()
     }
@@ -111,4 +115,8 @@ def ensure_provider_kwargs(provider: ProviderConfig) -> dict[str, Any]:
         out["api_key_env"] = provider.api_key_env
     if provider.headers:
         out["default_headers"] = provider.headers
+    if provider.timeout is not None:
+        out["timeout"] = provider.timeout
+    if provider.max_retries is not None:
+        out["max_retries"] = provider.max_retries
     return out

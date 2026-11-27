@@ -30,9 +30,9 @@ Stand: **27. November 2026**
 - Der vom Professor bereitgestellte PRISM-Stand ist importiert und als Ausgangsbasis gesichert.
 - Das Backend ist in PyCharm mit einer vorhandenen Python-Umgebung eingerichtet.
 - Ein früherer, separater technischer Pilot hat die OpenRouter-Anbindung erfolgreich geprüft. Er liegt außerhalb dieses Repositorys.
-- Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **196 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 95 Quelldateien.
+- Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **222 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 95 Quelldateien.
 - ARC-Challenge ist als Datensatz festgelegt und eingebunden: 299 Validierungsfragen für Pilot und Entwicklung, 1.172 Testfragen für die Hauptstudie. Alle Lösungszuordnungen wurden nach dem Speichern und Laden geprüft.
-- Die Integration der FTS-Konfidenzerfassung und der vollständigen Forschungsprotokollierung in PRISM steht noch aus.
+- Ein kleiner FTS-Pilot ist vorbereitet: fünf Fragegruppen, vier Varianten, zwei Modelle und drei Wiederholungen. Konfidenzerfassung und Protokollierung sind mit simulierten Antworten getestet. Die echte OpenRouter-Ausführung dieses Ablaufs ist noch nicht geprüft.
 - Ein vollständiger FTS-Pilot innerhalb von PRISM und die Hauptstudie wurden noch nicht durchgeführt.
 
 Die erfolgreichen Softwaretests prüfen den vorhandenen Backend-Code. Sie sind noch kein Nachweis für die wissenschaftliche Gültigkeit unserer geplanten Studie. Eine bestehende Warnung betrifft die Starlette/httpx-TestClient-Kompatibilität.
@@ -40,8 +40,8 @@ Die erfolgreichen Softwaretests prüfen den vorhandenen Backend-Code. Sie sind n
 ## Nächste Schritte
 
 1. Eine kleine Modellauswahl für den Pilot festlegen. **ARC-Challenge ist als Datensatz ausgewählt und bereits eingebunden.**
-2. Antwort und numerische Konfidenz zuverlässig erfassen und den bestehenden PRISM-Ablauf gezielt ergänzen.
-3. Fragevarianten einmalig erzeugen, auf Bedeutungserhalt prüfen und speichern.
+2. Die vorbereiteten Fragevarianten, richtigen Lösungen, Prompts und Einstellungen gemeinsam prüfen.
+3. Nach der menschlichen Prüfung die Varianten freigeben und den ersten Live-Integrationstest planen.
 4. Einen kleinen Integrationstest und anschließend einen Pilot mit wiederholten Aufrufen durchführen.
 5. Anhand von Durchführbarkeit, Antwortstreuung und tatsächlichen Kosten die Hauptstudie planen und offene methodische Fragen klären.
 
@@ -78,9 +78,37 @@ Der erste Befehl lädt die festgelegte öffentliche Datensatzversion und legt di
 | `arc_challenge_pilot` | validation | 299 | Entwicklung und Pilot |
 | `arc_challenge` | test | 1.172 | Spätere Hauptstudie |
 
-Die vollständigen Bestände sind noch keine festgelegte Studien-Stichprobe. Es wurden keine Fragen herausgefiltert. Einige Fragen haben drei oder fünf Antwortoptionen; das ist beim späteren Auswahlplan zu berücksichtigen. Numerische Konfidenz und die vier FTS-Fragevarianten sind durch diesen Datenimport noch nicht eingerichtet.
+Die vollständigen Bestände sind noch keine festgelegte Studien-Stichprobe. Es wurden keine Fragen herausgefiltert. Einige Fragen haben drei oder fünf Antwortoptionen; das ist beim späteren Auswahlplan zu berücksichtigen. Der Datenimport allein erfasst noch keine numerische Konfidenz. Dafür liegt jetzt eine separate kleine Pilot-Vorbereitung vor, die unten beschrieben ist.
 
 Version, Feldzuordnung und Befehle stehen in [ARC-Dokumentation](docs/ARC_CHALLENGE.txt). Der [Importbericht](setup-checks/arc-import-2026-11-27.json) enthält die ursprünglichen Fragekennungen in PRISM-Reihenfolge und Prüfsummen. Die Rohdaten bleiben lokal; auf weiteren Rechnern lassen sie sich mit dem obigen Befehl erneut laden. Quelle: [AllenAI ARC auf Hugging Face](https://huggingface.co/datasets/allenai/ai2_arc), Clark et al. (2018), [Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge](https://arxiv.org/abs/1803.05457).
+
+## FTS Pilot zur Prüfung
+
+Der erste Technikpilot ist vorbereitet, **noch nicht live ausgeführt**:
+
+- fünf gezielt ausgewählte ARC-Validierungsfragen mit je vier Optionen;
+- englisches Original, deutsche Übersetzung, englische Umformulierung und genau eine benachbarte Buchstabenvertauschung im englischen Fragetext;
+- Qwen3 30B A3B Instruct 2507 und Qwen3 235B A22B Instruct 2507, drei Aufrufe je Kombination;
+- 120 Anfragen mit numerischer Konfidenz und 30 Original-Kontrollen ohne Konfidenzanforderung;
+- ein vorgeschlagener Kostenrahmen von 1 USD und eine rechnerische Planungsreserve von 0,1392 USD unter den eingestellten Tokenpreisgrenzen, ohne Gebühren oder Währungsumrechnung.
+
+Die genaue Auswahl und alle Einstellungen sind zur Prüfung festgehalten:
+
+- [Word-Datei mit allen fünf Fragegruppen und Prüffeldern](docs/pilot-review/FTS_Pilot_Pruefung_27.11.2026.docx)
+- [Vollständiger Plan mit allen 150 System- und Benutzerprompts](docs/pilot-review/plan.json)
+- [Prüfanleitung und technische Grenzen](docs/pilot-review/PRUEFEN.txt)
+- [Fragen und gespeicherte Varianten](backend/data/fts_pilot/questions.json)
+- [Pilot-Einstellungen und Modellkennungen](backend/config/fts_pilot.toml)
+
+Im PyCharm-Terminal im Ordner `backend` lässt sich die kostenlose Vorschau erneut erzeugen:
+
+```bash
+uv run python -m src.fts_pilot
+```
+
+Der Standardmodus sendet keine Modellanfragen. Solange die Fragevarianten als ungeprüft markiert sind, wird auch ein Live-Start abgewiesen. Die Vorlagen wurden vom Assistenten erstellt; eine unabhängige menschliche Prüfung steht aus. Eine Prüfung dieser fünf Fragen ist kein Nachweis, dass eine spätere große Stichprobe repräsentativ oder ausreichend schwierig ist.
+
+Der Pilot verwendet PRISMs vorhandene Samples, Promptdarstellung, Antwortprüfung und Provider-Clients. Er ergänzt keinen allgemeinen Versuchsmanager. Bei einem späteren Live-Lauf werden Anfrage und Antwort, Antwortkonfidenz, Modellmetadaten, Tokenverbrauch, Kosten, Zeitstempel und Fehler in einem neuen Ordner unter `backend/output/fts_pilot/` gespeichert. Diese lokalen Forschungsdateien sind von Git ausgeschlossen und müssen separat archiviert werden.
 
 ## Entwicklung in PyCharm
 
@@ -113,11 +141,11 @@ uv run ruff check
 uv run mypy src tests
 ```
 
-Das sind Softwareprüfungen und keine Anleitung zum Start der FTS-Experimente. Eine konkrete Anleitung zur Reproduktion der FTS-Läufe wird ergänzt, sobald die dafür nötigen Erweiterungen und Einstellungen feststehen.
+Das sind Softwareprüfungen und keine Anleitung zum Start der FTS-Experimente. Die kostenlose Pilot-Vorschau ist oben beschrieben; echte Modellläufe warten noch auf die Variantenprüfung und einen Live-Integrationstest.
 
 ## Nachvollziehbarkeit der Experimente
 
-Für jeden späteren Versuch sollen mindestens folgende Angaben gespeichert werden:
+Für den vorbereiteten Pilot sind folgende Angaben vorgesehen und in lokalen Tests mit simulierten Antworten geprüft:
 
 - Ursprungsfrage, Variantenkennung, Antwortoptionen und richtige Lösung;
 - vollständige System- und Benutzerprompts sowie die rohe Modellantwort;
@@ -135,7 +163,8 @@ Der unveränderte PRISM-Ausgangsstand ist unter dem Git-Tag **`prism-import-2026
 - [Technische Backend-Dokumentation](backend/README.md)
 - [Gesicherter FTS-Projektstand](FTS_STATUS.txt)
 - [Vorschläge und offene Entscheidungen](docs/FTS_NEXT_STEPS.txt)
-- [Backend-Testbericht nach der ARC-Integration](setup-checks/pytest-arc-2026-11-27.xml)
+- [Aktueller Testbericht zur Pilot-Vorbereitung](setup-checks/pytest-pilot-preparation-2026-11-27.xml)
+- [Testbericht nach der ARC-Integration](setup-checks/pytest-arc-2026-11-27.xml)
 - [Testbericht des ursprünglichen Ausgangsstands](setup-checks/pytest-baseline-2026-11-27.xml)
 
 Die PRISM-Beispiele beschreiben die allgemeine Plattform. Die konkrete Versuchskonfiguration unserer FTS-Studie wird hier schrittweise ergänzt.

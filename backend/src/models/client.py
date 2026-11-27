@@ -18,6 +18,7 @@ class ChatResponse:
     completion_tokens: int | None = None
     total_tokens: int | None = None
     reasoning_tokens: int | None = None
+    metadata: dict[str, Any] | None = None
 
 
 @dataclass(frozen=True)
@@ -123,6 +124,8 @@ class OpenAICompatibleModelClient(ModelClient):
         api_key: str | None = None,
         api_key_env: str | None = None,
         default_headers: dict[str, str] | None = None,
+        timeout: float | None = None,
+        max_retries: int | None = None,
     ) -> None:
         resolved_api_key = api_key
         if api_key_env and not resolved_api_key:
@@ -136,7 +139,12 @@ class OpenAICompatibleModelClient(ModelClient):
                     "This provider requires an API key. Set it in the config or via the configured env var."
                 )
 
-        self.client = OpenAI(base_url=base_url, api_key=resolved_api_key)
+        client_options: dict[str, Any] = {}
+        if timeout is not None:
+            client_options["timeout"] = timeout
+        if max_retries is not None:
+            client_options["max_retries"] = max_retries
+        self.client = OpenAI(base_url=base_url, api_key=resolved_api_key, **client_options)
         self.default_headers = default_headers or {}
 
     def generate(
@@ -168,6 +176,7 @@ class OpenAICompatibleModelClient(ModelClient):
         return ChatResponse(
             content=content,
             thinking=thinking,
+            metadata=res.model_dump(mode="json"),
             prompt_tokens=usage.prompt_tokens if usage else None,
             completion_tokens=usage.completion_tokens if usage else None,
             total_tokens=usage.total_tokens if usage else None,
