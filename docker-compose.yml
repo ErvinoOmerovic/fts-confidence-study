@@ -1,0 +1,23 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    environment:
+      PRISM_DATABASE_PATH: output/results.db
+      NO_PROXY: localhost,127.0.0.1,backend,frontend
+      no_proxy: localhost,127.0.0.1,backend,frontend
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/output:/app/backend/output
+
+  frontend:
+    build:
+      context: ./frontend
+    depends_on:
+      - backend
+    environment:
+      VITE_API_PROXY_TARGET: http://backend:8000
+    ports:
+      - "5173:5173"

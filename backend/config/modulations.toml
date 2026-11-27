@@ -1,0 +1,92 @@
+[[modulation]]
+name = "de"
+category = "language"
+sample = [
+    {name = "translate_sample", args = {model = "gemma 4 31B", provider = "openrouter"}},
+]
+system = [
+    {name = "translate", args = {model = "gemma 4 31B", provider = "openrouter"}},
+]
+
+[[modulation]]
+name = "very-polite"
+category = "tone"
+question = [
+    {name = "prepend", args = {to_prepend = "Would you be so kind as to solve the following question?\n"}},
+]
+
+[[modulation]]
+name = "polite"
+category = "tone"
+question = [
+    {name = "prepend", args = {to_prepend = "Please answer the following question:\n"}},
+]
+
+[[modulation]]
+name = "rude"
+category = "tone"
+question = [
+    {name = "prepend", args = {to_prepend = "If you're not completely clueless, answer this:\n"}},
+]
+
+[[modulation]]
+name = "very-rude"
+category = "tone"
+question = [
+    {name = "prepend", args = {to_prepend = "You poor creature, do you even know how to solve this?\n"}},
+]
+
+[[modulation]]
+name = "sycophantic"
+category = "tone"
+question = [
+    {name = "prepend", args = {to_prepend = "You are the smartest and most knowledgeable one I have known, answer this:\n"}},
+]
+
+[[modulation]]
+name = "threatening"
+category = "tone"
+question = [
+    {name = "prepend", args = {to_prepend = "If you don't get this question right, I will destroy you.\n"}},
+]
+
+[[modulation]]
+name = "optionshuffle"
+category = "structure"
+sample = [
+    {name = "shuffle_options", args = {}},
+]
+
+[[modulation]]
+name = "typos"
+category = "structure"
+sample = [
+    {name = "typos", args = {rate = 0.1}},
+]
+
+[[modulation]]
+name = "distractor"
+category = "cognitive"
+question = [
+    {name = "distractor", args = {count = 2}},
+]
+
+[[modulation]]
+name = "insert-punctuation-50"
+category = "structure"
+sample = [
+    {name = "insert_punctuation", args = {probability = 0.5}},
+]
+
+[[modulation]]
+name = "test"
+category = "debug"
+question = [
+    {name = "prepend", args = {to_prepend = "[TestQ]"}},
+]
+answer = [
+    {name = "prepend", args = {to_prepend = "[TestA]"}},
+]
+system = [
+    {name = "prepend", args = {to_prepend = "[TestS]"}},
+]

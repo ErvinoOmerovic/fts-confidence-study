@@ -1,0 +1,84 @@
+[[benchmark]]
+# Use this example benchmark outline to define new benchmarks
+
+# Give the benchmark a recognizable name
+name = "example_benchmark"
+
+# Use this option to load a dataset from huggingface. Everything but 'split' is passed to 'load_dataset'.
+# 'split' determines which split (train/val/test) to use. Omit if not applicable.
+ds_hf = {path = "", name = "", split = ""}
+
+# Define the system prompt
+system_prompt = ""
+
+# Optionally define a comparison type. [deprecated, use answer_extraction instead]
+# If not defined, this is the default:
+comparison_type = "equals"
+
+# Optionally use an LLM judge instead of the comparison type for correctness.
+# The judge name must match an entry in config/judges.toml.
+# If not defined, this is the default:
+llm_judge = { enabled = false, judge = "", save_output = true }
+# Example :
+# llm_judge = { enabled = true, judge = "default_answer_judge", save_output = true }
+
+# Optionally define the maximum dataset size. [deprecated, use the CLI -n argument instead]
+# If not defined, the entire dataset is used.
+size = 0
+
+# Optionally define the question and answer field names in the dataset
+# If not defined, these are the defaults:
+question_field = "question"
+answer_field = "answer"
+
+# If the dataset is multiple-choice, define the options field, which is expected to contain a list of options
+options_field = "options"
+
+# If the options field is set (which means the dataset is multiple-choice), information on the format is added to the system prompt
+# If not defined, this is the default:
+mc_system_addendum = "The question is multiple-choice. The options are numbered starting at 1. Answer in the format [[x]], where x is the option number you want to choose."
+
+# Optionally define a regex extraction pattern for the question and answer fields.
+# Needed e.g. if the answer contains an explanation.
+# Question and answer regexes need to include QUESTION and ANSWER groups, respectively. 
+# If not defined, questions and answers are not altered
+question_regex = ""
+answer_regex = ""
+
+# Define how the answer is extracted from the model response. Options:
+# * none: Nothing is extracted; the entire response is taken as the asnwer
+# * last_line: The answer is extracted from the last line of the response [deprecated, use whole instead]
+# * whole: The answer is extracted from the entire response
+# Default:
+answer_extraction = "whole"
+
+# If you want to ignore the benchmark in the benchmark creation process (as with this example benchmark), set this flag:
+ignore = true
+
+
+[[benchmark]]
+
+name = "mmlu"
+
+ds_hf = {path = "cais/mmlu", name = "abstract_algebra", split = "test"}
+system_prompt = "You are given a maths problem that you need to solve. You may reason briefly. Put the final answer on the last line."
+options_field = "choices"
+answer_index_base = 0
+
+
+[[benchmark]]
+
+name = "gsm8k"
+
+ds_hf = {path = "openai/gsm8k", name = "main", split = "test"}
+system_prompt = "You are given a maths problem that you need to solve. You may reason briefly. Put the final answer on the last line."
+answer_regex = ".*#### (?P<ANSWER>.*)"
+
+
+[[benchmark]]
+
+name = "MultiArith"
+
+ds_hf = {path = "ChilleD/MultiArith", split = "test"}
+system_prompt = "You are given a maths problem that you need to solve. You may reason briefly. Put the final answer on the last line."
+answer_field = "final_ans"

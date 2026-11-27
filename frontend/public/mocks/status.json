@@ -1,0 +1,16 @@
+{
+  "state": "running",
+  "current": {
+    "benchmark": "gsm8k",
+    "modulation": "plain",
+    "model": "gpt-oss:20b",
+    "item": 42,
+    "total": 100
+  },
+  "overall": {
+    "completed": 142,
+    "total": 400
+  },
+  "started_at": "2026-04-19T10:00:00",
+  "last_update": "2026-04-19T10:05:00"
+}

@@ -1,0 +1,15 @@
+{
+  "models": [
+    "smollm2:1.7b",
+    "gpt-oss:20b",
+    "qwen3.5:27b"
+  ],
+  "benchmarks": [
+    "gsm8k",
+    "mmlu"
+  ],
+  "modulations": [
+    "plain",
+    "de"
+  ]
+}

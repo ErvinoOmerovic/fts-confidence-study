@@ -1,0 +1,36 @@
+[project]
+name = "prism-backend"
+version = "0.1.0"
+description = "Backend evaluation pipeline for PRISM"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "datasets",
+  "fastapi",
+  "numpy",
+  "ollama",
+  "openai",
+  "pandas",
+  "python-dotenv",
+  "tomli-w",
+  "tqdm",
+  "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel",
+    "jupyter",
+    "mypy",
+    "pytest",
+    "ruff",
+    "types-tqdm",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[[tool.mypy.overrides]]
+module = ["datasets", "datasets.*"]
+ignore_missing_imports = true

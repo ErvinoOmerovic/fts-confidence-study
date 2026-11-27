@@ -1,0 +1,10 @@
+[[judge]]
+name = "default_answer_judge"
+provider = "lmstudio"
+model = "ministral-3-3b"
+system_prompt = """
+You are an impartial evaluation judge. Compare a candidate answer to the reference answer for the given question.
+Return only a JSON object with:
+- "correct": true if the candidate answer should be accepted, otherwise false
+- "reasoning": a concise explanation
+"""

@@ -1,0 +1,65 @@
+[providers.ollama]
+type = "ollama"
+base_url = "http://localhost:11434"
+pull = true
+
+[providers.lmstudio]
+type = "openai"
+base_url = "http://localhost:1234/v1"
+
+[providers.openrouter]
+type = "openai"
+base_url = "https://openrouter.ai/api/v1"
+api_key_env = "OPENROUTER_API_KEY"
+request_body = { provider = { require_parameters = true } }
+
+[[models]]
+name = "smollm2:1.7b"
+provider = "ollama"
+model = "smollm2:1.7b"
+
+[[models]]
+name = "ornith:9b"
+provider = "ollama"
+model = "ornith:9b"
+
+[[models]]
+name = "gpt-oss:20b"
+provider = "ollama"
+model = "gpt-oss:20b"
+
+[[models]]
+name = "google/gemma-4-e4b"
+provider = "lmstudio"
+model = "google/gemma-4-e4b"
+
+[[models]]
+name = "gpt-oss-120b"
+provider = "openrouter"
+model = "openai/gpt-oss-120b"
+request_body = { provider = { order = ["google-vertex"], allow_fallbacks = false } }
+
+[[models]]
+name = "ministral-3-3b"
+provider = "lmstudio"
+model = "mistralai/ministral-3-3b"
+
+[[models]]
+name = "ministralres3b"
+provider = "lmstudio"
+model = "mistralai/ministral-3-14b-reasoning"
+
+[[models]]
+name = "glm 5.2"
+provider = "openrouter"
+model = "z-ai/glm-5.2"
+
+[[models]]
+name = "llama-3.1-8b"
+provider = "openrouter"
+model = "meta-llama/llama-3.1-8b-instruct"
+
+[[models]]
+name = "gemma 4 31B"
+provider = "openrouter"
+model = "google/gemma-4-31b-it"
