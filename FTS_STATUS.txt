@@ -1,0 +1,56 @@
+FTS PROJEKTSTAND
+Stand: 27. November 2026
+
+Repository: https://github.com/ErvinoOmerovic/fts-confidence-study
+Sichtbarkeit: privat
+Lokaler Projektordner: Desktop/Master Studium/2. Semester/FTS/PRISM
+Arbeitsumgebung: PyCharm, geoeffnetes Projekt backend
+Interpreter: backend/.venv/bin/python
+
+GESICHERTER AUSGANGSSTAND
+Erster Commit: 484dda895884363db6c3cf7f6eb6fb3555cf1619
+Tag: prism-import-2026-11-27
+Herkunft: vom Professor bereitgestelltes prism-main.zip
+SHA256: c3177e53ba8391165349634509a0c45bde63357b08394d20012a0f117cb5fcf1
+Alle 243 Originaldateien wurden mit dem ZIP verglichen und stimmen ueberein.
+Der ZIP-Import enthaelt keine originale Git-Historie oder Upstream-Commitkennung.
+Vorhandene Einrichtungsberichte in setup-checks wurden mit gesichert.
+Backend und Frontend werden erhalten; der Forschungsfokus liegt auf dem Backend.
+Expose, Paper und der separate Ordner Experimente liegen ausserhalb dieses Repos.
+
+SCHUTZ DER ZUGANGSDATEN
+backend/.env wird lokal verwendet und ist durch .gitignore ausgeschlossen.
+Auch .venv, .idea, Caches, Datenbanken und backend/output sind ausgeschlossen.
+Vor dem ersten Commit: 249 vorgemerkte Dateien auf das tatsaechliche lokale
+API-Key-Geheimnis und verbreitete Schluesselformate geprueft. Keine Treffer.
+Das ersetzt keine laufende Kontrolle spaeterer Aenderungen.
+API-Keys nicht in Code, Dokumentation, Ergebnisse oder Git eintragen.
+
+PRUEFUNG AM 27. NOVEMBER 2026
+Backend-Tests: 182 bestanden.
+Eine bestehende Warnung zur Starlette/httpx-TestClient-Kompatibilitaet.
+Ruff: alle Pruefungen bestanden.
+Mypy: keine Fehler in 95 Quelldateien.
+Testbericht: setup-checks/pytest-baseline-2026-11-27.xml
+Pruefungen verwenden die vorhandene Umgebung und uv mit Offline-Aufloesung.
+Keine echten Modellanfragen wurden fuer diese Sicherung ausgefuehrt.
+Frontend-Pruefungen wurden nicht erneut ausgefuehrt.
+
+FORSCHUNGSSTAND
+Ein frueherer separater technischer Pilot hat die OpenRouter-Verbindung gezeigt.
+Das ist noch kein methodischer Pilot innerhalb von PRISM.
+Numerische Konfidenzerfassung und vollstaendige Forschungsprotokollierung
+muessen fuer den konkreten Studienablauf noch integriert und geprueft werden.
+Die bestehenden PRISM-Tests belegen nicht die Gueltigkeit der FTS-Studie.
+
+ERGEBNISSE DES MEETINGS VOM 23. NOVEMBER 2026
+Datensaetze duerfen begruendet ausgewaehlt oder ergaenzt werden.
+Klein anfangen, moeglichst mehr als ein Modell, guenstige Modelle bevorzugen.
+Dieselbe Frage anfangs etwa dreimal mit frischem Kontext wiederholen.
+Uebersetzungen und Umformulierungen einmal erzeugen, pruefen und speichern.
+Keine feste Hauptstudiengroesse oder verbindliche Modellliste bestaetigt.
+Umfang der Kontrollbedingung ohne Konfidenzanforderung bleibt offen.
+Repository-Updates bei Bedarf statt nach einem festen Zeitplan.
+
+Naechste Entscheidungen und begruendete Vorschlaege stehen in
+docs/FTS_NEXT_STEPS.txt. Diese Vorschlaege sind noch keine Studienfestlegung.
