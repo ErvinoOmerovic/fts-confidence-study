@@ -1,0 +1,29 @@
+{
+  "archive_name": "FTS_Pilot_2026-12-04.zip",
+  "archive_sha256": "29bd750752cbe2cbf5838f802cf6073d1e9842425709df17ae3c2c7e13118759",
+  "files_sha256": {
+    "backend/output/fts_pilot_2026-12-04/20261204T181330_6aea7d9f/plan.json": "d6f6dd9c3d16ee03e428765d35e4c7679d3d648a16a4405aed263004799382f2",
+    "backend/output/fts_pilot_2026-12-04/20261204T181330_6aea7d9f/responses.jsonl": "4f2d79bec646a6de7c6667a6085bdbe46eaa0148d8453392321dfba01a582cf4",
+    "backend/output/fts_pilot_2026-12-04/20261204T181330_6aea7d9f/run.json": "120f64774ca2a121f28f64a668fd54da69302c69159b6ddd53cdc286e53a998d",
+    "backend/output/fts_pilot_2026-12-04/20261204T181335_bfcd4fd6/plan.json": "71eadd9f8d0f3f4ed85a1ff3b748920d2ad7ca27dd1ea25d54578fc3c5fcc445",
+    "backend/output/fts_pilot_2026-12-04/20261204T181335_bfcd4fd6/responses.jsonl": "8998444120504bc75de55012b170a5b5b96a87995335e7c823f5086de7502bd6",
+    "backend/output/fts_pilot_2026-12-04/20261204T181335_bfcd4fd6/run.json": "6ab754d10bd5714ad3ad3362f11474a52366d228ca9f6be1cc57b6c245723429",
+    "backend/output/fts_pilot_2026-12-04/execution.json": "0745cf5db0be1e7e113bac55b240e1b23cb43abb017355e7ff3a8395c70e9cd2",
+    "backend/scripts/summarize_pilot_20261204.py": "0cb1702ee2bc14e184f46dd97d9d8c0eabbc3a27f9ea3a4068d1a418d4795579",
+    "backend/config/fts_pilot.toml": "a23da150c14eb08cbc9c3acba987de053e9feb73f0f7a4e6dde7e1469e8a0dea",
+    "backend/data/fts_pilot/questions.json": "e2d7704efbb8aad6ac7ee3f7ae7fd5c5bc50b9ac04b23f794377d2a01edc8c3b",
+    "backend/src/fts_pilot.py": "31b32f1e78b62edcf49f7352fc1c0334ae1af09865a586f7fdcb64abbd3a539b",
+    "backend/src/models/client.py": "d0cd5db54b3ac92abdf6c445d24d69cd671e60476fd58e87a7de9a417e35181f",
+    "backend/src/models/config.py": "0a8b641cbf044d2262339d836b9961b05cfb49187dfdf771412ebc2b00fe673e",
+    "backend/scripts/run_pilot_20261204.py": "554dc2d26121979e4952158759e9fd2616372ec527b96f38a760321ce883fed9",
+    "backend/uv.lock": "dfa71e6922ed2a97299b0a1c01b734477164817570b0a396a8611cb3472ac812",
+    "backend/pyproject.toml": "9dfa77dea41323599819154082491939fea154c6f829df060d4aa4863c8cad5e",
+    "docs/pilot-review/FTS_Pilot_Pruefung_27.11.2026.docx": "42d21b8e33aa9408dcf9156cb630ff9bcaaa9970e7570ff14de417fe3e65fff7",
+    "docs/pilot-review/PRUEFUNG_2026-12-04.json": "07cf545b2843b7d7c8a666dba4b2b3b21df3b08dfba11de6aae1713e577ee407",
+    "setup-checks/arc-import-2026-11-27.json": "42a94fe7d0db83c648ed902c38ab5ed8652001db1917b49dd51f70b45cf276ee",
+    "setup-checks/pytest-pilot-2026-12-04.xml": "8b819e132ef7fba3a26c07507eb2c0d841f171b61c15ac107539d6affee0c6ac",
+    "docs/pilot-results/2026-12-04/summary.json": "9a32c079e2341d6d6e1adc7a5bc25a08a86b786eb7831d80ff8b53ddebf194df",
+    "docs/pilot-results/2026-12-04/BERICHT.txt": "7e3ea3811bcf8fc6b080ee974d938afb0d3948058ce67e9ede981032ce1d51d2"
+  },
+  "note": "Rohdaten lokal im ZIP; Hashmanifest und aggregierter Bericht im Repository."
+}

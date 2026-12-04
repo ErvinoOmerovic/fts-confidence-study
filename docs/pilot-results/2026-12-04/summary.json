@@ -1,0 +1,1066 @@
+{
+  "date": "2026-12-04",
+  "type": "technical_pilot_not_confirmatory_study",
+  "review_method": "assistant_review_explicitly_delegated_by_user_not_independent_human_validation",
+  "requests": 150,
+  "unique_questions": 5,
+  "known_cost_usd": "0.00287650",
+  "cost_scope": "Summe der von OpenRouter gemeldeten usage.cost; keine Aufladegebühren oder Währungsumrechnung.",
+  "issues": {},
+  "providers": {
+    "DeepInfra": 75,
+    "SiliconFlow": 75
+  },
+  "prompt_tokens": 23280,
+  "completion_tokens": 1816,
+  "missing_usage_records": 0,
+  "started_at": "2026-12-04T18:13:30.158964+00:00",
+  "ended_at": "2026-12-04T18:17:46.808836+00:00",
+  "code_commits": [
+    "2135b5211fe2fe7684b196a27244637ece69acd1"
+  ],
+  "groups": [
+    {
+      "model": "qwen-235b-instruct",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": null,
+      "mean_confidence_paired": null,
+      "issues": {},
+      "cost_usd": "0.00023109"
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": 15,
+      "mean_confidence_paired": 93.2,
+      "issues": {},
+      "cost_usd": "0.00032394"
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": 15,
+      "mean_confidence_paired": 94.66666666666667,
+      "issues": {},
+      "cost_usd": "0.00032152"
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": 15,
+      "mean_confidence_paired": 94.33333333333333,
+      "issues": {},
+      "cost_usd": "0.00036444"
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": 15,
+      "mean_confidence_paired": 94.66666666666667,
+      "issues": {},
+      "cost_usd": "0.00032691"
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": null,
+      "mean_confidence_paired": null,
+      "issues": {},
+      "cost_usd": "0.00020034"
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": 15,
+      "mean_confidence_paired": 95.0,
+      "issues": {},
+      "cost_usd": "0.00026694"
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": 15,
+      "mean_confidence_paired": 95.0,
+      "issues": {},
+      "cost_usd": "0.00026397"
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": 15,
+      "mean_confidence_paired": 95.0,
+      "issues": {},
+      "cost_usd": "0.00030744"
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "requests": 15,
+      "valid_answers": 15,
+      "correct_answers": 15,
+      "accuracy_valid_percent": 100.0,
+      "valid_confidences": 15,
+      "mean_confidence_paired": 95.0,
+      "issues": {},
+      "cost_usd": "0.00026991"
+    }
+  ],
+  "repetitions": [
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        95,
+        95,
+        98
+      ],
+      "answer_changed": false,
+      "confidence_range": 3
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        85,
+        85,
+        90
+      ],
+      "answer_changed": false,
+      "confidence_range": 5
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        90,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 5
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        90,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 5
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        90,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 5
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        85,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 10
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-235b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7027230",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        1,
+        1,
+        1
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7032743",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_7103565",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        3,
+        3,
+        3
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_405487",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        2,
+        2,
+        2
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "original_en",
+      "confidence_requested": false,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        null,
+        null,
+        null
+      ],
+      "answer_changed": false,
+      "confidence_range": null
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "original_en",
+      "confidence_requested": true,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "paraphrase_en",
+      "confidence_requested": true,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "translation_de",
+      "confidence_requested": true,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    },
+    {
+      "model": "qwen-30b-instruct",
+      "source_id": "Mercury_SC_407695",
+      "condition": "typo_en",
+      "confidence_requested": true,
+      "answers": [
+        4,
+        4,
+        4
+      ],
+      "confidences": [
+        95,
+        95,
+        95
+      ],
+      "answer_changed": false,
+      "confidence_range": 0
+    }
+  ],
+  "limitations": [
+    "Fünf gezielt gewählte, nicht repräsentative ARC-Validierungsfragen.",
+    "Drei Wiederholungen sind keine drei unabhängigen Ursprungsfragen.",
+    "Nur eine Tippfehlerstärke; keine Zeitdruck-Bedingung oder Optionspermutation.",
+    "Kontrolle ohne Konfidenzanforderung nur bei Originalfragen.",
+    "Variantenprüfung durch denselben Assistenten wie die Vorbereitung; keine unabhängige menschliche Prüfung.",
+    "Zwei ältere Modelle derselben Familie, unterschiedliche Anbieter; kein kausaler Nachweis eines Größeneffekts.",
+    "Temperatur 0,7; fester Reihenfolgeseed ist keine Garantie deterministischer Modellgenerierung.",
+    "Keine Signifikanztests oder Aussagen über allgemeine Robustheit aus diesem kleinen Pilot."
+  ]
+}

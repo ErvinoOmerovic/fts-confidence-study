@@ -25,19 +25,21 @@ Zusätzlich ist ein Vergleich **mit und ohne Konfidenzanforderung** vorgesehen, 
 
 ## Aktueller Stand
 
-Stand: **27. November 2026**
+Stand: **4. Dezember 2026**
 
 - Der vom Professor bereitgestellte PRISM-Stand ist importiert und als Ausgangsbasis gesichert.
 - Das Backend ist in PyCharm mit einer vorhandenen Python-Umgebung eingerichtet.
 - Ein früherer, separater technischer Pilot hat die OpenRouter-Anbindung erfolgreich geprüft. Er liegt außerhalb dieses Repositorys.
 - Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **222 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 95 Quelldateien.
 - ARC-Challenge ist als Datensatz festgelegt und eingebunden: 299 Validierungsfragen für Pilot und Entwicklung, 1.172 Testfragen für die Hauptstudie. Alle Lösungszuordnungen wurden nach dem Speichern und Laden geprüft.
-- Ein kleiner FTS-Pilot ist vorbereitet: fünf Fragegruppen, vier Varianten, zwei Modelle und drei Wiederholungen. Konfidenzerfassung und Protokollierung sind mit simulierten Antworten getestet. Die echte OpenRouter-Ausführung dieses Ablaufs ist noch nicht geprüft.
-- Ein vollständiger FTS-Pilot innerhalb von PRISM und die Hauptstudie wurden noch nicht durchgeführt.
+- Ein kleiner FTS-Pilot ist vorbereitet: fünf Fragegruppen, vier Varianten, zwei Modelle und drei Wiederholungen. Konfidenzerfassung und Protokollierung sind mit simulierten Antworten getestet. Die echte OpenRouter-Ausführung wurde am 4. Dezember 2026 mit 150 Anfragen erfolgreich geprüft.
+- Der technische FTS-Pilot ist abgeschlossen: 150 gültige Antworten, alle richtig, Kosten laut API 0,00287650 USD. Die Hauptstudie wurde noch nicht durchgeführt. Die fünf Fragen liefern einen Deckeneffekt; daraus folgt keine allgemeine Robustheits- oder Kalibrierungsaussage.
 
 Die erfolgreichen Softwaretests prüfen den vorhandenen Backend-Code. Sie sind noch kein Nachweis für die wissenschaftliche Gültigkeit unserer geplanten Studie. Eine bestehende Warnung betrifft die Starlette/httpx-TestClient-Kompatibilität.
 
 ## Nächste Schritte
+
+Nach dem erfolgreichen Technikpilot sind die folgenden ursprünglichen Vorbereitungsschritte erledigt. Als Nächstes wird ein größerer methodischer Pilot besprochen, um Schwierigkeit und Fehlervorkommen zu prüfen; die Hauptstudie ist weiterhin offen.
 
 1. Eine kleine Modellauswahl für den Pilot festlegen. **ARC-Challenge ist als Datensatz ausgewählt und bereits eingebunden.**
 2. Die vorbereiteten Fragevarianten, richtigen Lösungen, Prompts und Einstellungen gemeinsam prüfen.
@@ -84,7 +86,7 @@ Version, Feldzuordnung und Befehle stehen in [ARC-Dokumentation](docs/ARC_CHALLE
 
 ## FTS Pilot zur Prüfung
 
-Der erste Technikpilot ist vorbereitet, **noch nicht live ausgeführt**:
+Der erste Technikpilot wurde am **4. Dezember 2026 vollständig live ausgeführt**. [Bericht](docs/pilot-results/2026-12-04/BERICHT.txt), [Einzelgruppen und Wiederholungsstreuung](docs/pilot-results/2026-12-04/summary.json), [wissenschaftliche Einordnung](docs/pilot-results/2026-12-04/ERKENNTNISSE.txt) und [Archiv-Prüfsummen](docs/pilot-results/2026-12-04/ARCHIV_MANIFEST.json) sind gesichert. Der Lauf bestand aus:
 
 - fünf gezielt ausgewählte ARC-Validierungsfragen mit je vier Optionen;
 - englisches Original, deutsche Übersetzung, englische Umformulierung und genau eine benachbarte Buchstabenvertauschung im englischen Fragetext;
@@ -92,7 +94,7 @@ Der erste Technikpilot ist vorbereitet, **noch nicht live ausgeführt**:
 - 120 Anfragen mit numerischer Konfidenz und 30 Original-Kontrollen ohne Konfidenzanforderung;
 - ein vorgeschlagener Kostenrahmen von 1 USD und eine rechnerische Planungsreserve von 0,1392 USD unter den eingestellten Tokenpreisgrenzen, ohne Gebühren oder Währungsumrechnung.
 
-Die genaue Auswahl und alle Einstellungen sind zur Prüfung festgehalten:
+Die ursprüngliche Prüffassung bleibt erhalten. Die [delegierte Assistentenprüfung und Nutzerfreigabe](docs/pilot-review/PRUEFUNG_2026-12-04.json) ist separat dokumentiert:
 
 - [Word-Datei mit allen fünf Fragegruppen und Prüffeldern](docs/pilot-review/FTS_Pilot_Pruefung_27.11.2026.docx)
 - [Vollständiger Plan mit allen 150 System- und Benutzerprompts](docs/pilot-review/plan.json)
@@ -106,9 +108,9 @@ Im PyCharm-Terminal im Ordner `backend` lässt sich die kostenlose Vorschau erne
 uv run python -m src.fts_pilot
 ```
 
-Der Standardmodus sendet keine Modellanfragen. Solange die Fragevarianten als ungeprüft markiert sind, wird auch ein Live-Start abgewiesen. Die Vorlagen wurden vom Assistenten erstellt; eine unabhängige menschliche Prüfung steht aus. Eine Prüfung dieser fünf Fragen ist kein Nachweis, dass eine spätere große Stichprobe repräsentativ oder ausreichend schwierig ist.
+Der Standardmodus sendet keine Modellanfragen. Ungeprüfte Varianten werden weiterhin für Live-Starts gesperrt; diese fünf Varianten wurden für den beauftragten Pilot freigegeben. Die Vorlagen wurden vom Assistenten erstellt; eine unabhängige menschliche Prüfung steht aus. Eine Prüfung dieser fünf Fragen ist kein Nachweis, dass eine spätere große Stichprobe repräsentativ oder ausreichend schwierig ist.
 
-Der Pilot verwendet PRISMs vorhandene Samples, Promptdarstellung, Antwortprüfung und Provider-Clients. Er ergänzt keinen allgemeinen Versuchsmanager. Bei einem späteren Live-Lauf werden Anfrage und Antwort, Antwortkonfidenz, Modellmetadaten, Tokenverbrauch, Kosten, Zeitstempel und Fehler in einem neuen Ordner unter `backend/output/fts_pilot/` gespeichert. Diese lokalen Forschungsdateien sind von Git ausgeschlossen und müssen separat archiviert werden.
+Der Pilot verwendet PRISMs vorhandene Samples, Promptdarstellung, Antwortprüfung und Provider-Clients. Er ergänzt keinen allgemeinen Versuchsmanager. Beim abgeschlossenen Live-Lauf wurden Anfrage und Antwort, Antwortkonfidenz, Modellmetadaten, Tokenverbrauch, Kosten, Zeitstempel und Fehler unter `backend/output/fts_pilot_2026-12-04/` gespeichert. Diese lokalen Forschungsdateien sind von Git ausgeschlossen und müssen separat archiviert werden.
 
 ## Entwicklung in PyCharm
 
@@ -141,7 +143,7 @@ uv run ruff check
 uv run mypy src tests
 ```
 
-Das sind Softwareprüfungen und keine Anleitung zum Start der FTS-Experimente. Die kostenlose Pilot-Vorschau ist oben beschrieben; echte Modellläufe warten noch auf die Variantenprüfung und einen Live-Integrationstest.
+Das sind Softwareprüfungen und keine Anleitung zum Start der FTS-Experimente. Die kostenlose Pilot-Vorschau ist oben beschrieben; der erste echte Technikpilot ist abgeschlossen. Weitere Modellläufe benötigen einen neuen Versuchsplan und Auftrag.
 
 ## Nachvollziehbarkeit der Experimente
 
@@ -163,7 +165,8 @@ Der unveränderte PRISM-Ausgangsstand ist unter dem Git-Tag **`prism-import-2026
 - [Technische Backend-Dokumentation](backend/README.md)
 - [Gesicherter FTS-Projektstand](FTS_STATUS.txt)
 - [Vorschläge und offene Entscheidungen](docs/FTS_NEXT_STEPS.txt)
-- [Aktueller Testbericht zur Pilot-Vorbereitung](setup-checks/pytest-pilot-preparation-2026-11-27.xml)
+- [Testbericht vom Pilotstart](setup-checks/pytest-pilot-2026-12-04.xml)
+- [Testbericht zur Pilot-Vorbereitung](setup-checks/pytest-pilot-preparation-2026-11-27.xml)
 - [Testbericht nach der ARC-Integration](setup-checks/pytest-arc-2026-11-27.xml)
 - [Testbericht des ursprünglichen Ausgangsstands](setup-checks/pytest-baseline-2026-11-27.xml)
 

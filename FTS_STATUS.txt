@@ -88,3 +88,14 @@ Transport des Pilots: Zeitlimit 60 Sekunden, SDK-Wiederholungen 0.
 API-Response-Metadaten werden im bestehenden nicht gestreamten Client erhalten.
 Die generische PRISM-Datenbank und das Frontend erfassen damit weiterhin
 nicht automatisch die zusaetzlichen Konfidenzfelder des separaten Pilots.
+
+LIVE-PILOT AM 4. DEZEMBER 2026 ABGESCHLOSSEN
+Prüfung vom Nutzer delegiert; durch Assistenten geprüft, keine unabhängige menschliche Validierung.
+150 Anfragen einschließlich 2 Vorab-Anfragen, 120 mit Konfidenz, 30 Kontrollen.
+Alle Antworten und angeforderten Konfidenzwerte gültig. Keine API-/Formatfehler.
+Gemeldete Kosten: 0,00287650 USD; keine weiteren Experimente gestartet.
+Alle Antworten richtig. Die fünf Fragen liefern einen Deckeneffekt.
+Bericht, Ergebnisse und Grenzen: docs/pilot-results/2026-12-04/.
+Vollständiges lokales Archiv: Documents/ChatGPT/FTS/results/FTS_Pilot_2026-12-04.zip.
+Rohdaten bleiben lokal. Aggregierte Ergebnisse und Hashmanifest sind versioniert.
+Eine unabhängige gemeinsame Datensicherung muss die Gruppe zusätzlich vereinbaren.
