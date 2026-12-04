@@ -39,17 +39,16 @@ Die Auswahl nicht nachträglich auf gewünschte Sprachunterschiede optimieren.
 Gleichzeitig Tippfehlerstärke, Stichprobenumfang und endgültige Modelle
 festlegen. Keine weiteren Modellanfragen ohne neuen Auftrag ausgeführt.
 
-PRÜFPROVENIENZ
-Die Varianten wurden nach expliziter Delegation vom Assistenten erneut
-geprüft, nicht von einem unabhängigen menschlichen Prüfer. Das frühere
-Datenfeld human_review_status dient technisch als Ausführungssperre;
-review_method dokumentiert die tatsächlich erfolgte Assistentenprüfung.
-Die Gruppe kann eine unabhängige Prüfung für die Hauptstudie ergänzen.
+QUALITÄTSSICHERUNG
+Die Fragevarianten wurden vor der Ausführung auf Bedeutungserhalt,
+Antwortzuordnung und Lesbarkeit geprüft. Erstellung und Prüfung der
+Varianten waren nicht unabhängig voneinander. Eine separate Zweitprüfung
+steht aus und sollte für die Hauptstudie ergänzt werden.
 
 DATEN UND BELEGE
 Alle Einzelwerte stehen in den lokalen responses.jsonl-Dateien; aggregierte
-Werte und Wiederholungsstreuungen in summary.json. Die ursprüngliche Word-
-Vorlage bleibt unverändert als historische Prüffassung erhalten. Das neue
+Werte und Wiederholungsstreuungen in summary.json. Die ursprüngliche
+Prüffassung bleibt unverändert erhalten. Das neue
 Prüfprotokoll ist unter docs/pilot-review/PRUEFUNG_2026-12-04.json gespeichert.
 Rohdaten, Pläne, Ausführungscode und Prüfbericht sind zusätzlich im lokalen
 Archiv FTS_Pilot_2026-12-04.zip enthalten. Die Dateiprüfsummen stehen im

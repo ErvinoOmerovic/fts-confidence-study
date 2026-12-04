@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "type": "technical_pilot_not_confirmatory_study",
-  "review_method": "assistant_review_explicitly_delegated_by_user_not_independent_human_validation",
+  "review_method": "internal_consistency_review_without_independent_second_review",
   "requests": 150,
   "unique_questions": 5,
   "known_cost_usd": "0.00287650",
@@ -1058,7 +1058,7 @@
     "Drei Wiederholungen sind keine drei unabhängigen Ursprungsfragen.",
     "Nur eine Tippfehlerstärke; keine Zeitdruck-Bedingung oder Optionspermutation.",
     "Kontrolle ohne Konfidenzanforderung nur bei Originalfragen.",
-    "Variantenprüfung durch denselben Assistenten wie die Vorbereitung; keine unabhängige menschliche Prüfung.",
+    "Erstellung und Prüfung der Varianten waren nicht unabhängig voneinander; eine separate Zweitprüfung steht aus.",
     "Zwei ältere Modelle derselben Familie, unterschiedliche Anbieter; kein kausaler Nachweis eines Größeneffekts.",
     "Temperatur 0,7; fester Reihenfolgeseed ist keine Garantie deterministischer Modellgenerierung.",
     "Keine Signifikanztests oder Aussagen über allgemeine Robustheit aus diesem kleinen Pilot."

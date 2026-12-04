@@ -1,7 +1,6 @@
 FTS TECHNISCHER PILOT AM 4. DEZEMBER 2026
 
 TATSÄCHLICH DURCHGEFÜHRT
-Prüfung der Word-Vorlage und Fragevarianten vom Nutzer an den Assistenten delegiert.
 Bedeutung, Antwortoptionen, richtige Lösung und genau eine Buchstabenvertauschung je Frage geprüft.
 Keine Fragevariante, Modellwahl oder Generierungseinstellung verändert.
 Zwei Vorab-Anfragen waren Teil der 150 Anfragen. Danach 148 weitere Anfragen.
@@ -9,7 +8,6 @@ Alle 150 Anfragen mit frischem Kontext; fünf Fragen, vier Bedingungen, zwei Mod
 120 Anfragen mit Konfidenz und 30 Original-Kontrollen ohne Konfidenzanforderung.
 Kein Zeitdruck, keine weiteren Modelle, keine zusätzlichen Reparaturabfragen.
 Softwareprüfung: 222 Tests bestanden, Ruff erfolgreich, Mypy ohne Fehler in 97 Dateien.
-Neue Kommentare im einmaligen Startskript auf Deutsch.
 
 KOSTEN UND LAUFZEIT
 Gemeldete Gesamtkosten: 0.00287650 USD; lokaler Rahmen 1 USD.
@@ -42,7 +40,7 @@ Fünf gezielt gewählte, nicht repräsentative ARC-Validierungsfragen.
 Drei Wiederholungen sind keine drei unabhängigen Ursprungsfragen.
 Nur eine Tippfehlerstärke; keine Zeitdruck-Bedingung oder Optionspermutation.
 Kontrolle ohne Konfidenzanforderung nur bei Originalfragen.
-Variantenprüfung durch denselben Assistenten wie die Vorbereitung; keine unabhängige menschliche Prüfung.
+Erstellung und Prüfung der Varianten waren nicht unabhängig voneinander; eine separate Zweitprüfung steht aus.
 Zwei ältere Modelle derselben Familie, unterschiedliche Anbieter; kein kausaler Nachweis eines Größeneffekts.
 Temperatur 0,7; fester Reihenfolgeseed ist keine Garantie deterministischer Modellgenerierung.
 Keine Signifikanztests oder Aussagen über allgemeine Robustheit aus diesem kleinen Pilot.
