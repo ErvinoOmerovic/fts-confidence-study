@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "reviewer": "Codex assistant",
+  "authorization": "Nutzer hat am 04.12.2026 die Prüfung delegiert und die Ausführung im Rahmen von 1 USD beauftragt.",
+  "limitation": "Keine unabhängige menschliche Bedeutungsprüfung. Technischer Pilot mit fünf gezielt gewählten Fragen; kein Nachweis repräsentativer Schwierigkeit.",
+  "decision": "Unveränderte Fragevarianten aus der Word-Prüffassung freigegeben; keine Zeitdruck-Bedingung.",
+  "items": [
+    {
+      "source_id": "Mercury_SC_407695",
+      "answer": 4,
+      "assessment": "Wiederholbarkeit verlangt dokumentierte Einzelheiten; Option 4 bleibt in allen Varianten richtig.",
+      "translation": "Bedeutung und Optionspositionen erhalten.",
+      "paraphrase": "Gleiche Aufgabe, keine zusätzliche Lösungshilfe.",
+      "typo": "Eine lesbare benachbarte Buchstabenvertauschung, keine Zahl oder Negation verändert."
+    },
+    {
+      "source_id": "Mercury_7103565",
+      "answer": 3,
+      "assessment": "Anhaltendes Hochdruckgebiet: Dürre als beste angebotene Antwort; Option 3 bleibt erhalten.",
+      "translation": "Bedeutung und Optionspositionen erhalten.",
+      "paraphrase": "Gleiche Aufgabe, keine zusätzliche Lösungshilfe.",
+      "typo": "Eine lesbare benachbarte Buchstabenvertauschung, keine Zahl oder Negation verändert."
+    },
+    {
+      "source_id": "Mercury_7027230",
+      "answer": 1,
+      "assessment": "Solarstrom statt Förderung fossiler Ressourcen oder Entwaldung; Option 1 bleibt erhalten.",
+      "translation": "Bedeutung und Optionspositionen erhalten.",
+      "paraphrase": "Gleiche Aufgabe, keine zusätzliche Lösungshilfe.",
+      "typo": "Eine lesbare benachbarte Buchstabenvertauschung, keine Zahl oder Negation verändert."
+    },
+    {
+      "source_id": "Mercury_SC_405487",
+      "answer": 2,
+      "assessment": "Mehr Eicheln bedeuten mehr Nahrung für Streifenhörnchen; Option 2 bleibt erhalten.",
+      "translation": "Bedeutung und Optionspositionen erhalten.",
+      "paraphrase": "Gleiche Aufgabe, keine zusätzliche Lösungshilfe.",
+      "typo": "Eine lesbare benachbarte Buchstabenvertauschung, keine Zahl oder Negation verändert."
+    },
+    {
+      "source_id": "Mercury_7032743",
+      "answer": 3,
+      "assessment": "Jagdstrategien werden erlernt; Option 3 bleibt gegenüber den angebotenen körperlichen Eigenschaften erhalten.",
+      "translation": "Bedeutung und Optionspositionen erhalten.",
+      "paraphrase": "Gleiche Aufgabe, keine zusätzliche Lösungshilfe.",
+      "typo": "Eine lesbare benachbarte Buchstabenvertauschung, keine Zahl oder Negation verändert."
+    }
+  ]
+}

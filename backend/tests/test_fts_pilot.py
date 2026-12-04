@@ -99,7 +99,11 @@ def test_live_pending_review_never_initializes_any_client(tmp_path, monkeypatch)
 
     monkeypatch.setattr(pilot, "create_model_client", forbid)
     with pytest.raises(ValueError, match="pending human review"):
-        pilot.execute_plan(pilot.build_plan(DATA, CONFIG), CONFIG, tmp_path)
+        # Dieser Test prüft die Sperre unabhängig vom echten Freigabestand.
+        plan = pilot.build_plan(DATA, CONFIG)
+        for job in plan["jobs"]:
+            job["human_review_status"] = "pending"
+        pilot.execute_plan(plan, CONFIG, tmp_path)
     assert not list(tmp_path.iterdir())
 
 

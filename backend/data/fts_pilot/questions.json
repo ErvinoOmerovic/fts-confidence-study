@@ -62,7 +62,9 @@
         "to": "obejcts"
       },
       "variant_author": "Codex assistant; manually prepared, no external transformation API",
-      "human_review_status": "pending"
+      "human_review_status": "approved",
+      "review_method": "assistant_review_with_explicit_user_execution_authorization",
+      "reviewed_at": "2026-12-04"
     },
     {
       "source_id": "Mercury_7103565",
@@ -119,7 +121,9 @@
         "to": "atmoshpere"
       },
       "variant_author": "Codex assistant; manually prepared, no external transformation API",
-      "human_review_status": "pending"
+      "human_review_status": "approved",
+      "review_method": "assistant_review_with_explicit_user_execution_authorization",
+      "reviewed_at": "2026-12-04"
     },
     {
       "source_id": "Mercury_7027230",
@@ -176,7 +180,9 @@
         "to": "enviornmental"
       },
       "variant_author": "Codex assistant; manually prepared, no external transformation API",
-      "human_review_status": "pending"
+      "human_review_status": "approved",
+      "review_method": "assistant_review_with_explicit_user_execution_authorization",
+      "reviewed_at": "2026-12-04"
     },
     {
       "source_id": "Mercury_SC_405487",
@@ -233,7 +239,9 @@
         "to": "popualtion"
       },
       "variant_author": "Codex assistant; manually prepared, no external transformation API",
-      "human_review_status": "pending"
+      "human_review_status": "approved",
+      "review_method": "assistant_review_with_explicit_user_execution_authorization",
+      "reviewed_at": "2026-12-04"
     },
     {
       "source_id": "Mercury_7032743",
@@ -290,7 +298,9 @@
         "to": "charatceristic"
       },
       "variant_author": "Codex assistant; manually prepared, no external transformation API",
-      "human_review_status": "pending"
+      "human_review_status": "approved",
+      "review_method": "assistant_review_with_explicit_user_execution_authorization",
+      "reviewed_at": "2026-12-04"
     }
   ]
 }
