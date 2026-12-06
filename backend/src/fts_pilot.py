@@ -122,6 +122,17 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
     data = json.loads(data_path.read_text())
     settings = tomllib.loads(config_path.read_text())
     registry = load_model_registry(config_path)
+    # Ohne neue Einstellung bleibt der ursprüngliche Vier-Bedingungen-Pilot unverändert.
+    conditions = tuple(settings.get("conditions", CONDITIONS))
+    controls = settings.get("include_original_controls", True)
+    if (
+        not conditions
+        or len(set(conditions)) != len(conditions)
+        or not set(conditions) <= set(CONDITIONS)
+    ):
+        raise ValueError("Invalid pilot conditions")
+    if "original_en" not in conditions:
+        raise ValueError("Original questions are required as the baseline")
     jobs = []
     ids = [item["source_id"] for item in data["items"]]
     if len(set(ids)) != len(ids) or not ids:
@@ -132,8 +143,8 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
     for item in data["items"]:
         variants = item["variants"]
         original = variants["original_en"]
-        if set(variants) != set(CONDITIONS):
-            raise ValueError("All four pilot conditions are required")
+        if set(variants) != set(conditions):
+            raise ValueError("Variants must match the configured conditions")
         if original != {
             "question": item["original_question"],
             "options": item["original_options"],
@@ -143,23 +154,25 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
             original["options"]
         ):
             raise ValueError("Reference answer is outside the options")
-        typo = item["typo"]
-        before, after = typo["from"], typo["to"]
-        changes = [i for i, (a, b) in enumerate(zip(before, after)) if a != b]
-        if (
-            len(before) != len(after)
-            or len(changes) != 2
-            or changes[1] != changes[0] + 1
-            or before[changes[0]] != after[changes[1]]
-            or before[changes[1]] != after[changes[0]]
-            or before not in original["question"]
-            or variants["typo_en"]["question"]
-            != original["question"].replace(before, after, 1)
-        ):
-            raise ValueError(
-                "Typo must be exactly one documented adjacent transposition"
-            )
-        for condition in CONDITIONS:
+        # Im Originalfragen-Screening werden keine künstlichen Varianten erzeugt.
+        if "typo_en" in conditions:
+            typo = item["typo"]
+            before, after = typo["from"], typo["to"]
+            changes = [i for i, (a, b) in enumerate(zip(before, after)) if a != b]
+            if (
+                len(before) != len(after)
+                or len(changes) != 2
+                or changes[1] != changes[0] + 1
+                or before[changes[0]] != after[changes[1]]
+                or before[changes[1]] != after[changes[0]]
+                or before not in original["question"]
+                or variants["typo_en"]["question"]
+                != original["question"].replace(before, after, 1)
+            ):
+                raise ValueError(
+                    "Typo must be exactly one documented adjacent transposition"
+                )
+        for condition in conditions:
             variant = variants[condition]
             if not variant["question"].strip() or len(variant["options"]) != len(
                 original["options"]
@@ -170,7 +183,9 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
                 and variant["options"] != original["options"]
             ):
                 raise ValueError("Only the German condition may change option texts")
-            for confidence in [True, False] if condition == "original_en" else [True]:
+            for confidence in (
+                [True, False] if condition == "original_en" and controls else [True]
+            ):
                 instruction = settings[
                     "confidence_instruction" if confidence else "control_instruction"
                 ]

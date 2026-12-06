@@ -252,3 +252,26 @@ def test_openai_adapter_preserves_raw_metadata_and_disables_retries_when_configu
     assert result.metadata and result.metadata["model"] == "actual-model"
     assert result.metadata["provider"] == "actual-provider"
     assert result.metadata["usage"]["cost"] == 0.0001
+
+
+def test_original_only_screening_has_no_synthetic_variants_or_controls(tmp_path):
+    # Der Vortest verwendet echte Originalfragen und genau sechs Aufrufe je Frage.
+    data = json.loads(DATA.read_text())
+    data["items"] = data["items"][:1]
+    data["items"][0]["variants"] = {
+        "original_en": data["items"][0]["variants"]["original_en"]
+    }
+    data["items"][0].pop("typo")
+    config = (
+        'conditions = ["original_en"]\ninclude_original_controls = false\n'
+        + CONFIG.read_text()
+    )
+    dp, cp = tmp_path / "data.json", tmp_path / "config.toml"
+    dp.write_text(json.dumps(data))
+    cp.write_text(config)
+    plan = pilot.build_plan(dp, cp)
+    assert len(plan["jobs"]) == 6
+    assert all(
+        j["condition"] == "original_en" and j["confidence_requested"]
+        for j in plan["jobs"]
+    )
