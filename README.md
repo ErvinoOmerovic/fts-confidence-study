@@ -25,17 +25,34 @@ Zusätzlich ist ein Vergleich **mit und ohne Konfidenzanforderung** vorgesehen, 
 
 ## Aktueller Stand
 
-Stand: **4. Dezember 2026**
+Stand: **6. Dezember 2026**
 
 - Der vom Professor bereitgestellte PRISM-Stand ist importiert und als Ausgangsbasis gesichert.
 - Das Backend ist in PyCharm mit einer vorhandenen Python-Umgebung eingerichtet.
 - Ein früherer, separater technischer Pilot hat die OpenRouter-Anbindung erfolgreich geprüft. Er liegt außerhalb dieses Repositorys.
-- Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **222 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 95 Quelldateien.
+- Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **224 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 98 Quelldateien.
 - ARC-Challenge ist als Datensatz festgelegt und eingebunden: 299 Validierungsfragen für Pilot und Entwicklung, 1.172 Testfragen für die Hauptstudie. Alle Lösungszuordnungen wurden nach dem Speichern und Laden geprüft.
 - Ein kleiner FTS-Pilot ist vorbereitet: fünf Fragegruppen, vier Varianten, zwei Modelle und drei Wiederholungen. Konfidenzerfassung und Protokollierung sind mit simulierten Antworten getestet. Die echte OpenRouter-Ausführung wurde am 4. Dezember 2026 mit 150 Anfragen erfolgreich geprüft.
 - Der technische FTS-Pilot ist abgeschlossen: 150 gültige Antworten, alle richtig, Kosten laut API 0,00287650 USD. Die Hauptstudie wurde noch nicht durchgeführt. Die fünf Fragen liefern einen Deckeneffekt; daraus folgt keine allgemeine Robustheits- oder Kalibrierungsaussage.
 
 Die erfolgreichen Softwaretests prüfen den vorhandenen Backend-Code. Sie sind noch kein Nachweis für die wissenschaftliche Gültigkeit unserer geplanten Studie. Eine bestehende Warnung betrifft die Starlette/httpx-TestClient-Kompatibilität.
+
+## Originalfragen Vortest vom 6. Dezember 2026
+
+50 vorab zufällig ausgewählte, bisher ungenutzte ARC-Validierungsfragen wurden mit beiden bisherigen Modellen jeweils dreimal beantwortet: **300 Anfragen**, nur englische Originalfragen mit Konfidenz. Die Auswahl wurde vor den Antworten in Git festgehalten. Kosten laut API: **0,00601487 USD**, innerhalb des Rahmens von 1 USD.
+
+| Modell | Richtige Antworten | Gültige Konfidenzwerte |
+| --- | ---: | ---: |
+| Qwen 30B Instruct | 139/150 | 150/150 |
+| Qwen 235B Instruct | 142/150 | 146/150 |
+
+Die falschen Antworten konzentrieren sich auf wenige Ursprungsfragen. Die Zahlen sind beschreibende Vortestergebnisse und keine abgesicherte Modellüberlegenheit. Vier Konfidenzfelder waren formal ungültig und wurden nicht repariert. Der Sprachvergleich ist weiterhin offen.
+
+- [Vorabplan](docs/screening/2026-12-06/VORABPLAN.txt), [Zufallsauswahl](docs/screening/2026-12-06/selection.json) und [Chronologie](docs/screening/2026-12-06/CHRONOLOGIE.json)
+- [Bericht](docs/screening/2026-12-06/results/BERICHT.txt), [alle Einzelgruppen und Wiederholungen](docs/screening/2026-12-06/results/summary.json) und [wissenschaftliche Einordnung](docs/screening/2026-12-06/results/ERKENNTNISSE.txt)
+- [Archiv-Prüfsummen](docs/screening/2026-12-06/results/ARCHIV_MANIFEST.json)
+
+Die vollständigen Rohantworten liegen lokal unter `backend/output/fts_screening_2026-12-06/` und zusätzlich im ZIP-Archiv außerhalb dieses Repositorys. Der vorherige Technikpilot bleibt unverändert erhalten. Nächste Entscheidungen betreffen Ausgabeformat, fehlende Konfidenzwerte, Bedeutungskontrolle der Sprachvarianten und die Hauptstudienplanung. Weitere Modellanfragen sind nicht gestartet.
 
 ## Nächste Schritte
 

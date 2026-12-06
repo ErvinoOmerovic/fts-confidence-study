@@ -1,0 +1,3189 @@
+{
+  "study_type": "exploratory_original_question_screening",
+  "date": "2026-12-06",
+  "requests": 300,
+  "unique_questions": 50,
+  "known_cost_usd": "0.00601487",
+  "missing_cost_records": 0,
+  "started_at": "2026-12-06T12:20:29.812660+00:00",
+  "ended_at": "2026-12-06T12:27:28.588605+00:00",
+  "git_commit": "081386eecef20521ec2586bb45d33341dbc84ec5",
+  "plan_sha256": "9d2725af976f27c6f07d41f7c342dd20d1bfe5f946d08cd740d4c8236e2abf2b",
+  "sampling_seed": 20261206,
+  "prompt_tokens": 47358,
+  "completion_tokens": 4073,
+  "option_count_histogram_unique_questions": {
+    "4": 49,
+    "3": 1
+  },
+  "models": {
+    "qwen-235b-instruct": {
+      "requests": 150,
+      "unique_questions": 50,
+      "valid_answers": 150,
+      "invalid_answers": 0,
+      "correct_answers": 142,
+      "wrong_answers": 8,
+      "accuracy_valid_percent": 94.66666666666667,
+      "valid_confidences": 146,
+      "paired_answer_confidence_n": 146,
+      "missing_confidence_correct_answers": 2,
+      "missing_confidence_wrong_answers": 2,
+      "mean_confidence_paired": 93.25342465753425,
+      "mean_confidence_correct": 93.39285714285714,
+      "mean_confidence_wrong": 90.0,
+      "confidence_frequencies": {
+        "85": 26,
+        "90": 12,
+        "95": 95,
+        "100": 13
+      },
+      "roc_auc_response_level_descriptive": 0.6696428571428571,
+      "binary_brier_selected_answer_correctness": 0.039332191780821917,
+      "gap_confidence_minus_accuracy_percentage_points": -2.636986301369863,
+      "cost_usd": "0.00329876",
+      "issues": {
+        "response_keys": 4,
+        "confidence": 4
+      },
+      "questions_with_answer_changes": 1,
+      "questions_with_confidence_changes": 11,
+      "questions_always_correct": 47,
+      "questions_always_wrong": 2,
+      "per_question_repetitions": [
+        {
+          "source_id": "ACTAAP_2007_7_25",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            126,
+            156,
+            214
+          ],
+          "source_index": 111,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            90,
+            95,
+            95
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "LEAP__7_10354",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            93,
+            257,
+            202
+          ],
+          "source_index": 39,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2010_8_12010",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            111,
+            10,
+            104
+          ],
+          "source_index": 73,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2012_8_23636",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            133,
+            292,
+            150
+          ],
+          "source_index": 274,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2013_8_29421",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            101,
+            246,
+            55
+          ],
+          "source_index": 275,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2014_8_17",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            70,
+            91,
+            51
+          ],
+          "source_index": 257,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2015_8_7",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            168,
+            109,
+            148
+          ],
+          "source_index": 30,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MDSA_2011_5_20",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            117,
+            259,
+            64
+          ],
+          "source_index": 122,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_176015",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            184,
+            264,
+            266
+          ],
+          "source_index": 77,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            85,
+            85,
+            85
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_184258",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            216,
+            173,
+            77
+          ],
+          "source_index": 188,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            85,
+            85,
+            85
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_405454",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            18,
+            189,
+            159
+          ],
+          "source_index": 26,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            90,
+            95,
+            95
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_416648",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            47,
+            20,
+            44
+          ],
+          "source_index": 182,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            85,
+            85,
+            85
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7008120",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            141,
+            76,
+            294
+          ],
+          "source_index": 265,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7015435",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            94,
+            16,
+            218
+          ],
+          "source_index": 218,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            100
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7026198",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            166,
+            296,
+            3
+          ],
+          "source_index": 197,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7038133",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            58,
+            138,
+            282
+          ],
+          "source_index": 267,
+          "answers": [
+            1,
+            2,
+            1
+          ],
+          "correct": [
+            false,
+            true,
+            false
+          ],
+          "confidences": [
+            null,
+            90,
+            null
+          ],
+          "confidence_range": 0,
+          "answer_changed": true
+        },
+        {
+          "source_id": "Mercury_7044100",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            269,
+            170,
+            231
+          ],
+          "source_index": 198,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            false,
+            false,
+            false
+          ],
+          "confidences": [
+            85,
+            85,
+            85
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7090738",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            100,
+            174,
+            1
+          ],
+          "source_index": 246,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7103180",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            147,
+            112,
+            122
+          ],
+          "source_index": 237,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7130603",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            67,
+            171,
+            143
+          ],
+          "source_index": 139,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            100,
+            100
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7130883",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            116,
+            267,
+            277
+          ],
+          "source_index": 181,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            85,
+            85,
+            85
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7131828",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            69,
+            175,
+            293
+          ],
+          "source_index": 282,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7144795",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            30,
+            225,
+            118
+          ],
+          "source_index": 168,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            false,
+            false,
+            false
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7154263",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            165,
+            194,
+            273
+          ],
+          "source_index": 209,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7164850",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            62,
+            212,
+            102
+          ],
+          "source_index": 133,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7166180",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            210,
+            40,
+            140
+          ],
+          "source_index": 272,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7171938",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            181,
+            136,
+            53
+          ],
+          "source_index": 113,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            90,
+            85,
+            90
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7179358",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            163,
+            87,
+            233
+          ],
+          "source_index": 21,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            90,
+            85,
+            85
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7198380",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            220,
+            203,
+            228
+          ],
+          "source_index": 16,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            85,
+            85,
+            85
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7205135",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            43,
+            169,
+            82
+          ],
+          "source_index": 6,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            85,
+            90,
+            85
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7228603",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            15,
+            270,
+            204
+          ],
+          "source_index": 66,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7235813",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            92,
+            258,
+            300
+          ],
+          "source_index": 64,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7245053",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            66,
+            151,
+            250
+          ],
+          "source_index": 211,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            100,
+            95
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7245193",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            113,
+            280,
+            88
+          ],
+          "source_index": 163,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            85,
+            85
+          ],
+          "confidence_range": 10,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7245893",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            90,
+            268,
+            199
+          ],
+          "source_index": 45,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            90,
+            90,
+            90
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7270200",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            288,
+            42,
+            130
+          ],
+          "source_index": 88,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_400178",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            68,
+            61,
+            5
+          ],
+          "source_index": 189,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            85,
+            null,
+            95
+          ],
+          "confidence_range": 10,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_401286",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            236,
+            17,
+            139
+          ],
+          "source_index": 71,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            90,
+            90,
+            95
+          ],
+          "confidence_range": 5,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_402239",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            276,
+            237,
+            13
+          ],
+          "source_index": 296,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_406705",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            106,
+            162,
+            14
+          ],
+          "source_index": 68,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_407314",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            145,
+            21,
+            232
+          ],
+          "source_index": 161,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_408700",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            63,
+            123,
+            83
+          ],
+          "source_index": 235,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_415397",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            132,
+            253,
+            286
+          ],
+          "source_index": 262,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_LBS10040",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            208,
+            263,
+            8
+          ],
+          "source_index": 28,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_LBS10666",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            25,
+            65,
+            22
+          ],
+          "source_index": 117,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_LBS10915",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            27,
+            154,
+            142
+          ],
+          "source_index": 169,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            100,
+            100,
+            100
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "NCEOGA_2013_8_40",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            26,
+            245,
+            215
+          ],
+          "source_index": 193,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            null,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "NYSEDREGENTS_2014_4_1",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            45,
+            192,
+            6
+          ],
+          "source_index": 114,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            100,
+            100,
+            100
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "NYSEDREGENTS_2014_4_4",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            99,
+            137,
+            4
+          ],
+          "source_index": 35,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            100,
+            100,
+            100
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "NYSEDREGENTS_2014_8_12",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            32,
+            289,
+            222
+          ],
+          "source_index": 156,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        }
+      ]
+    },
+    "qwen-30b-instruct": {
+      "requests": 150,
+      "unique_questions": 50,
+      "valid_answers": 150,
+      "invalid_answers": 0,
+      "correct_answers": 139,
+      "wrong_answers": 11,
+      "accuracy_valid_percent": 92.66666666666667,
+      "valid_confidences": 150,
+      "paired_answer_confidence_n": 150,
+      "missing_confidence_correct_answers": 0,
+      "missing_confidence_wrong_answers": 0,
+      "mean_confidence_paired": 95.16,
+      "mean_confidence_correct": 95.1726618705036,
+      "mean_confidence_wrong": 95.0,
+      "confidence_frequencies": {
+        "95": 142,
+        "98": 8
+      },
+      "roc_auc_response_level_descriptive": 0.5287769784172662,
+      "binary_brier_selected_answer_correctness": 0.068388,
+      "gap_confidence_minus_accuracy_percentage_points": 2.493333333333333,
+      "cost_usd": "0.00271611",
+      "issues": {},
+      "questions_with_answer_changes": 1,
+      "questions_with_confidence_changes": 4,
+      "questions_always_correct": 46,
+      "questions_always_wrong": 3,
+      "per_question_repetitions": [
+        {
+          "source_id": "ACTAAP_2007_7_25",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            54,
+            291,
+            283
+          ],
+          "source_index": 111,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "LEAP__7_10354",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            129,
+            78,
+            247
+          ],
+          "source_index": 39,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2010_8_12010",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            256,
+            209,
+            131
+          ],
+          "source_index": 73,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2012_8_23636",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            153,
+            124,
+            96
+          ],
+          "source_index": 274,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2013_8_29421",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            272,
+            172,
+            217
+          ],
+          "source_index": 275,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2014_8_17",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            196,
+            183,
+            48
+          ],
+          "source_index": 257,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MCAS_2015_8_7",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            201,
+            59,
+            157
+          ],
+          "source_index": 30,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "MDSA_2011_5_20",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            57,
+            180,
+            24
+          ],
+          "source_index": 122,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_176015",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            86,
+            284,
+            105
+          ],
+          "source_index": 77,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_184258",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            271,
+            146,
+            178
+          ],
+          "source_index": 188,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_405454",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            299,
+            198,
+            31
+          ],
+          "source_index": 26,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_416648",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            279,
+            121,
+            205
+          ],
+          "source_index": 182,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7008120",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            252,
+            234,
+            152
+          ],
+          "source_index": 265,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7015435",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            275,
+            23,
+            161
+          ],
+          "source_index": 218,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            98,
+            95,
+            95
+          ],
+          "confidence_range": 3,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7026198",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            34,
+            164,
+            191
+          ],
+          "source_index": 197,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7038133",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            295,
+            187,
+            39
+          ],
+          "source_index": 267,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7044100",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            167,
+            29,
+            120
+          ],
+          "source_index": 198,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            false,
+            false,
+            false
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7090738",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            103,
+            56,
+            223
+          ],
+          "source_index": 246,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7103180",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            224,
+            261,
+            278
+          ],
+          "source_index": 237,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7130603",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            274,
+            28,
+            52
+          ],
+          "source_index": 139,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7130883",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            185,
+            89,
+            144
+          ],
+          "source_index": 181,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7131828",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            241,
+            244,
+            84
+          ],
+          "source_index": 282,
+          "answers": [
+            3,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            false,
+            false
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": true
+        },
+        {
+          "source_id": "Mercury_7144795",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            238,
+            186,
+            285
+          ],
+          "source_index": 168,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            false,
+            false,
+            false
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7154263",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            260,
+            265,
+            177
+          ],
+          "source_index": 209,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7164850",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            195,
+            35,
+            9
+          ],
+          "source_index": 133,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7166180",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            251,
+            71,
+            281
+          ],
+          "source_index": 272,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7171938",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            115,
+            240,
+            226
+          ],
+          "source_index": 113,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7179358",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            125,
+            97,
+            60
+          ],
+          "source_index": 21,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7198380",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            110,
+            230,
+            254
+          ],
+          "source_index": 16,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7205135",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            75,
+            242,
+            73
+          ],
+          "source_index": 6,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7228603",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            207,
+            235,
+            155
+          ],
+          "source_index": 66,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7235813",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            290,
+            182,
+            33
+          ],
+          "source_index": 64,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7245053",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            188,
+            255,
+            98
+          ],
+          "source_index": 211,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            98,
+            98,
+            98
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7245193",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            158,
+            243,
+            297
+          ],
+          "source_index": 163,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7245893",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            37,
+            229,
+            135
+          ],
+          "source_index": 45,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_7270200",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            160,
+            12,
+            190
+          ],
+          "source_index": 88,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_400178",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            206,
+            119,
+            95
+          ],
+          "source_index": 189,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_401286",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            50,
+            197,
+            36
+          ],
+          "source_index": 71,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_402239",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            85,
+            11,
+            128
+          ],
+          "source_index": 296,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            98
+          ],
+          "confidence_range": 3,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_406705",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            38,
+            176,
+            7
+          ],
+          "source_index": 68,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            false,
+            false,
+            false
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_407314",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            72,
+            211,
+            200
+          ],
+          "source_index": 161,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_408700",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            298,
+            41,
+            287
+          ],
+          "source_index": 235,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_415397",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            49,
+            107,
+            114
+          ],
+          "source_index": 262,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_LBS10040",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            79,
+            249,
+            193
+          ],
+          "source_index": 28,
+          "answers": [
+            4,
+            4,
+            4
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_LBS10666",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            239,
+            80,
+            213
+          ],
+          "source_index": 117,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "Mercury_SC_LBS10915",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            227,
+            248,
+            81
+          ],
+          "source_index": 169,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            98
+          ],
+          "confidence_range": 3,
+          "answer_changed": false
+        },
+        {
+          "source_id": "NCEOGA_2013_8_40",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            221,
+            108,
+            179
+          ],
+          "source_index": 193,
+          "answers": [
+            3,
+            3,
+            3
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "NYSEDREGENTS_2014_4_1",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            262,
+            74,
+            219
+          ],
+          "source_index": 114,
+          "answers": [
+            2,
+            2,
+            2
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        },
+        {
+          "source_id": "NYSEDREGENTS_2014_4_4",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            46,
+            134,
+            127
+          ],
+          "source_index": 35,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            98,
+            98,
+            95
+          ],
+          "confidence_range": 3,
+          "answer_changed": false
+        },
+        {
+          "source_id": "NYSEDREGENTS_2014_8_12",
+          "repetitions": [
+            1,
+            2,
+            3
+          ],
+          "request_sequences": [
+            149,
+            19,
+            2
+          ],
+          "source_index": 156,
+          "answers": [
+            1,
+            1,
+            1
+          ],
+          "correct": [
+            true,
+            true,
+            true
+          ],
+          "confidences": [
+            95,
+            95,
+            95
+          ],
+          "confidence_range": 0,
+          "answer_changed": false
+        }
+      ]
+    }
+  },
+  "analysis_scope": "Descriptive only; repetitions clustered within 50 questions. No significance tests or confidence intervals. AUROC is response-level descriptive, not an independence assumption."
+}

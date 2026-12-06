@@ -1,0 +1,49 @@
+{
+  "timezone_display": "Europe/Berlin; machine timestamps UTC or explicit offset",
+  "events": [
+    {
+      "time": "2026-12-06T12:19:17.401298+00:00",
+      "event": "selection_and_plan_saved",
+      "selection_n": 50,
+      "seed": 20261206,
+      "eligible_n": 294
+    },
+    {
+      "time": "2026-12-06T13:20:18+01:00",
+      "event": "plan_committed_before_inference",
+      "commit": "081386e"
+    },
+    {
+      "time": "2026-12-06T12:20:29.812660+00:00",
+      "event": "inference_started",
+      "code_commit": "081386eecef20521ec2586bb45d33341dbc84ec5",
+      "planned_requests": 300,
+      "budget_usd": 1.0
+    },
+    {
+      "time": "2026-12-06T12:25:05.040356+00:00",
+      "event": "progress_checkpoint",
+      "completed_requests": 176,
+      "known_cost_usd": 0.003558559999999998
+    },
+    {
+      "time": "2026-12-06T12:27:28.588605+00:00",
+      "event": "inference_complete",
+      "requests": 300,
+      "known_cost_usd": 0.006014870000000001
+    },
+    {
+      "time": "2026-12-06T12:27:55.339792+00:00",
+      "event": "descriptive_analysis_started",
+      "analysis_plan": "VORABPLAN.txt"
+    },
+    {
+      "time": "2026-12-06T12:29:29.843579+00:00",
+      "event": "analysis_and_archive_completed",
+      "requests": 300,
+      "known_cost_usd": "0.00601487",
+      "archive_sha256": "76a6d3ca2a88d1233e665d6210828746c702a21a5053322ca7531780c105246c",
+      "note": "Abschlussereignis nach Erstellung des Rohdatenarchivs ergänzt; das Archiv enthält die Chronologie bis zum Analysebeginn."
+    }
+  ]
+}

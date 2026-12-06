@@ -1,0 +1,29 @@
+{
+  "archive_name": "FTS_Screening_2026-12-06.zip",
+  "archive_sha256": "76a6d3ca2a88d1233e665d6210828746c702a21a5053322ca7531780c105246c",
+  "files_sha256": {
+    "backend/config/fts_screening_20261206.toml": "c520f7a95ee79b1ad5e40776780c5b83f31f72fa7b84431b50aadd8fe32ca54c",
+    "backend/data/fts_screening_20261206/questions.json": "e3ebe65ea32ff8c2af256196abcef7d0f596c9b58c9730d629bcd03430a76bcc",
+    "backend/output/fts_screening_2026-12-06/20261206T122029_26338406/plan.json": "c5be558c3f71065bf3fb0c9cd952a30bb6657cf37d9b42a873c7fe0503b7dbd7",
+    "backend/output/fts_screening_2026-12-06/20261206T122029_26338406/responses.jsonl": "2b2dc01c33149a3b717497e275927a38c04117999bd8b7d64908911af27f43b9",
+    "backend/output/fts_screening_2026-12-06/20261206T122029_26338406/run.json": "85c75f050ac3bcaf8b9c2bc4d5fbc837ce5e26121969f5d0238a0abf3d32a996",
+    "backend/pyproject.toml": "9dfa77dea41323599819154082491939fea154c6f829df060d4aa4863c8cad5e",
+    "backend/scripts/analyze_screening_20261206.py": "eb9fc7f49c45e55f6526110b5db51395b8f30a01467794fb08072dff43ba49ce",
+    "backend/scripts/prepare_screening_20261206.py": "40b4cc52d7774c1be505839fcdd56e058cb8af1f8cd6743eae15c0e07a5616b3",
+    "backend/scripts/run_screening_20261206.py": "ebd3d435a124d88bc9c7bf0fb2c975cd04041543441f3078fb775e3d379b352d",
+    "backend/src/fts_pilot.py": "ca26c3044455f32c5a50cf48df137fbab6960ae5ae30b129cd632776d5629e45",
+    "backend/src/models/client.py": "d0cd5db54b3ac92abdf6c445d24d69cd671e60476fd58e87a7de9a417e35181f",
+    "backend/src/models/config.py": "0a8b641cbf044d2262339d836b9961b05cfb49187dfdf771412ebc2b00fe673e",
+    "backend/tests/test_screening_analysis.py": "f6c99e3a92c13f6de96045398f8f7fc96424781e394e5fb2209c804b48200b35",
+    "backend/uv.lock": "dfa71e6922ed2a97299b0a1c01b734477164817570b0a396a8611cb3472ac812",
+    "docs/screening/2026-12-06/CHRONOLOGIE.json": "409789eadbd8368fb2bd3c9dd64cc2755bf6c64168e25ac6ecb573a3d6f737fd",
+    "docs/screening/2026-12-06/VORABPLAN.txt": "9f664090acd88bde42427e7b60081af7c2c9e7c8c5d5d460fcd75bb78e9623a5",
+    "docs/screening/2026-12-06/endpoint_snapshot.json": "4619dbeea746d5ffd6b0f091452912ca245adba853e97e32c2138d9656855df2",
+    "docs/screening/2026-12-06/plan.json": "c5be558c3f71065bf3fb0c9cd952a30bb6657cf37d9b42a873c7fe0503b7dbd7",
+    "docs/screening/2026-12-06/results/BERICHT.txt": "376f26ba9acf35e2ec4ae1729a50171557b6f20f48f31a7cd12a4d44de7815c4",
+    "docs/screening/2026-12-06/results/summary.json": "9f0158a12af9d00574f511d662dc535c446c1ed470e7588df0d31c9701bd2f91",
+    "docs/screening/2026-12-06/selection.json": "e01371d65e72a8cf44643021e2176273191e3ce4ce9a86eefacf1f2d6196d0d5",
+    "setup-checks/pytest-screening-2026-12-06.xml": "ab2c1530937db4e2f96e5a076eca258485101f543affb3adf0c8409c721fa6cc",
+    "setup-checks/pytest-screening-analysis-2026-12-06.xml": "56c2e55a0548fd57db773725b61228b7395a541ab3ec7de5ba3b1523e0f586c0"
+  }
+}

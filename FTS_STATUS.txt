@@ -99,3 +99,15 @@ Bericht, Ergebnisse und Grenzen: docs/pilot-results/2026-12-04/.
 Vollständiges lokales Archiv: Documents/ChatGPT/FTS/results/FTS_Pilot_2026-12-04.zip.
 Rohdaten bleiben lokal. Aggregierte Ergebnisse und Hashmanifest sind versioniert.
 Eine unabhängige gemeinsame Datensicherung muss die Gruppe zusätzlich vereinbaren.
+
+ORIGINALFRAGEN-VORTEST AM 6. DEZEMBER 2026 ABGESCHLOSSEN
+50 Zufallsfragen aus 294 ungenutzten Validierungsfragen; Seed 20261206.
+300 echte Anfragen: zwei Modelle, je drei Wiederholungen, nur Original mit Konfidenz.
+Alle Antworten gültig; Qwen 30B 139/150, Qwen 235B 142/150 richtig.
+Vier formal fehlende Konfidenzwerte bei Qwen 235B, unverändert als fehlend behandelt.
+Gemeldete Kosten: 0,00601487 USD; keine API-Fehler oder Wiederholungsanfragen.
+Vorabplan und Auswahl in Commit 081386e vor der Ausführung festgehalten.
+224 Tests, Ruff und Mypy erfolgreich. Berichte und Chronologie: docs/screening/2026-12-06/.
+Vollständiges lokales ZIP: Documents/ChatGPT/FTS/results/FTS_Screening_2026-12-06.zip.
+Keine Sprachvarianten im neuen Vortest, keine nachträgliche Auswahl nach Ergebnis.
+Weitere Protokollentscheidungen und Hauptstudie bleiben offen.
