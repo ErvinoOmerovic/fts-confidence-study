@@ -1,0 +1,18 @@
+{
+  "recorded_at_utc": "2026-12-07T09:38:19.403834+00:00",
+  "state": "completed_with_missing_responses",
+  "planned_attempts": 1500,
+  "attempts": 1500,
+  "responses": 1498,
+  "provider_errors": 2,
+  "known_cost_usd": "0.02930105",
+  "unknown_failure_cost_reserve_usd": 0.001256,
+  "global_budget_usd": 1,
+  "full_descriptive_analysis_completed": true,
+  "material_validation_complete": false,
+  "manually_checked_variants": 12,
+  "unchecked_variants": 138,
+  "research_scope": "exploratory_method_pilot",
+  "main_study_started": false,
+  "pushed": false
+}

@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-12-07T09:12:51.417769+00:00",
+  "incident": "provider_timeout",
+  "sequence": 847,
+  "model_alias": "qwen-30b-instruct",
+  "source_id": "MDSA_2011_5_20",
+  "condition": "typo_en",
+  "timeout_seconds": 60,
+  "known_cost_usd": "0.01663591",
+  "unknown_failure_reserve_usd": "0.001256",
+  "failed_request_repeated": false,
+  "previous_scope_stopped_as_required": true
+}

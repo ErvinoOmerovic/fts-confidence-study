@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "packet_id": "FTS_Material_20261207_Quellfragen",
+  "dataset_sha256": "4b35e002e674509807ec2d715c8c63e7882ac3f9079b2eb1e6f3e726f8601bd0",
+  "reviewer": "",
+  "recorded_at_utc": null,
+  "decisions": [
+    {
+      "source_id": "Mercury_7171938",
+      "review_number": 3,
+      "official_answer": 4,
+      "proposal": "pending",
+      "notes": ""
+    },
+    {
+      "source_id": "Mercury_7044100",
+      "review_number": 20,
+      "official_answer": 3,
+      "proposal": "pending",
+      "notes": ""
+    },
+    {
+      "source_id": "Mercury_7144795",
+      "review_number": 35,
+      "official_answer": 4,
+      "proposal": "pending",
+      "notes": ""
+    }
+  ],
+  "final_release": "pending"
+}

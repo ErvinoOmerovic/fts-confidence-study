@@ -1,0 +1,16 @@
+{
+  "recorded_at_utc": "2026-12-07T08:00:19.850912+00:00",
+  "state": "prepared_before_live",
+  "plan_sha256": "a626c49ad2750135d558d75e868a90ddff7da7659e8d3cc040089f04f73182c2",
+  "requests": 8,
+  "budget_usd": 0.01,
+  "reserve_usd": 0.005024,
+  "git_commit": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "data_sha256": "896234ae49b1e279f4d06ef207dc190dbeb353a0caeb50fa4bbde3b3f8914896",
+  "config_sha256": "f5044ac3251091722907b6eae8d1d168e5011a9753f00c7aee495768d2782478",
+  "pilot_code_sha256": "92d3d6ae139e25c837085cd814534bfc836311b343a165fb01b14ac0e4fa93f3",
+  "larger_dataset_sha256_before": "4b35e002e674509807ec2d715c8c63e7882ac3f9079b2eb1e6f3e726f8601bd0",
+  "original_pending_format_dataset_sha256": "d2c9cc233bf1e753970745c51194bb553e19d36af30d2d2a7ee6a872e6157ab0",
+  "plan_matches_previous_requests_except_authorization": true,
+  "api_calls_started": false
+}

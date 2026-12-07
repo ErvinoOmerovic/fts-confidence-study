@@ -1,0 +1,108 @@
+{
+  "recorded_at_utc": "2026-12-07T08:05:08.850420+00:00",
+  "plan_sha256": "a626c49ad2750135d558d75e868a90ddff7da7659e8d3cc040089f04f73182c2",
+  "git_commit": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "source_snapshot_captures_uncommitted_code": true,
+  "files": [
+    {
+      "archive_path": "AGENTS.md",
+      "sha256": "9c6e0c2f7f80bbc105e0d91fea6ed98fb853933a2f8bc2edc94c86323bdf26f9",
+      "bytes": 1300
+    },
+    {
+      "archive_path": "README.md",
+      "sha256": "a1725bb3f6d1c06a48143e10538bb091b0d9ab4b7041b21d4035659d99db4741",
+      "bytes": 20999
+    },
+    {
+      "archive_path": "backend/config/fts_format_check_20261207.toml",
+      "sha256": "f5044ac3251091722907b6eae8d1d168e5011a9753f00c7aee495768d2782478",
+      "bytes": 1598
+    },
+    {
+      "archive_path": "backend/data/fts_format_check_20261207/questions.json",
+      "sha256": "896234ae49b1e279f4d06ef207dc190dbeb353a0caeb50fa4bbde3b3f8914896",
+      "bytes": 2941
+    },
+    {
+      "archive_path": "backend/output/fts_format_check_2026-12-07/20261207T080220_ea93bffd/plan.json",
+      "sha256": "01478c2b253a71603ed15b92c26d150756242562254f59786f578bfde15e5a2c",
+      "bytes": 20962
+    },
+    {
+      "archive_path": "backend/output/fts_format_check_2026-12-07/20261207T080220_ea93bffd/responses.jsonl",
+      "sha256": "2a8f33d946f019cfd790c236ca16a4d2b27ecfb813ca1f6144d343d16bbaf5fc",
+      "bytes": 24906
+    },
+    {
+      "archive_path": "backend/output/fts_format_check_2026-12-07/20261207T080220_ea93bffd/run.json",
+      "sha256": "9e7f0ea938f8c03aa9e54b78b60fecc309e92a33930f094e40008160c0bba7aa",
+      "bytes": 436
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/BERICHT.txt",
+      "sha256": "fd848df12d546783bbef23648ce05a6bcb40a484d766e70f5e710e7e5ffe25c9",
+      "bytes": 4811
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/CHRONOLOGIE.json",
+      "sha256": "c2f7651d124d10265a40dc564f9aecb22e550815307bac868de7983ec95e1549",
+      "bytes": 1033
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/EINZELERGEBNISSE.tsv",
+      "sha256": "faa9cb9e6c5a4a40887570710270bf421ec0e9b7874bb98d9a9d70093c26ae07",
+      "bytes": 625
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/EXECUTION.json",
+      "sha256": "10ee058128d9b9e67fa7ebb9b6fa423847b9b239a52d0918e6dc975d69ba39f2",
+      "bytes": 622
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/PREFLIGHT.json",
+      "sha256": "9de5d74654991cb32d533e9b4ed6c4676e2739cf725a84b460e78da29c7b3f58",
+      "bytes": 876
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/VORABPLAN.txt",
+      "sha256": "84d6aa79b863286b108a2ea408bc477955a24a041e2f4f26bc0011a12ec8b233",
+      "bytes": 2955
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/analyze_format_check.py",
+      "sha256": "96d586a20abea16ae7a9206f1fb44b62dcbe7333bde1989aac621ba9b0f71f96",
+      "bytes": 16364
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/endpoint_snapshot.json",
+      "sha256": "229370d6cb92cf77d49457ca4653e9f789d6960ac20abf9039719d926f6f8a5a",
+      "bytes": 3271
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/plan.json",
+      "sha256": "01478c2b253a71603ed15b92c26d150756242562254f59786f578bfde15e5a2c",
+      "bytes": 20962
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/run_format_check.py",
+      "sha256": "9938ce08e2677853aad30130ed6d374aab9b5b5e81b3f681ea6b005e33ece7e4",
+      "bytes": 3430
+    },
+    {
+      "archive_path": "docs/format-check/2026-12-07/summary.json",
+      "sha256": "f699ae95e12a8cd08d3e613bf5d689e18ab7401e6fdf10bf1723d910ed968a28",
+      "bytes": 2570
+    },
+    {
+      "archive_path": "setup-checks/pytest-format-check-2026-12-07.xml",
+      "sha256": "bb37afe8fcb2776a8755f41d85ea2cfd3616598f789a46ace391f47e162e33ba",
+      "bytes": 31782
+    },
+    {
+      "archive_path": "source-snapshot.zip",
+      "sha256": "7255724864cb72d4d7ba24e41b24b74c5503e0291efc98e09268247f345af21a",
+      "bytes": 283688
+    }
+  ]
+}

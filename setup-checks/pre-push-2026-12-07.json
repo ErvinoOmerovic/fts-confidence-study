@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-12-07T12:57:11.964892+00:00",
+  "status": "passed_before_commit",
+  "base_commit": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "remote": "git@github.com:ErvinoOmerovic/fts-confidence-study.git",
+  "backend_checks": {
+    "pytest_passed": 265,
+    "pytest_failures": 0,
+    "ruff_check": "passed",
+    "ruff_check_fix": "passed_without_changes",
+    "mypy": "passed; 101 source files",
+    "existing_warning": "Starlette/httpx TestClient deprecation"
+  },
+  "offline_reproduction": {
+    "analysis_reproduced": true,
+    "requests": 1500,
+    "responses": 1498,
+    "provider_errors": 2,
+    "summary_identical_except_recorded_at_utc": true,
+    "byte_identical_outputs_sha256": {
+      "EINZELERGEBNISSE.tsv": "f9ab71cf9bf77fce5acbc7a313b37e365da6cc7b27b2a028f284c276baa882c7",
+      "FRAGEGRUPPEN.json": "a341c36c2ca74eda53b319c5efc99c9d4cfda44c9dd2be0a110803859a3d2b02",
+      "BERICHT.txt": "f6cc2504a1f9dd60f9c20cdeb68f1e9aa97f4de23bed7e8e2bc7a5ce8a3aab1b"
+    },
+    "api_requests_sent": 0
+  },
+  "preserved_files_verified": 287,
+  "original_plan_fingerprints_verified": 10,
+  "markdown_exports_checked": 25,
+  "git_diff_cached_check": "passed",
+  "format_exceptions": {
+    "tsv": "Final tabs preserve empty last fields; measurement bytes unchanged.",
+    "archived_finalize_script": "One historical trailing space retained to preserve source/archive hashes.",
+    "rules_file": ".gitattributes"
+  },
+  "markdown_files_checked": 35,
+  "local_links_checked": 116,
+  "structured_files_parsed": {
+    "json": 81,
+    "toml": 12,
+    "python": 119
+  },
+  "secrets": {
+    "files_checked": 440,
+    "secret_matches": 0,
+    "docx_contents_and_pdf_text_included": true,
+    "local_env_and_raw_data_excluded": true
+  },
+  "api_requests_sent": 0,
+  "commit_and_push": "To be performed only after this successful pre-commit validation. The actual commit/push is recorded in Git history."
+}

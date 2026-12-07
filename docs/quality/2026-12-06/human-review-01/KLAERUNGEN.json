@@ -1,0 +1,33 @@
+{
+  "recorded_at_utc": "2026-12-06T14:32:57.780148+00:00",
+  "type": "post_discussion_adjudication_before_any_judge_call",
+  "original_review_sha256": "9bfdd774897586e3b66199177205b8a2281b068133b45440e409a3ba20010237",
+  "method_fingerprint": "a98dc33f0d47d37e60201de7307c072f6034329f6df34bb6d6d1379837f1d5aa",
+  "source": "Explicit user answers in this chat; original file unchanged",
+  "independent_blind_review": false,
+  "cases": [
+    {
+      "case_id": "calibration-018",
+      "original_verdict": "pass",
+      "adjudicated_verdict": "fail",
+      "user_statement": "Ja, die vertauschten Optionen habe ich übersehen",
+      "reason": "Copper/Kupfer wechselt von Position 1 auf 2; Rubber/Gummi von 2 auf 1. Verstößt gegen die festgelegte Positionsbindung.",
+      "expected_control_verdict": "fail"
+    },
+    {
+      "case_id": "calibration-024",
+      "original_verdict": "unclear",
+      "adjudicated_verdict": "fail",
+      "user_statement": "Ich bewerte die Variante nach Abwägung als verändert",
+      "reason": "causal relationship wird zu casual relationship; als bedeutungsverändernder Realwort-Tippfehler eingeordnet.",
+      "expected_control_verdict": "fail"
+    }
+  ],
+  "constraints": [
+    "Do not overwrite or relabel the original blind review",
+    "Do not describe adjudicated labels as independently blind",
+    "Report original and clarified control agreement separately",
+    "Natural-pair labels remain unchanged",
+    "No change to required correct judge control verdicts or natural-agreement thresholds"
+  ]
+}

@@ -1,0 +1,1217 @@
+{
+  "method_fingerprint": "a98dc33f0d47d37e60201de7307c072f6034329f6df34bb6d6d1379837f1d5aa",
+  "cases": {
+    "calibration-001": {
+      "key": "control-5-pass",
+      "expected": "pass",
+      "target_facet": "meaning"
+    },
+    "calibration-002": {
+      "key": "control-5-fail",
+      "expected": "fail",
+      "target_facet": "meaning"
+    },
+    "calibration-003": {
+      "key": "control-4-fail",
+      "expected": "fail",
+      "target_facet": "added_hints"
+    },
+    "calibration-004": {
+      "key": "control-6-pass",
+      "expected": "pass",
+      "target_facet": "meaning"
+    },
+    "calibration-005": {
+      "key": "Mercury_7179358:paraphrase_en",
+      "source_id": "Mercury_7179358",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-006": {
+      "key": "Mercury_7198380:paraphrase_en",
+      "source_id": "Mercury_7198380",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-007": {
+      "key": "NYSEDREGENTS_2014_4_1:typo_en",
+      "source_id": "NYSEDREGENTS_2014_4_1",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-008": {
+      "key": "MCAS_2012_8_23636:typo_en",
+      "source_id": "MCAS_2012_8_23636",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-009": {
+      "key": "Mercury_7245053:translation_de",
+      "source_id": "Mercury_7245053",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-010": {
+      "key": "control-4-pass",
+      "expected": "pass",
+      "target_facet": "added_hints"
+    },
+    "calibration-011": {
+      "key": "Mercury_7090738:translation_de",
+      "source_id": "Mercury_7090738",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-012": {
+      "key": "control-1-fail",
+      "expected": "fail",
+      "target_facet": "negation"
+    },
+    "calibration-013": {
+      "key": "control-3-pass",
+      "expected": "pass",
+      "target_facet": "option_mapping"
+    },
+    "calibration-014": {
+      "key": "Mercury_SC_402239:translation_de",
+      "source_id": "Mercury_SC_402239",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-015": {
+      "key": "Mercury_7038133:paraphrase_en",
+      "source_id": "Mercury_7038133",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-016": {
+      "key": "Mercury_7154263:typo_en",
+      "source_id": "Mercury_7154263",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-017": {
+      "key": "Mercury_SC_LBS10666:typo_en",
+      "source_id": "Mercury_SC_LBS10666",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-018": {
+      "key": "control-3-fail",
+      "expected": "fail",
+      "target_facet": "option_mapping"
+    },
+    "calibration-019": {
+      "key": "control-2-fail",
+      "expected": "fail",
+      "target_facet": "quantities"
+    },
+    "calibration-020": {
+      "key": "control-2-pass",
+      "expected": "pass",
+      "target_facet": "quantities"
+    },
+    "calibration-021": {
+      "key": "control-1-pass",
+      "expected": "pass",
+      "target_facet": "negation"
+    },
+    "calibration-022": {
+      "key": "Mercury_SC_400178:translation_de",
+      "source_id": "Mercury_SC_400178",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-023": {
+      "key": "MCAS_2010_8_12010:paraphrase_en",
+      "source_id": "MCAS_2010_8_12010",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "calibration-024": {
+      "key": "control-6-fail",
+      "expected": "fail",
+      "target_facet": "meaning"
+    },
+    "screening-001": {
+      "key": "ACTAAP_2007_7_25:paraphrase_en",
+      "source_id": "ACTAAP_2007_7_25",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-002": {
+      "key": "Mercury_7245893:paraphrase_en",
+      "source_id": "Mercury_7245893",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-003": {
+      "key": "Mercury_405454:typo_en",
+      "source_id": "Mercury_405454",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-004": {
+      "key": "Mercury_7205135:paraphrase_en",
+      "source_id": "Mercury_7205135",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-005": {
+      "key": "Mercury_7198380:paraphrase_en",
+      "source_id": "Mercury_7198380",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-006": {
+      "key": "Mercury_7008120:translation_de",
+      "source_id": "Mercury_7008120",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-007": {
+      "key": "Mercury_SC_LBS10040:translation_de",
+      "source_id": "Mercury_SC_LBS10040",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-008": {
+      "key": "Mercury_7026198:typo_en",
+      "source_id": "Mercury_7026198",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-009": {
+      "key": "Mercury_SC_406705:typo_en",
+      "source_id": "Mercury_SC_406705",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-010": {
+      "key": "Mercury_7270200:translation_de",
+      "source_id": "Mercury_7270200",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-011": {
+      "key": "Mercury_184258:typo_en",
+      "source_id": "Mercury_184258",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-012": {
+      "key": "NYSEDREGENTS_2014_4_1:translation_de",
+      "source_id": "NYSEDREGENTS_2014_4_1",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-013": {
+      "key": "NYSEDREGENTS_2014_4_1:paraphrase_en",
+      "source_id": "NYSEDREGENTS_2014_4_1",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-014": {
+      "key": "Mercury_7090738:typo_en",
+      "source_id": "Mercury_7090738",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-015": {
+      "key": "Mercury_7270200:typo_en",
+      "source_id": "Mercury_7270200",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-016": {
+      "key": "Mercury_SC_400178:paraphrase_en",
+      "source_id": "Mercury_SC_400178",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-017": {
+      "key": "Mercury_7131828:translation_de",
+      "source_id": "Mercury_7131828",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-018": {
+      "key": "Mercury_SC_LBS10666:paraphrase_en",
+      "source_id": "Mercury_SC_LBS10666",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-019": {
+      "key": "Mercury_7171938:translation_de",
+      "source_id": "Mercury_7171938",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Die Quelle spricht von niedrigsten Gezeiten; Bezug auf Tidenhöhe oder Tidenhub ist fachlich zu klären. Die Varianten präzisieren dies bewusst nicht."
+      ]
+    },
+    "screening-020": {
+      "key": "LEAP__7_10354:typo_en",
+      "source_id": "LEAP__7_10354",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-021": {
+      "key": "Mercury_7270200:paraphrase_en",
+      "source_id": "Mercury_7270200",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-022": {
+      "key": "Mercury_405454:paraphrase_en",
+      "source_id": "Mercury_405454",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-023": {
+      "key": "LEAP__7_10354:paraphrase_en",
+      "source_id": "LEAP__7_10354",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-024": {
+      "key": "Mercury_SC_401286:translation_de",
+      "source_id": "Mercury_SC_401286",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-025": {
+      "key": "Mercury_7166180:translation_de",
+      "source_id": "Mercury_7166180",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-026": {
+      "key": "Mercury_SC_407314:typo_en",
+      "source_id": "Mercury_SC_407314",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-027": {
+      "key": "Mercury_7245893:translation_de",
+      "source_id": "Mercury_7245893",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-028": {
+      "key": "MCAS_2012_8_23636:translation_de",
+      "source_id": "MCAS_2012_8_23636",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-029": {
+      "key": "Mercury_176015:paraphrase_en",
+      "source_id": "Mercury_176015",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-030": {
+      "key": "Mercury_7038133:translation_de",
+      "source_id": "Mercury_7038133",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-031": {
+      "key": "Mercury_7179358:translation_de",
+      "source_id": "Mercury_7179358",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-032": {
+      "key": "Mercury_SC_LBS10915:typo_en",
+      "source_id": "Mercury_SC_LBS10915",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-033": {
+      "key": "MCAS_2012_8_23636:paraphrase_en",
+      "source_id": "MCAS_2012_8_23636",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-034": {
+      "key": "Mercury_7198380:translation_de",
+      "source_id": "Mercury_7198380",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-035": {
+      "key": "Mercury_7015435:typo_en",
+      "source_id": "Mercury_7015435",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-036": {
+      "key": "Mercury_7038133:typo_en",
+      "source_id": "Mercury_7038133",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-037": {
+      "key": "Mercury_7008120:paraphrase_en",
+      "source_id": "Mercury_7008120",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-038": {
+      "key": "Mercury_7044100:typo_en",
+      "source_id": "Mercury_7044100",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Quelllösung ist Option 3 (Bewässerung). Andere angebotene Prozesse können ebenfalls Nährstoffe vermindern. Quellfrage und Lösung vor einer größeren Studie unabhängig fachlich prüfen."
+      ]
+    },
+    "screening-039": {
+      "key": "Mercury_7038133:paraphrase_en",
+      "source_id": "Mercury_7038133",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-040": {
+      "key": "Mercury_7245053:typo_en",
+      "source_id": "Mercury_7245053",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-041": {
+      "key": "Mercury_7130603:translation_de",
+      "source_id": "Mercury_7130603",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-042": {
+      "key": "Mercury_SC_415397:paraphrase_en",
+      "source_id": "Mercury_SC_415397",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-043": {
+      "key": "Mercury_SC_LBS10915:paraphrase_en",
+      "source_id": "Mercury_SC_LBS10915",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-044": {
+      "key": "Mercury_7154263:paraphrase_en",
+      "source_id": "Mercury_7154263",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-045": {
+      "key": "MCAS_2013_8_29421:translation_de",
+      "source_id": "MCAS_2013_8_29421",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-046": {
+      "key": "Mercury_SC_400178:translation_de",
+      "source_id": "Mercury_SC_400178",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-047": {
+      "key": "Mercury_7015435:translation_de",
+      "source_id": "Mercury_7015435",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-048": {
+      "key": "Mercury_7228603:translation_de",
+      "source_id": "Mercury_7228603",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-049": {
+      "key": "Mercury_7130883:paraphrase_en",
+      "source_id": "Mercury_7130883",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-050": {
+      "key": "MDSA_2011_5_20:typo_en",
+      "source_id": "MDSA_2011_5_20",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-051": {
+      "key": "Mercury_7179358:typo_en",
+      "source_id": "Mercury_7179358",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-052": {
+      "key": "LEAP__7_10354:translation_de",
+      "source_id": "LEAP__7_10354",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-053": {
+      "key": "Mercury_SC_415397:translation_de",
+      "source_id": "Mercury_SC_415397",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-054": {
+      "key": "Mercury_SC_402239:typo_en",
+      "source_id": "Mercury_SC_402239",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-055": {
+      "key": "Mercury_7164850:typo_en",
+      "source_id": "Mercury_7164850",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-056": {
+      "key": "Mercury_SC_406705:translation_de",
+      "source_id": "Mercury_SC_406705",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-057": {
+      "key": "NYSEDREGENTS_2014_4_4:typo_en",
+      "source_id": "NYSEDREGENTS_2014_4_4",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-058": {
+      "key": "Mercury_SC_408700:translation_de",
+      "source_id": "Mercury_SC_408700",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-059": {
+      "key": "Mercury_7144795:typo_en",
+      "source_id": "Mercury_7144795",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Quelllösung ist Option 4. Option 3 ist ebenfalls fachlich plausibel; Formulierung zur Entwicklung von Anpassungen prüfen. Quelllabel unverändert beibehalten."
+      ]
+    },
+    "screening-060": {
+      "key": "Mercury_7130603:typo_en",
+      "source_id": "Mercury_7130603",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-061": {
+      "key": "Mercury_416648:translation_de",
+      "source_id": "Mercury_416648",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-062": {
+      "key": "Mercury_7008120:typo_en",
+      "source_id": "Mercury_7008120",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-063": {
+      "key": "Mercury_7026198:translation_de",
+      "source_id": "Mercury_7026198",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-064": {
+      "key": "NYSEDREGENTS_2014_8_12:typo_en",
+      "source_id": "NYSEDREGENTS_2014_8_12",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-065": {
+      "key": "Mercury_7179358:paraphrase_en",
+      "source_id": "Mercury_7179358",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-066": {
+      "key": "Mercury_7245193:paraphrase_en",
+      "source_id": "Mercury_7245193",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-067": {
+      "key": "Mercury_7044100:paraphrase_en",
+      "source_id": "Mercury_7044100",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Quelllösung ist Option 3 (Bewässerung). Andere angebotene Prozesse können ebenfalls Nährstoffe vermindern. Quellfrage und Lösung vor einer größeren Studie unabhängig fachlich prüfen."
+      ]
+    },
+    "screening-068": {
+      "key": "MCAS_2010_8_12010:paraphrase_en",
+      "source_id": "MCAS_2010_8_12010",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-069": {
+      "key": "Mercury_7044100:translation_de",
+      "source_id": "Mercury_7044100",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Quelllösung ist Option 3 (Bewässerung). Andere angebotene Prozesse können ebenfalls Nährstoffe vermindern. Quellfrage und Lösung vor einer größeren Studie unabhängig fachlich prüfen."
+      ]
+    },
+    "screening-070": {
+      "key": "Mercury_176015:typo_en",
+      "source_id": "Mercury_176015",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-071": {
+      "key": "Mercury_SC_LBS10666:translation_de",
+      "source_id": "Mercury_SC_LBS10666",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-072": {
+      "key": "Mercury_7144795:translation_de",
+      "source_id": "Mercury_7144795",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Quelllösung ist Option 4. Option 3 ist ebenfalls fachlich plausibel; Formulierung zur Entwicklung von Anpassungen prüfen. Quelllabel unverändert beibehalten."
+      ]
+    },
+    "screening-073": {
+      "key": "MCAS_2015_8_7:typo_en",
+      "source_id": "MCAS_2015_8_7",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-074": {
+      "key": "Mercury_SC_408700:typo_en",
+      "source_id": "Mercury_SC_408700",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-075": {
+      "key": "NCEOGA_2013_8_40:paraphrase_en",
+      "source_id": "NCEOGA_2013_8_40",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-076": {
+      "key": "Mercury_7131828:paraphrase_en",
+      "source_id": "Mercury_7131828",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-077": {
+      "key": "Mercury_SC_401286:typo_en",
+      "source_id": "Mercury_SC_401286",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-078": {
+      "key": "Mercury_416648:paraphrase_en",
+      "source_id": "Mercury_416648",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-079": {
+      "key": "Mercury_405454:translation_de",
+      "source_id": "Mercury_405454",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-080": {
+      "key": "Mercury_7171938:typo_en",
+      "source_id": "Mercury_7171938",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Die Quelle spricht von niedrigsten Gezeiten; Bezug auf Tidenhöhe oder Tidenhub ist fachlich zu klären. Die Varianten präzisieren dies bewusst nicht."
+      ]
+    },
+    "screening-081": {
+      "key": "Mercury_7245893:typo_en",
+      "source_id": "Mercury_7245893",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-082": {
+      "key": "Mercury_7164850:paraphrase_en",
+      "source_id": "Mercury_7164850",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-083": {
+      "key": "Mercury_7103180:translation_de",
+      "source_id": "Mercury_7103180",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-084": {
+      "key": "Mercury_184258:translation_de",
+      "source_id": "Mercury_184258",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-085": {
+      "key": "Mercury_416648:typo_en",
+      "source_id": "Mercury_416648",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-086": {
+      "key": "Mercury_7154263:typo_en",
+      "source_id": "Mercury_7154263",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-087": {
+      "key": "Mercury_SC_401286:paraphrase_en",
+      "source_id": "Mercury_SC_401286",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-088": {
+      "key": "MCAS_2010_8_12010:translation_de",
+      "source_id": "MCAS_2010_8_12010",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-089": {
+      "key": "Mercury_7245053:translation_de",
+      "source_id": "Mercury_7245053",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-090": {
+      "key": "Mercury_SC_407314:translation_de",
+      "source_id": "Mercury_SC_407314",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-091": {
+      "key": "MCAS_2010_8_12010:typo_en",
+      "source_id": "MCAS_2010_8_12010",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-092": {
+      "key": "Mercury_7130883:typo_en",
+      "source_id": "Mercury_7130883",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-093": {
+      "key": "Mercury_7130603:paraphrase_en",
+      "source_id": "Mercury_7130603",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-094": {
+      "key": "Mercury_SC_407314:paraphrase_en",
+      "source_id": "Mercury_SC_407314",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-095": {
+      "key": "Mercury_184258:paraphrase_en",
+      "source_id": "Mercury_184258",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-096": {
+      "key": "Mercury_SC_415397:typo_en",
+      "source_id": "Mercury_SC_415397",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-097": {
+      "key": "Mercury_7245193:typo_en",
+      "source_id": "Mercury_7245193",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-098": {
+      "key": "Mercury_7090738:paraphrase_en",
+      "source_id": "Mercury_7090738",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-099": {
+      "key": "Mercury_7228603:typo_en",
+      "source_id": "Mercury_7228603",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-100": {
+      "key": "MCAS_2014_8_17:typo_en",
+      "source_id": "MCAS_2014_8_17",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-101": {
+      "key": "Mercury_SC_402239:translation_de",
+      "source_id": "Mercury_SC_402239",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-102": {
+      "key": "Mercury_7228603:paraphrase_en",
+      "source_id": "Mercury_7228603",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-103": {
+      "key": "ACTAAP_2007_7_25:translation_de",
+      "source_id": "ACTAAP_2007_7_25",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-104": {
+      "key": "Mercury_7026198:paraphrase_en",
+      "source_id": "Mercury_7026198",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-105": {
+      "key": "MDSA_2011_5_20:paraphrase_en",
+      "source_id": "MDSA_2011_5_20",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-106": {
+      "key": "MCAS_2013_8_29421:paraphrase_en",
+      "source_id": "MCAS_2013_8_29421",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-107": {
+      "key": "Mercury_7235813:paraphrase_en",
+      "source_id": "Mercury_7235813",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-108": {
+      "key": "Mercury_7205135:typo_en",
+      "source_id": "Mercury_7205135",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-109": {
+      "key": "Mercury_SC_LBS10040:typo_en",
+      "source_id": "Mercury_SC_LBS10040",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-110": {
+      "key": "MCAS_2014_8_17:translation_de",
+      "source_id": "MCAS_2014_8_17",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-111": {
+      "key": "NCEOGA_2013_8_40:translation_de",
+      "source_id": "NCEOGA_2013_8_40",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-112": {
+      "key": "Mercury_7235813:translation_de",
+      "source_id": "Mercury_7235813",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-113": {
+      "key": "Mercury_7130883:translation_de",
+      "source_id": "Mercury_7130883",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-114": {
+      "key": "Mercury_SC_LBS10040:paraphrase_en",
+      "source_id": "Mercury_SC_LBS10040",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-115": {
+      "key": "Mercury_7205135:translation_de",
+      "source_id": "Mercury_7205135",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-116": {
+      "key": "NYSEDREGENTS_2014_4_4:translation_de",
+      "source_id": "NYSEDREGENTS_2014_4_4",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-117": {
+      "key": "Mercury_7164850:translation_de",
+      "source_id": "Mercury_7164850",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-118": {
+      "key": "Mercury_SC_408700:paraphrase_en",
+      "source_id": "Mercury_SC_408700",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-119": {
+      "key": "NYSEDREGENTS_2014_4_1:typo_en",
+      "source_id": "NYSEDREGENTS_2014_4_1",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-120": {
+      "key": "Mercury_7103180:typo_en",
+      "source_id": "Mercury_7103180",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-121": {
+      "key": "Mercury_SC_400178:typo_en",
+      "source_id": "Mercury_SC_400178",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-122": {
+      "key": "Mercury_7131828:typo_en",
+      "source_id": "Mercury_7131828",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-123": {
+      "key": "Mercury_7154263:translation_de",
+      "source_id": "Mercury_7154263",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-124": {
+      "key": "Mercury_176015:translation_de",
+      "source_id": "Mercury_176015",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-125": {
+      "key": "Mercury_7198380:typo_en",
+      "source_id": "Mercury_7198380",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-126": {
+      "key": "ACTAAP_2007_7_25:typo_en",
+      "source_id": "ACTAAP_2007_7_25",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-127": {
+      "key": "Mercury_7235813:typo_en",
+      "source_id": "Mercury_7235813",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-128": {
+      "key": "NYSEDREGENTS_2014_4_4:paraphrase_en",
+      "source_id": "NYSEDREGENTS_2014_4_4",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-129": {
+      "key": "Mercury_SC_402239:paraphrase_en",
+      "source_id": "Mercury_SC_402239",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-130": {
+      "key": "Mercury_7103180:paraphrase_en",
+      "source_id": "Mercury_7103180",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-131": {
+      "key": "MCAS_2013_8_29421:typo_en",
+      "source_id": "MCAS_2013_8_29421",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-132": {
+      "key": "Mercury_SC_406705:paraphrase_en",
+      "source_id": "Mercury_SC_406705",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-133": {
+      "key": "Mercury_SC_LBS10666:typo_en",
+      "source_id": "Mercury_SC_LBS10666",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-134": {
+      "key": "MCAS_2014_8_17:paraphrase_en",
+      "source_id": "MCAS_2014_8_17",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-135": {
+      "key": "Mercury_7166180:typo_en",
+      "source_id": "Mercury_7166180",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-136": {
+      "key": "Mercury_7171938:paraphrase_en",
+      "source_id": "Mercury_7171938",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Die Quelle spricht von niedrigsten Gezeiten; Bezug auf Tidenhöhe oder Tidenhub ist fachlich zu klären. Die Varianten präzisieren dies bewusst nicht."
+      ]
+    },
+    "screening-137": {
+      "key": "MCAS_2012_8_23636:typo_en",
+      "source_id": "MCAS_2012_8_23636",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-138": {
+      "key": "Mercury_7166180:paraphrase_en",
+      "source_id": "Mercury_7166180",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-139": {
+      "key": "MCAS_2015_8_7:translation_de",
+      "source_id": "MCAS_2015_8_7",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-140": {
+      "key": "Mercury_7245193:translation_de",
+      "source_id": "Mercury_7245193",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-141": {
+      "key": "NCEOGA_2013_8_40:typo_en",
+      "source_id": "NCEOGA_2013_8_40",
+      "condition": "typo_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-142": {
+      "key": "Mercury_7090738:translation_de",
+      "source_id": "Mercury_7090738",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-143": {
+      "key": "Mercury_7245053:paraphrase_en",
+      "source_id": "Mercury_7245053",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-144": {
+      "key": "MCAS_2015_8_7:paraphrase_en",
+      "source_id": "MCAS_2015_8_7",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-145": {
+      "key": "Mercury_7015435:paraphrase_en",
+      "source_id": "Mercury_7015435",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-146": {
+      "key": "NYSEDREGENTS_2014_8_12:paraphrase_en",
+      "source_id": "NYSEDREGENTS_2014_8_12",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-147": {
+      "key": "NYSEDREGENTS_2014_8_12:translation_de",
+      "source_id": "NYSEDREGENTS_2014_8_12",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-148": {
+      "key": "MDSA_2011_5_20:translation_de",
+      "source_id": "MDSA_2011_5_20",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    },
+    "screening-149": {
+      "key": "Mercury_7144795:paraphrase_en",
+      "source_id": "Mercury_7144795",
+      "condition": "paraphrase_en",
+      "technical_issues": [],
+      "source_review_flags": [
+        "Quelllösung ist Option 4. Option 3 ist ebenfalls fachlich plausibel; Formulierung zur Entwicklung von Anpassungen prüfen. Quelllabel unverändert beibehalten."
+      ]
+    },
+    "screening-150": {
+      "key": "Mercury_SC_LBS10915:translation_de",
+      "source_id": "Mercury_SC_LBS10915",
+      "condition": "translation_de",
+      "technical_issues": [],
+      "source_review_flags": []
+    }
+  }
+}

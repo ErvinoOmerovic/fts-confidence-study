@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-12-07T09:41:49.167289+00:00",
+  "summary_numerically_identical": true,
+  "excluded_comparison_field": "recorded_at_utc",
+  "byte_identical_outputs": {
+    "EINZELERGEBNISSE.tsv": true,
+    "FRAGEGRUPPEN.json": true,
+    "BERICHT.txt": true
+  },
+  "new_api_requests": 0,
+  "raw_data_changed": false,
+  "analysis_code_sha256": "cf892a2dc84b67c3dfac7a6960ea1d8a1ea88ed23cd7da21e88191c1d5bca020"
+}

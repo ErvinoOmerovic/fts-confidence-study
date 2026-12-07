@@ -1,0 +1,14 @@
+{
+  "started_at_utc": "2026-12-07T08:47:26.893588+00:00",
+  "state": "stopped_provider_error",
+  "planned_requests": 1500,
+  "budget_usd": 1,
+  "source_archive": "/Users/ervin2/Documents/ChatGPT/FTS/results/FTS_Explorativer_Pilot_2026-12-07_Source.zip",
+  "source_archive_sha256": "6a3dacf513f4e1cd8323ad12a39fa9503cddfff6dab1b9316de4b8642e07b963",
+  "plan_sha256": "5e989f7c897f672a8bf0e11bc62ada02007a237ce506abdf0e9b35570435cd18",
+  "completed_requests": 249,
+  "study_type": "exploratory_method_pilot",
+  "ended_at_utc": "2026-12-07T08:51:40.563253+00:00",
+  "run_directory": "backend/output/fts_exploratory_2026-12-07/20261207T084726_bb739d8a",
+  "known_cost_usd": 0.004927250000000002
+}

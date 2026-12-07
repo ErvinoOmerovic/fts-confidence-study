@@ -1,0 +1,31 @@
+{
+  "recorded_at_utc": "2026-12-06T14:32:57.780148+00:00",
+  "git_head": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "eb8107ff4754443d857dcdcc0d29d680b3821cf4decbb4ce9aa82071face3802",
+      "bytes": 19423
+    },
+    {
+      "path": "docs/quality/2026-12-06/human-review-01/BERICHT.txt",
+      "sha256": "be48035144d4e63b879b7c98d3e579e27366365a5e5492abc29bac4c0bf4a15b",
+      "bytes": 2778
+    },
+    {
+      "path": "docs/quality/2026-12-06/human-review-01/EINGANGSPRUEFUNG.json",
+      "sha256": "59828bddf23cb0c6ecc0b0926dc3c187351ac208b99f4e25a4e79fa427cb807e",
+      "bytes": 1717
+    },
+    {
+      "path": "docs/quality/2026-12-06/human-review-01/FTS_Handpruefung_2026-12-06.json",
+      "sha256": "9bfdd774897586e3b66199177205b8a2281b068133b45440e409a3ba20010237",
+      "bytes": 19601
+    },
+    {
+      "path": "docs/quality/2026-12-06/human-review-01/KLAERUNGEN.json",
+      "sha256": "57dcf20695281aa4820ac52df7a702e530f3661829789971517cfd928bc50a2b",
+      "bytes": 1546
+    }
+  ]
+}

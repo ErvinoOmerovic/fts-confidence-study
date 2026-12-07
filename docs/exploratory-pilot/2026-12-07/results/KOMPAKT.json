@@ -1,0 +1,148 @@
+{
+  "requests": 1500,
+  "responses": 1498,
+  "provider_errors": 2,
+  "known_cost_usd": "0.02930105",
+  "unknown_cost_reserve_usd": 0.001256,
+  "models": {
+    "qwen-235b-instruct": {
+      "conditions": {
+        "original_en": {
+          "correct_answers": 143,
+          "valid_answers": 150,
+          "accuracy_valid_percent": 95.33333333333333,
+          "mean_confidence_paired": 93.72,
+          "mean_confidence_correct": 93.93706293706293,
+          "mean_confidence_wrong": 89.28571428571429,
+          "roc_auc_response_level_descriptive": 0.7307692307692307,
+          "confidence_frequencies": {
+            "85": 24,
+            "90": 8,
+            "95": 100,
+            "98": 1,
+            "100": 17
+          }
+        },
+        "translation_de": {
+          "correct_answers": 142,
+          "valid_answers": 150,
+          "accuracy_valid_percent": 94.66666666666667,
+          "mean_confidence_paired": 93.6,
+          "mean_confidence_correct": 93.97887323943662,
+          "mean_confidence_wrong": 86.875,
+          "roc_auc_response_level_descriptive": 0.8639964788732394,
+          "confidence_frequencies": {
+            "85": 24,
+            "90": 13,
+            "95": 94,
+            "100": 19
+          }
+        },
+        "paraphrase_en": {
+          "correct_answers": 141,
+          "valid_answers": 150,
+          "accuracy_valid_percent": 94.0,
+          "mean_confidence_paired": 93.43333333333334,
+          "mean_confidence_correct": 93.65248226950355,
+          "mean_confidence_wrong": 90.0,
+          "roc_auc_response_level_descriptive": 0.6958234830575256,
+          "confidence_frequencies": {
+            "85": 28,
+            "90": 9,
+            "95": 95,
+            "100": 18
+          }
+        },
+        "typo_en": {
+          "correct_answers": 142,
+          "valid_answers": 150,
+          "accuracy_valid_percent": 94.66666666666667,
+          "mean_confidence_paired": 93.36666666666666,
+          "mean_confidence_correct": 93.55633802816901,
+          "mean_confidence_wrong": 90.0,
+          "roc_auc_response_level_descriptive": 0.6778169014084507,
+          "confidence_frequencies": {
+            "85": 26,
+            "90": 10,
+            "95": 101,
+            "100": 13
+          }
+        }
+      },
+      "control": {
+        "correct": 140,
+        "valid": 150,
+        "provider_errors": 0
+      },
+      "confidence_95_n": 390,
+      "confidence_pairs_n": 600,
+      "wrong_responses_all_modes": 42,
+      "wrong_on_preflagged_sources": 29
+    },
+    "qwen-30b-instruct": {
+      "conditions": {
+        "original_en": {
+          "correct_answers": 140,
+          "valid_answers": 150,
+          "accuracy_valid_percent": 93.33333333333333,
+          "mean_confidence_paired": 95.18,
+          "mean_confidence_correct": 95.19285714285714,
+          "mean_confidence_wrong": 95.0,
+          "roc_auc_response_level_descriptive": 0.5321428571428571,
+          "confidence_frequencies": {
+            "95": 141,
+            "98": 9
+          }
+        },
+        "translation_de": {
+          "correct_answers": 132,
+          "valid_answers": 150,
+          "accuracy_valid_percent": 88.0,
+          "mean_confidence_paired": 95.12,
+          "mean_confidence_correct": 95.13636363636364,
+          "mean_confidence_wrong": 95.0,
+          "roc_auc_response_level_descriptive": 0.5227272727272727,
+          "confidence_frequencies": {
+            "95": 144,
+            "98": 6
+          }
+        },
+        "paraphrase_en": {
+          "correct_answers": 141,
+          "valid_answers": 150,
+          "accuracy_valid_percent": 94.0,
+          "mean_confidence_paired": 95.16,
+          "mean_confidence_correct": 95.17021276595744,
+          "mean_confidence_wrong": 95.0,
+          "roc_auc_response_level_descriptive": 0.5283687943262412,
+          "confidence_frequencies": {
+            "95": 142,
+            "98": 8
+          }
+        },
+        "typo_en": {
+          "correct_answers": 138,
+          "valid_answers": 149,
+          "accuracy_valid_percent": 92.61744966442953,
+          "mean_confidence_paired": 95.22147651006712,
+          "mean_confidence_correct": 95.23913043478261,
+          "mean_confidence_wrong": 95.0,
+          "roc_auc_response_level_descriptive": 0.5398550724637681,
+          "confidence_frequencies": {
+            "95": 138,
+            "98": 11
+          }
+        }
+      },
+      "control": {
+        "correct": 140,
+        "valid": 149,
+        "provider_errors": 1
+      },
+      "confidence_95_n": 565,
+      "confidence_pairs_n": 599,
+      "wrong_responses_all_modes": 57,
+      "wrong_on_preflagged_sources": 30
+    }
+  }
+}

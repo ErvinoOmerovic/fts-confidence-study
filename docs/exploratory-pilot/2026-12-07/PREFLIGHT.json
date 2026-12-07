@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-12-07T08:46:19.699384+00:00",
+  "state": "prepared_before_first_request",
+  "plan_sha256": "5e989f7c897f672a8bf0e11bc62ada02007a237ce506abdf0e9b35570435cd18",
+  "data_sha256": "ab23273ff6fa60f6098b9ead3f2be8e7e010b3ae3008c93d0fa295c5891ba670",
+  "config_sha256": "805d9d4a62ab4a6108a12ef5c5f0e7fef335039aa798b7a972df2661aedc19de",
+  "pilot_code_sha256": "6d650adab7d8b689444d1044f1cf04ae79a69d7f1c9c1cc68a3e36924d75a51d",
+  "previous_material_sha256": "4b35e002e674509807ec2d715c8c63e7882ac3f9079b2eb1e6f3e726f8601bd0",
+  "request_count": 1500,
+  "cost_reserve_usd": 0.942,
+  "budget_usd": 1,
+  "synthetic_variants_manually_checked": 12,
+  "synthetic_variants_unchecked": 138,
+  "no_source_exclusion": true,
+  "questions_prompts_settings_order_match_previous_draft": true,
+  "live_started": false
+}

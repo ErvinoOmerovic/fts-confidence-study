@@ -1,0 +1,6 @@
+{
+  "recorded_at_utc": "2026-12-07T08:56:44.527627+00:00",
+  "approved": true,
+  "user_answer": "Ja, nur die noch unversuchten Anfragen fortsetzen",
+  "scope": "Sequences 250-1500; no repeated failed requests; isolated 502 skipped, three consecutive or ten total 502 stop; other errors stop; total budget 1 USD."
+}

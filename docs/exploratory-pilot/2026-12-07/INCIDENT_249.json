@@ -1,0 +1,13 @@
+{
+  "recorded_at_utc": "2026-12-07T08:54:34.948929+00:00",
+  "incident": "provider_HTTP_502",
+  "provider": "SiliconFlow",
+  "failed_sequence": 249,
+  "successful_responses": 248,
+  "attempts": 249,
+  "known_cost_usd": "0.00492725",
+  "failed_request_cost": "unknown_not_assumed_free",
+  "failed_request_cost_reserve_usd": "0.000628",
+  "failed_request_repeated": false,
+  "responses_sha256": "2ec463c7e57724487180484a288bdd93bae326e44e5ed5128e8705812bdba110"
+}

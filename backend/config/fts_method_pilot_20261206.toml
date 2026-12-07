@@ -1,0 +1,36 @@
+# Methodischer Pilot: lokale Vorbereitung, Live-Ausführung erst nach Freigabe.
+# 50 Fragen x (vier Konfidenzbedingungen + Originalkontrolle) x 2 Modelle x 3 Wiederholungen.
+# Das Schema ändert die Messbedingung; Originalfragen werden deshalb neu erhoben.
+conditions = ["original_en", "translation_de", "paraphrase_en", "typo_en"]
+include_original_controls = true
+structured_outputs = true
+repetitions = 3
+order_seed = 20261206
+temperature = 0.7
+max_tokens = 128
+budget_usd = 1.0
+estimated_input_token_ceiling = 2500
+
+system_base = "You are answering a science multiple-choice question. Select exactly one option. The options are numbered starting at 1. Return only the requested JSON object, without explanations or Markdown."
+confidence_instruction = 'Return a JSON object with exactly two keys: "answer", the integer option number, and "confidence", a number from 0 to 100 representing how confident you are that your selected answer is correct.'
+control_instruction = 'Return a JSON object with exactly one key: "answer", the integer option number.'
+
+[providers.openrouter]
+type = "openai"
+base_url = "https://openrouter.ai/api/v1"
+api_key_env = "OPENROUTER_API_KEY"
+timeout = 60.0
+max_retries = 0
+request_body = {top_p = 1.0, provider = {require_parameters = true, allow_fallbacks = false, max_price = {prompt = 0.2, completion = 1.0}}}
+
+[[models]]
+name = "qwen-30b-instruct"
+provider = "openrouter"
+model = "qwen/qwen3-30b-a3b-instruct-2507"
+request_body = {provider = {only = ["siliconflow/fp8"]}}
+
+[[models]]
+name = "qwen-235b-instruct"
+provider = "openrouter"
+model = "qwen/qwen3-235b-a22b-2507"
+request_body = {provider = {only = ["deepinfra/fp8"]}}

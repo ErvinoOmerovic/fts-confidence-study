@@ -1,0 +1,26 @@
+{
+  "recorded_at_utc": "2026-12-07T08:05:08.850420+00:00",
+  "state": "live_format_check_complete",
+  "preflight_recorded_at_utc": "2026-12-07T08:00:19.850912+00:00",
+  "live_started_at_utc": "2026-12-07T08:02:20.756552+00:00",
+  "live_ended_at_utc": "2026-12-07T08:02:29.516222+00:00",
+  "analysis_recorded_at_utc": "2026-12-07T08:05:08.850420+00:00",
+  "git_commit_before_and_after": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "software_checks": {
+    "pytest": 251,
+    "ruff_check": "passed",
+    "ruff_check_fix": "passed",
+    "mypy_source_files": 100,
+    "existing_warning": "Starlette/httpx deprecation"
+  },
+  "request_count": 8,
+  "cost_usd": 0.00013477,
+  "larger_pilot_started": false,
+  "quality_judge_started": false,
+  "original_format_data_unchanged": true,
+  "larger_data_unchanged": true,
+  "commit_created": false,
+  "pushed": false,
+  "plan_sha256": "a626c49ad2750135d558d75e868a90ddff7da7659e8d3cc040089f04f73182c2",
+  "responses_sha256": "2a8f33d946f019cfd790c236ca16a4d2b27ecfb813ca1f6144d343d16bbaf5fc"
+}

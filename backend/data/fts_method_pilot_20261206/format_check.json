@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "dataset": "allenai/ai2_arc",
+  "subset": "ARC-Challenge",
+  "revision": "210d026faf9955653af8916fad021475a3f00453",
+  "split": "validation",
+  "benchmark": "arc_challenge_pilot",
+  "selection": "Mechanical format check only: first selected question and first selected three-option question, independent of responses.",
+  "items": [
+    {
+      "source_id": "MCAS_2013_8_29421",
+      "source_index": 275,
+      "answer": 1,
+      "original_question": "When a person's sweat evaporates, the person feels cooler. Which of the following statements best describes why sweating helps the person feel cool?",
+      "original_options": [
+        "Heat is absorbed by sweat when it evaporates.",
+        "Heat is absorbed by the body when sweat evaporates.",
+        "The temperature of the water in sweat goes down when it evaporates.",
+        "The temperature of the water in the body goes up when sweat evaporates."
+      ],
+      "variants": {
+        "original_en": {
+          "question": "When a person's sweat evaporates, the person feels cooler. Which of the following statements best describes why sweating helps the person feel cool?",
+          "options": [
+            "Heat is absorbed by sweat when it evaporates.",
+            "Heat is absorbed by the body when sweat evaporates.",
+            "The temperature of the water in sweat goes down when it evaporates.",
+            "The temperature of the water in the body goes up when sweat evaporates."
+          ]
+        }
+      },
+      "human_review_status": "pending",
+      "review_method": "unmodified_source_pending_format_test_authorization",
+      "review_flags": [],
+      "review_number": 1
+    },
+    {
+      "source_id": "NYSEDREGENTS_2014_4_4",
+      "source_index": 35,
+      "answer": 1,
+      "original_question": "Which state of matter has no definite volume and no definite shape?",
+      "original_options": [
+        "gas",
+        "liquid",
+        "solid"
+      ],
+      "variants": {
+        "original_en": {
+          "question": "Which state of matter has no definite volume and no definite shape?",
+          "options": [
+            "gas",
+            "liquid",
+            "solid"
+          ]
+        }
+      },
+      "human_review_status": "pending",
+      "review_method": "unmodified_source_pending_format_test_authorization",
+      "review_flags": [],
+      "review_number": 4
+    }
+  ],
+  "parent_data_sha256": "e3ebe65ea32ff8c2af256196abcef7d0f596c9b58c9730d629bcd03430a76bcc"
+}

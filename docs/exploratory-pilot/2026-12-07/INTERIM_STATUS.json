@@ -1,0 +1,27 @@
+{
+  "recorded_at_utc": "2026-12-07T09:16:54.127409+00:00",
+  "state": "stopped_after_timeout_awaiting_continuation_rule_approval",
+  "planned_attempts": 1500,
+  "attempts": 847,
+  "responses": 845,
+  "provider_errors": 2,
+  "unattempted": 653,
+  "known_cost_usd": "0.01663591",
+  "unknown_failure_cost_reserve_usd": "0.001256",
+  "global_budget_usd": 1,
+  "failed_sequences": [
+    249,
+    847
+  ],
+  "first_unattempted_sequence": 848,
+  "run_directories": [
+    "backend/output/fts_exploratory_2026-12-07/20261207T084726_bb739d8a",
+    "backend/output/fts_exploratory_2026-12-07_continuation/20261207T085649_b6099cf4"
+  ],
+  "checkpoint": "/Users/ervin2/Documents/ChatGPT/FTS/results/FTS_Explorativer_Pilot_2026-12-07_Checkpoint847.zip",
+  "checkpoint_sha256": "77bd190771e1f34180391c32bdea1e1c5d5ac0943890c749f15d562fd8c37525",
+  "material_review": "12 manually checked; 138 not fully checked; execution approval separate",
+  "pushed": false,
+  "failed_requests_repeated": false,
+  "full_pilot_analysis_completed": false
+}

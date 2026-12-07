@@ -1,0 +1,16 @@
+{
+  "mode": "partial_exploratory",
+  "synthetic_variants": 150,
+  "manually_reviewed_variants": 12,
+  "not_manually_reviewed_variants": 138,
+  "original_questions": 50,
+  "unresolved_source_question_ids": [
+    "Mercury_7171938",
+    "Mercury_7044100",
+    "Mercury_7144795"
+  ],
+  "official_reference_answers_unchanged": true,
+  "primary_analysis": "all_50_questions_official_ARC_labels",
+  "secondary_analysis": "descriptive_sensitivity_without_three_preflagged_source_questions",
+  "interpretation": "Preliminary diagnostics; no confirmed language effect or final material validation."
+}

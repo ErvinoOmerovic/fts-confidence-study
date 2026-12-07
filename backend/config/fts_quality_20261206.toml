@@ -1,0 +1,23 @@
+# Vorläufiges Prüfmodell vom Nutzer am 06.12.2026 bestätigt.
+# Nur Vorbereitung: keine automatische Live-Ausführung oder Variantenfreigabe.
+live_enabled = false
+temperature = 0.0
+max_tokens = 256
+estimated_input_token_ceiling = 6000
+budget_usd = 0.5
+selection_seed = 2026120601
+audit_seed = 2026120602
+audit_fraction = 0.2
+
+[providers.openrouter]
+type = "openai"
+base_url = "https://openrouter.ai/api/v1"
+api_key_env = "OPENROUTER_API_KEY"
+timeout = 60.0
+max_retries = 0
+request_body = {top_p = 1.0, provider = {only = ["openai"], require_parameters = true, allow_fallbacks = false, max_price = {prompt = 0.4, completion = 1.6}}}
+
+[[models]]
+name = "fts-quality-judge"
+provider = "openrouter"
+model = "openai/gpt-4.1-mini"

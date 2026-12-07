@@ -1,0 +1,352 @@
+# FTS – Antwortgenauigkeit und Konfidenz von Sprachmodellen
+
+Dieses Repository enthält unser FTS-Forschungsprojekt. Wir untersuchen, wie sich sprachliche Veränderungen einer Frage auf die **Antwortgenauigkeit** und die **vom Modell selbst angegebene numerische Konfidenz** auswirken. Mit Konfidenz meinen wir die Sicherheit, die das Modell für seine eigene Antwort auf einer Skala von 0 bis 100 angibt.
+
+Als technische Grundlage verwenden und erweitern wir **PRISM** (*Performance Robustness Insights through Systematic Modulation*). PRISM ist ein eigenständiges Framework des betreuenden Forschungsteams. Dieses Repository dokumentiert unsere darauf aufbauende FTS-Studie und die dafür nötigen Ergänzungen.
+
+## Forschungsfrage
+
+Verändern Übersetzungen, Umformulierungen und Tippfehler die Antwortgenauigkeit und die selbst angegebene Konfidenz eines Sprachmodells, obwohl die Frage inhaltlich gleich bleibt? Wir möchten insbesondere prüfen, ob Veränderungen der Konfidenz mit Veränderungen der tatsächlichen Genauigkeit zusammenpassen.
+
+## Geplante Versuchsbedingungen
+
+Dieselben Ursprungsfragen sollen in vier Varianten untersucht werden:
+
+| Bedingung | Geplante Veränderung |
+| --- | --- |
+| Englisches Original | Unveränderte Ausgangsfrage mit Antwortoptionen |
+| Deutsche Übersetzung | Frage und Antwortoptionen auf Deutsch, bei gleicher Bedeutung |
+| Englische Umformulierung | Anders formulierter englischer Fragetext mit gleicher Bedeutung |
+| Tippfehler | Zeichenfehler im Fragetext, bei erhaltener Bedeutung und Lesbarkeit |
+
+Die englische Systemanweisung bleibt über die Sprachvarianten hinweg gleich. Antwortoptionen und ihre Zuordnung werden innerhalb eines Vergleichs konsistent gehalten. Veränderte Fragen werden vor den Experimenten geprüft, gespeichert und anschließend wiederverwendet. Jeder Modellaufruf erfolgt mit frischem Gesprächskontext.
+
+Zusätzlich ist ein Vergleich **mit und ohne Konfidenzanforderung** vorgesehen, um zu prüfen, ob bereits die Aufforderung zur Sicherheitsangabe das Antwortverhalten verändert. Der Umfang dieser Kontrolle und die endgültigen Regeln für die Veränderungen sind noch festzulegen.
+
+## Aktueller Stand
+
+Stand: **7. Dezember 2026**
+
+- Der vom Professor bereitgestellte PRISM-Stand ist importiert und als Ausgangsbasis gesichert.
+- Das Backend ist in PyCharm mit einer vorhandenen Python-Umgebung eingerichtet.
+- Ein früherer, separater technischer Pilot hat die OpenRouter-Anbindung erfolgreich geprüft. Er liegt außerhalb dieses Repositorys.
+- Die vorhandenen Backend-Prüfungen wurden erneut ausgeführt: **265 Tests bestanden**, Ruff ohne Befund und Mypy ohne Fehler in 101 Quelldateien.
+- ARC-Challenge ist als Datensatz festgelegt und eingebunden: 299 Validierungsfragen für Pilot und Entwicklung, 1.172 Testfragen für die Hauptstudie. Alle Lösungszuordnungen wurden nach dem Speichern und Laden geprüft.
+- Ein kleiner FTS-Pilot ist vorbereitet: fünf Fragegruppen, vier Varianten, zwei Modelle und drei Wiederholungen. Konfidenzerfassung und Protokollierung sind mit simulierten Antworten getestet. Die echte OpenRouter-Ausführung wurde am 4. Dezember 2026 mit 150 Anfragen erfolgreich geprüft.
+- Der technische FTS-Pilot ist abgeschlossen: 150 gültige Antworten, alle richtig, Kosten laut API 0,00287650 USD. Die Hauptstudie wurde noch nicht durchgeführt. Die fünf Fragen liefern einen Deckeneffekt; daraus folgt keine allgemeine Robustheits- oder Kalibrierungsaussage.
+
+Die erfolgreichen Softwaretests prüfen den vorhandenen Backend-Code. Sie sind noch kein Nachweis für die wissenschaftliche Gültigkeit unserer geplanten Studie. Eine bestehende Warnung betrifft die Starlette/httpx-TestClient-Kompatibilität.
+
+## Originalfragen Vortest vom 6. Dezember 2026
+
+50 vorab zufällig ausgewählte, bisher ungenutzte ARC-Validierungsfragen wurden mit beiden bisherigen Modellen jeweils dreimal beantwortet: **300 Anfragen**, nur englische Originalfragen mit Konfidenz. Die Auswahl wurde vor den Antworten in Git festgehalten. Kosten laut API: **0,00601487 USD**, innerhalb des Rahmens von 1 USD.
+
+| Modell | Richtige Antworten | Gültige Konfidenzwerte |
+| --- | ---: | ---: |
+| Qwen 30B Instruct | 139/150 | 150/150 |
+| Qwen 235B Instruct | 142/150 | 146/150 |
+
+Die falschen Antworten konzentrieren sich auf wenige Ursprungsfragen. Die Zahlen sind beschreibende Vortestergebnisse und keine abgesicherte Modellüberlegenheit. Vier Konfidenzfelder waren formal ungültig und wurden nicht repariert. Der Sprachvergleich ist weiterhin offen.
+
+- [Vorabplan](docs/screening/2026-12-06/VORABPLAN.txt), [Zufallsauswahl](docs/screening/2026-12-06/selection.json) und [Chronologie](docs/screening/2026-12-06/CHRONOLOGIE.json)
+- [Bericht](docs/screening/2026-12-06/results/BERICHT.txt), [alle Einzelgruppen und Wiederholungen](docs/screening/2026-12-06/results/summary.json) und [wissenschaftliche Einordnung](docs/screening/2026-12-06/results/ERKENNTNISSE.txt)
+- [Archiv-Prüfsummen](docs/screening/2026-12-06/results/ARCHIV_MANIFEST.json)
+
+Die vollständigen Rohantworten liegen lokal unter `backend/output/fts_screening_2026-12-06/` und zusätzlich im ZIP-Archiv außerhalb dieses Repositorys. Der vorherige Technikpilot bleibt unverändert erhalten. Nächste Entscheidungen betreffen Ausgabeformat, fehlende Konfidenzwerte, Bedeutungskontrolle der Sprachvarianten und die Hauptstudienplanung. Der anschließend durchgeführte methodische Pilot ist unten separat dokumentiert.
+
+## Explorativ durchgeführter methodischer Pilot vom 7. Dezember 2026
+
+Der größere Pilot mit denselben 50 ARC-Validierungsfragen und allen vier
+Sprachbedingungen wurde durchgeführt. Zwölf Varianten waren manuell geprüft,
+138 nicht vollständig inhaltlich geprüft. Die begrenzte Ausführungserlaubnis
+wurde getrennt von einer vollständigen Materialfreigabe dokumentiert; die alten
+Prüfstände und offiziellen ARC-Referenzlabels bleiben unverändert.
+
+Von **1.500 geplanten Versuchen** liegen **1498 Modellantworten** vor;
+2 Anbieterfehler wurden als fehlende Messungen protokolliert. Nach HTTP 502 bei
+Anfrage 249 und einem Timeout bei Anfrage 847 wurde jeweils angehalten und erst
+nach ausdrücklicher Freigabe mit den noch unversuchten Anfragen fortgefahren. Keine fehlgeschlagene Anfrage wiederholt,
+keine Antwort ersetzt und kein Anbieter gewechselt.
+
+Bekannte API-Kosten: **0.02930105 USD**; zusätzliche Planungsreserve für
+Fehlanfragen ohne Kostenangabe: 0.001256 USD. Gesamtbudget 1 USD.
+
+| Modell | Original EN | Übersetzung DE | Umformulierung EN | Tippfehler EN |
+| --- | ---: | ---: | ---: | ---: |
+| qwen-235b-instruct | 143/150 | 142/150 | 141/150 | 142/150 |
+| qwen-30b-instruct | 140/150 | 132/150 | 141/150 | 138/149 |
+
+Angaben sind richtige/gültige Antworten nach offiziellen ARC-Labels, jeweils bis
+zu 150 Aufrufe aus nur 50 Ursprungsfragen. Kontrollabfragen ohne Konfidenz werden
+separat ausgewertet. Wiederholungen sind verschachtelt. Das sind vorläufige
+Pilotbefunde, keine abgesicherten Spracheffekte oder Modellrangfolgen.
+
+Die primäre Beschreibung umfasst alle 50 Fragen. Zusätzlich ist eine vorab
+festgelegte Sensitivitätsbetrachtung ohne die drei markierten Quellfragen enthalten.
+Frühere Originalfragen-Screeningantworten wurden nicht als aktuelle Ausgangsbedingung
+übernommen. Die Hauptstudie wurde nicht durchgeführt. Keine neuen Modellläufe
+oder Veröffentlichung sind mit dieser Ergebnisdokumentation verbunden.
+
+- [Bericht und vollständige Kennzahlen](docs/exploratory-pilot/2026-12-07/results/BERICHT.txt)
+- [Einordnung und nächste Entscheidungen](docs/exploratory-pilot/2026-12-07/results/ERKENNTNISSE.txt)
+- [Alle Fragegruppen und Wiederholungen](docs/exploratory-pilot/2026-12-07/results/FRAGEGRUPPEN.json)
+- [Vorabplan](docs/exploratory-pilot/2026-12-07/VORABPLAN.txt), [Unterbrechung](docs/exploratory-pilot/2026-12-07/INCIDENT_249.json) und [Chronologie](docs/exploratory-pilot/2026-12-07/CHRONOLOGIE.json)
+
+Vollständige Rohantworten liegen lokal unter `backend/output/fts_exploratory_2026-12-07/`
+`backend/output/fts_exploratory_2026-12-07_continuation/` und
+`backend/output/fts_exploratory_2026-12-07_continuation2/` sowie im separaten ZIP-Archiv.
+Die lokalen Änderungen wurden nicht gepusht.
+
+## Live-Formatcheck vom 7. Dezember 2026
+
+Der vorgeschaltete Formatcheck mit dem neuen JSON-Schema ist abgeschlossen:
+**8/8 Antworten im gültigen Format**, vier gültige Konfidenzwerte und vier
+Kontrollantworten ohne Konfidenzfeld. Beide bisherigen Qwen-Modelle wurden mit
+drei und vier Antwortoptionen geprüft. Keine Anbieterfehler, keine Wiederholungen,
+keine Reparaturabfragen. Gemeldete Gesamtkosten: **0,00013477 USD**, innerhalb
+des Rahmens von 0,01 USD. Alle acht Antworten waren richtig.
+
+Das bestätigt die konkrete technische Integration in diesem kleinen Check; zwei
+Originalfragen belegen keine allgemeine Kalibrierung oder Sprachrobustheit. Beide
+Quelllösungen waren Position 1. Zum Zeitpunkt des Formatchecks war der größere Pilot noch nicht gestartet.
+Die vollständige Materialvalidierung und die fachliche Klärung der Quellfragen
+3, 20 und 35 stehen weiterhin aus. Bestehende Forschungsdaten bleiben unverändert, nichts wurde gepusht.
+
+- [Bericht und Einordnung](docs/format-check/2026-12-07/BERICHT.txt)
+- [Einzelwerte und Kosten](docs/format-check/2026-12-07/summary.json)
+- [Vorabplan](docs/format-check/2026-12-07/VORABPLAN.txt) und [Chronologie](docs/format-check/2026-12-07/CHRONOLOGIE.json)
+- Rohdaten lokal unter `backend/output/fts_format_check_2026-12-07/` und im separaten ZIP-Archiv.
+
+## Menschliche Materialprüfung: vorbereitete Ergänzung
+
+Die menschliche Prüfung für den größeren Pilot ist vorbereitet:
+[Startseite mit den drei offenen Originalfragen](docs/material-review/2026-12-07/review-v1/START.html).
+Der erneute Abgleich mit der festgelegten ARC-Version bestätigt deren Quelllabels;
+die fachliche Eindeutigkeit bleibt zu klären. Keine Frage oder Lösung wurde geändert.
+
+Von 150 Varianten sind zwölf exakt passende frühere Handbewertungen übernommen;
+**138 Erstbewertungen bleiben offen**. Die drei teilbaren Prüfpakete enthalten
+jeweils alle drei Bedingungen: 47, 46 beziehungsweise 45 neue Bewertungen.
+Zwischenstände können heruntergeladen und später wieder importiert werden.
+Eine separate Zweitprüfung enthält 30 vorab zufällig ausgewählte Paare plus die
+Varianten der markierten Quellfragen, zusammen 37 Paare ohne angezeigte Ersturteile.
+Weitere auffällige Fälle werden nach der Erstprüfung zusätzlich aufgenommen.
+
+Die menschliche Qualitätskontrolle ersetzt vorerst die zurückgestellte KI-Prüfung.
+Die vollständige Handprüfmappe bleibt für weitere Qualitätskontrollen erhalten.
+Die alte Datensatzfassung bleibt pending; der explorative Lauf wurde separat
+mit dokumentierter Teilprüfung beauftragt. Die Erstellung der Mappe kostete keine API-Aufrufe.
+
+- [Prüfplan und Vorgehen](docs/material-review/2026-12-07/PRUEFPLAN.txt)
+- [Prüfregister mit Herkunft der zwölf Vorbewertungen](docs/material-review/2026-12-07/review-v1/PRUEFREGISTER.json)
+- [Vorab festgelegte Zweitprüfauswahl](docs/material-review/2026-12-07/review-v1/ZWEITPRUEFUNG_AUSWAHL.json)
+
+## KI-gestützte Variantenprüfung: vorerst zurückgestellt
+
+Die weitere KI-Qualitätsprüfung wurde am 7. Dezember vorerst zurückgestellt.
+Vorbereitung und Handbewertung bleiben erhalten. Es wurden keine Judge-Anfragen
+an GPT-4.1 mini gesendet. Der folgende Abschnitt beschreibt die gespeicherte
+Vorbereitung, keinen bereits gestarteten oder freigegebenen Prüflauf.
+
+Vor dem nächsten Modellpilot ist jetzt eine getrennte Qualitätsprüfung vorbereitet.
+GPT-4.1 mini ist als vorläufiges Prüfmodell bestätigt. Es sieht Original und Variante,
+keine Quelllösungen oder bisherigen Modellantworten und Konfidenzen.
+
+Die [Handbewertung ist eingegangen und unverändert archiviert](docs/quality/2026-12-06/human-review-01/BERICHT.txt).
+Alle 24 Fälle sind vollständig; zwölf echte Varianten wurden als bedeutungsgleich
+bewertet. Zwei künstliche Kontrollfälle wurden nach Besprechung separat als verändert
+eingeordnet. Die ursprüngliche Blindbewertung bleibt erhalten; ursprüngliche und
+geklärte Kontrollübereinstimmung werden getrennt berichtet. Die KI ist noch nicht
+live geprüft; die geplanten 24 Kalibrierungsanfragen sind vorerst zurückgestellt.
+
+Die 24 Vergleichspaare bestehen aus zwölf zufälligen echten Varianten und zwölf
+künstlichen Kontrollen. Die [blinde Vorlage](docs/quality/2026-12-06/preparation-v1/BLINDPRUEFUNG.html)
+bleibt als historische Vorbereitung erhalten. Bereits besprochene Kontrollen dürfen
+nicht erneut als erstmals unabhängig bewertet ausgegeben werden.
+
+Danach sind 24 KI-Prüfanfragen zur Kalibrierung und, bei erfolgreicher Validierung,
+150 Prüfanfragen für die neuen Varianten vorgesehen. Menschlich nachgeprüft werden
+alle Auffälligkeiten, die markierten Quellfragen und eine zufällige Stichprobe von
+20 Prozent der übrigen unauffälligen Fälle. Es gibt keine automatische Freigabe oder
+Änderung der Forschungsdaten. Die Quellfragen 3, 20 und 35 bleiben klärungsbedürftig.
+
+Die Gesamtreserve der Qualitätskontrolle beträgt **0,4888704 USD** bei einem eigenen
+Kostenrahmen von 0,50 USD. Das ist ein zusätzlicher Rahmen zum späteren Experiment.
+**Keine echten Judge-Anfragen wurden ausgeführt; die empirische Validierung steht aus.**
+Alle technischen Abläufe sind mit simulierten Antworten getestet: insgesamt 251
+Backend-Tests bestanden, Ruff erfolgreich, Mypy ohne Fehler in 100 Dateien. Die
+Prüfansicht und ihr Export sind technisch geprüft. Die Live-Konfiguration bleibt
+gesperrt; Änderungen sind lokal und nicht gepusht.
+
+- [Kurzanleitung](docs/quality/2026-12-06/ANLEITUNG.txt)
+- [Methodik, Startkriterien und Reproduktion](docs/quality/2026-12-06/METHODIK.txt)
+- [Dokumentierter Zustand](docs/quality/2026-12-06/STATUS.json)
+- [Code mit deutschen Kommentaren](backend/src/fts_quality.py)
+
+## Methodischer Pilot: lokale Prüffassung vom 6. Dezember 2026
+
+Die 50 Fragen des Originalfragen-Vortests sind jetzt in allen vier Bedingungen
+vorbereitet: 50 unveränderte Originale und **150 neue Variantenentwürfe**. Die Auswahl
+und Quelllösungen bleiben unverändert. Alle neuen Fragegruppen stehen auf `pending`;
+der Ausführer sperrt Live-Aufrufe vor dem Erstellen eines API-Clients.
+
+- [Prüfansicht mit allen Varianten und Notizexport](docs/method-pilot/2026-12-06/PRUEFUNG.html): lokal im Browser öffnen; Notizen vor dem Schließen herunterladen.
+- [Prüfprotokoll](docs/method-pilot/2026-12-06/PRUEFPROTOKOLL.json) und [wissenschaftlicher Vorabplan](docs/method-pilot/2026-12-06/VORABPLAN.txt).
+- [Vollständiger Ablaufplan](docs/method-pilot/2026-12-06/plan.json): 1.200 Konfidenzanfragen und 300 Originalkontrollen, zusammen 1.500 geplante Aufrufe.
+- [Vorgeschalteter Formatcheck](docs/method-pilot/2026-12-06/format-check-plan.json): acht geplante Aufrufe für beide Modelle, drei/vier Optionen und beide Antwortformate.
+
+Ein optionales striktes JSON-Schema soll falsche Feldnamen und andere Formatfehler
+verringern. Die Unterstützung durch beide konkreten Anbieter wurde im kleinen Formatcheck
+am 7. Dezember mit acht Anfragen erfolgreich geprüft. Stärker streuende Konfidenzwerte sind damit nicht zugesichert. Da das Schema
+die Messbedingung verändert, enthält der neue Plan erneut die englischen Originale;
+die alten Screeningantworten werden nicht als neue Ausgangsbedingung übernommen.
+Alte Konfigurationen behalten ihr bisheriges Antwortformat.
+
+Die Planungsreserve beträgt 0,942 USD für den späteren Pilot und zusätzlich
+0,005024 USD für den Formatcheck, unter den festgelegten Preisgrenzen. Das ist keine
+exakte Kostenprognose oder kontoübergreifende Ausgabensperre. **Diese Vorbereitung
+hat keine Modellanfragen gesendet und keine neuen API-Kosten verursacht.** Der
+Kostenrahmen des späteren Piloten bleibt bei 1 USD; der Formatcheck hat 0,01 USD.
+
+Nach dem erfolgreichen Formatcheck stehen die Variantenfreigabe und die fachliche
+Klärung der markierten Quellfragen **3, 20 und 35** aus. Insbesondere bei 20 und 35
+erscheinen weitere Antwortoptionen plausibel. Quelllabels wurden nicht geändert.
+Der kurze Formatcheck ist inzwischen erfolgreich abgeschlossen. Nach dokumentierter
+Variantenprüfung und fachlicher Entscheidung den größeren Pilot separat freigeben. Die Hauptstudie bleibt offen.
+Die lokalen Codeänderungen sind deutsch kommentiert. Der Stand ist zur Prüfung
+vorbereitet und wurde nicht gepusht.
+
+Kostenlose Reproduktion im PyCharm-Terminal, Arbeitsordner `backend`:
+
+```bash
+uv run python scripts/prepare_method_pilot_20261206.py
+uv run python -m src.fts_pilot --data data/fts_method_pilot_20261206/questions.json --config config/fts_method_pilot_20261206.toml --output output/fts_method_preparation_2026-12-06
+```
+
+Die Ausgabe ist eine Vorschau; kein `--live` verwenden, solange Prüfung und
+Freigabe fehlen. Änderungen an geprüften Varianten erfordern eine neue dokumentierte
+Fassung und einen neu erzeugten Plan. Prüfsummen und Chronologie dieses Schritts
+stehen im neuen Dokumentationsordner.
+
+## Projektstruktur
+
+```text
+backend/          PRISM-Backend und Ansatzpunkt für die FTS-Erweiterungen
+frontend/         Mitgeliefertes PRISM-Frontend
+docs/             Projektdokumentation und ursprüngliche PRISM-README
+setup-checks/     Berichte zur technischen Einrichtung und Prüfung
+FTS_STATUS.txt    Dokumentierter Ausgangsstand und Prüfergebnisse
+README.md         Überblick über unser FTS-Projekt
+```
+
+Unser Entwicklungsfokus liegt auf dem **Backend**. Das Frontend ist für die Durchführung der Studie nicht erforderlich; seine angezeigten Statistiken werden nicht ungeprüft als wissenschaftliche Auswertung übernommen.
+
+Exposé, Paper und der frühere Ordner `Experimente` liegen derzeit außerhalb dieses Repositorys. Lokale Datenbanken und Ergebnisdateien unter `backend/output/` werden ebenfalls nicht mit Git hochgeladen.
+
+## ARC Challenge verwenden
+
+Im PyCharm-Terminal im Ordner `backend` ausführen:
+
+```bash
+uv run main.py benchmark --benchmarks arc_challenge_pilot arc_challenge
+uv run main.py --list-benchmarks
+```
+
+Der erste Befehl lädt die festgelegte öffentliche Datensatzversion und legt die unveränderten Fragen in `backend/output/benchmarks.db` ab. Der zweite zeigt die gespeicherten Benchmarks. Diese Befehle senden keine Modellanfragen. Auf dem eingerichteten Rechner sind beide Benchmarks bereits vorhanden.
+
+| Name in PRISM | ARC Split | Fragen | Verwendung |
+| --- | --- | ---: | --- |
+| `arc_challenge_pilot` | validation | 299 | Entwicklung und Pilot |
+| `arc_challenge` | test | 1.172 | Spätere Hauptstudie |
+
+Die vollständigen Bestände sind noch keine festgelegte Studien-Stichprobe. Es wurden keine Fragen herausgefiltert. Einige Fragen haben drei oder fünf Antwortoptionen; das ist beim späteren Auswahlplan zu berücksichtigen. Der Datenimport allein erfasst noch keine numerische Konfidenz. Dafür liegt jetzt eine separate kleine Pilot-Vorbereitung vor, die unten beschrieben ist.
+
+Version, Feldzuordnung und Befehle stehen in [ARC-Dokumentation](docs/ARC_CHALLENGE.txt). Der [Importbericht](setup-checks/arc-import-2026-11-27.json) enthält die ursprünglichen Fragekennungen in PRISM-Reihenfolge und Prüfsummen. Die Rohdaten bleiben lokal; auf weiteren Rechnern lassen sie sich mit dem obigen Befehl erneut laden. Quelle: [AllenAI ARC auf Hugging Face](https://huggingface.co/datasets/allenai/ai2_arc), Clark et al. (2018), [Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge](https://arxiv.org/abs/1803.05457).
+
+## FTS Pilot zur Prüfung
+
+Der erste Technikpilot wurde am **4. Dezember 2026 vollständig live ausgeführt**. [Bericht](docs/pilot-results/2026-12-04/BERICHT.txt), [Einzelgruppen und Wiederholungsstreuung](docs/pilot-results/2026-12-04/summary.json), [wissenschaftliche Einordnung](docs/pilot-results/2026-12-04/ERKENNTNISSE.txt) und [Archiv-Prüfsummen](docs/pilot-results/2026-12-04/ARCHIV_MANIFEST.json) sind gesichert. Der Lauf bestand aus:
+
+- fünf gezielt ausgewählte ARC-Validierungsfragen mit je vier Optionen;
+- englisches Original, deutsche Übersetzung, englische Umformulierung und genau eine benachbarte Buchstabenvertauschung im englischen Fragetext;
+- Qwen3 30B A3B Instruct 2507 und Qwen3 235B A22B Instruct 2507, drei Aufrufe je Kombination;
+- 120 Anfragen mit numerischer Konfidenz und 30 Original-Kontrollen ohne Konfidenzanforderung;
+- ein vorgeschlagener Kostenrahmen von 1 USD und eine rechnerische Planungsreserve von 0,1392 USD unter den eingestellten Tokenpreisgrenzen, ohne Gebühren oder Währungsumrechnung.
+
+Die ursprüngliche Prüffassung bleibt erhalten. Die [delegierte Assistentenprüfung und Nutzerfreigabe](docs/pilot-review/PRUEFUNG_2026-12-04.json) ist separat dokumentiert:
+
+- [Word-Datei mit allen fünf Fragegruppen und Prüffeldern](docs/pilot-review/FTS_Pilot_Pruefung_27.11.2026.docx)
+- [Vollständiger Plan mit allen 150 System- und Benutzerprompts](docs/pilot-review/plan.json)
+- [Prüfanleitung und technische Grenzen](docs/pilot-review/PRUEFEN.txt)
+- [Fragen und gespeicherte Varianten](backend/data/fts_pilot/questions.json)
+- [Pilot-Einstellungen und Modellkennungen](backend/config/fts_pilot.toml)
+
+Im PyCharm-Terminal im Ordner `backend` lässt sich die kostenlose Vorschau erneut erzeugen:
+
+```bash
+uv run python -m src.fts_pilot
+```
+
+Der Standardmodus sendet keine Modellanfragen. Ungeprüfte Varianten werden weiterhin für Live-Starts gesperrt; diese fünf Varianten wurden für den beauftragten Pilot freigegeben. Die Vorlagen wurden vom Assistenten erstellt; eine unabhängige menschliche Prüfung steht aus. Eine Prüfung dieser fünf Fragen ist kein Nachweis, dass eine spätere große Stichprobe repräsentativ oder ausreichend schwierig ist.
+
+Der Pilot verwendet PRISMs vorhandene Samples, Promptdarstellung, Antwortprüfung und Provider-Clients. Er ergänzt keinen allgemeinen Versuchsmanager. Beim abgeschlossenen Live-Lauf wurden Anfrage und Antwort, Antwortkonfidenz, Modellmetadaten, Tokenverbrauch, Kosten, Zeitstempel und Fehler unter `backend/output/fts_pilot_2026-12-04/` gespeichert. Diese lokalen Forschungsdateien sind von Git ausgeschlossen und müssen separat archiviert werden.
+
+## Entwicklung in PyCharm
+
+### Bestehendes Projekt weiterverwenden
+
+In PyCharm den Ordner `backend` öffnen und als Python-Interpreter **`backend/.venv/bin/python`** auswählen. Wenn diese Umgebung bereits funktioniert, wird sie weiterverwendet.
+
+### Einrichtung auf einem weiteren Rechner
+
+Voraussetzungen sind Git, PyCharm, `uv` und Python 3.12 für die bisher geprüfte Umgebung. Nach dem Klonen dieses privaten Repositorys im Projektordner ausführen:
+
+```bash
+cd backend
+uv sync --locked
+```
+
+Anschließend in PyCharm die dadurch eingerichtete Umgebung unter `backend/.venv/bin/python` auswählen. Die Datei `uv.lock` hält die verwendeten Abhängigkeitsversionen fest.
+
+### Lokale Zugangsdaten
+
+Für OpenRouter wird der API-Key ausschließlich lokal als Umgebungsvariable `OPENROUTER_API_KEY` oder in `backend/.env` hinterlegt. Die Datei ist durch `.gitignore` ausgeschlossen. Zugangsdaten gehören weder in Quellcode noch in Prompts, Ergebnisdateien, Screenshots oder Git-Commits.
+
+### Vorhandene Backend-Prüfungen
+
+Im Ordner `backend` ausführen:
+
+```bash
+uv run pytest
+uv run ruff check
+uv run mypy src tests
+```
+
+Das sind Softwareprüfungen und keine Anleitung zum Start der FTS-Experimente. Die kostenlose Pilot-Vorschau ist oben beschrieben; der erste echte Technikpilot ist abgeschlossen. Weitere Modellläufe benötigen einen neuen Versuchsplan und Auftrag.
+
+## Nachvollziehbarkeit der Experimente
+
+Für den vorbereiteten Pilot sind folgende Angaben vorgesehen und in lokalen Tests mit simulierten Antworten geprüft:
+
+- Ursprungsfrage, Variantenkennung, Antwortoptionen und richtige Lösung;
+- vollständige System- und Benutzerprompts sowie die rohe Modellantwort;
+- extrahierte Antwort, numerische Konfidenz und Ergebnis der Korrektheitsprüfung;
+- Modellkennung, verfügbarer Provider, Einstellungen, Wiederholung und Zeitstempel;
+- Tokenverbrauch, verfügbare Kostenangaben und aufgetretene Fehler.
+
+Fehlende oder ungültige Konfidenzwerte sowie technische Fehler werden gesondert ausgewiesen. Die Archivierung der Forschungsdaten ist noch festzulegen; ein Git-Commit sichert derzeit **nicht** die ausgeschlossenen lokalen Ergebnisdateien.
+
+## Technische Grundlage und weitere Dokumentation
+
+Der unveränderte PRISM-Ausgangsstand ist unter dem Git-Tag **`prism-import-2026-11-27`** erhalten. Er stammt aus dem bereitgestellten ZIP-Archiv; eine ursprüngliche Git-Historie war darin nicht enthalten. Die bisherige Haupt-README wurde unverändert separat aufbewahrt.
+
+- [Ursprüngliche PRISM-README](docs/PRISM_README.md) mit den allgemeinen Backend-, Frontend- und Docker-Beispielen
+- [Technische Backend-Dokumentation](backend/README.md)
+- [Gesicherter FTS-Projektstand](FTS_STATUS.txt)
+- [Vorschläge und offene Entscheidungen](docs/FTS_NEXT_STEPS.txt)
+- [Testbericht vom Pilotstart](setup-checks/pytest-pilot-2026-12-04.xml)
+- [Testbericht zur Pilot-Vorbereitung](setup-checks/pytest-pilot-preparation-2026-11-27.xml)
+- [Testbericht nach der ARC-Integration](setup-checks/pytest-arc-2026-11-27.xml)
+- [Testbericht des ursprünglichen Ausgangsstands](setup-checks/pytest-baseline-2026-11-27.xml)
+
+Die PRISM-Beispiele beschreiben die allgemeine Plattform. Die konkrete Versuchskonfiguration unserer FTS-Studie wird hier schrittweise ergänzt.

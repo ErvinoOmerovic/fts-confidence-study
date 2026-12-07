@@ -1,0 +1,65 @@
+{
+  "revision": "210d026faf9955653af8916fad021475a3f00453",
+  "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/validation-00000-of-00001.parquet",
+  "parquet_sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05",
+  "source_n": 299,
+  "rows": [
+    {
+      "id": "Mercury_7171938",
+      "question": "Ocean tides of Earth are strongly influenced by the Moon. During which lunar phases are ocean tides lowest on Earth?",
+      "choices": {
+        "text": [
+          "full and first quarter",
+          "full moon and new moon",
+          "last quarter and new moon",
+          "first quarter and last quarter"
+        ],
+        "label": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "answerKey": "D"
+    },
+    {
+      "id": "Mercury_7144795",
+      "question": "A particular habitat has experienced many changes in environmental conditions over the last 75 years. Which is most likely a characteristic of a species that has the best chance to survive these environmental changes?",
+      "choices": {
+        "text": [
+          "a population with many individuals",
+          "great species diversity in the present community",
+          "adaptations that allow individuals to live in a variety of conditions",
+          "behaviors that promote the development of adaptations in new environments"
+        ],
+        "label": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "answerKey": "D"
+    },
+    {
+      "id": "Mercury_7044100",
+      "question": "In what way can soil nutrients in agricultural ground be depleted?",
+      "choices": {
+        "text": [
+          "overgrazing",
+          "wind erosion",
+          "increased irrigating",
+          "increased fertilization"
+        ],
+        "label": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      "answerKey": "C"
+    }
+  ]
+}

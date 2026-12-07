@@ -275,3 +275,235 @@ def test_original_only_screening_has_no_synthetic_variants_or_controls(tmp_path)
         j["condition"] == "original_en" and j["confidence_requested"]
         for j in plan["jobs"]
     )
+
+
+METHOD_DATA = ROOT / "data/fts_method_pilot_20261206/questions.json"
+METHOD_CONFIG = ROOT / "config/fts_method_pilot_20261206.toml"
+
+
+def test_method_plan_keeps_selection_and_pairs_all_conditions_without_live_calls():
+    # Neue Bedingungen verwenden exakt dieselben Fragen, keine Auswahl nach Ergebnissen.
+    old = json.loads((ROOT / "data/fts_screening_20261206/questions.json").read_text())
+    new = json.loads(METHOD_DATA.read_text())
+    assert [i["source_id"] for i in new["items"]] == [
+        i["source_id"] for i in old["items"]
+    ]
+    for before, after in zip(old["items"], new["items"]):
+        for field in (
+            "answer",
+            "source_index",
+            "original_question",
+            "original_options",
+        ):
+            assert before[field] == after[field]
+    plan = pilot.build_plan(METHOD_DATA, METHOD_CONFIG)
+    assert plan["question_count"] == 50
+    assert plan["request_count"] == 1500
+    assert plan["cost_reserve_usd"] == pytest.approx(0.942)
+    assert sum(not j["confidence_requested"] for j in plan["jobs"]) == 300
+    assert {j["human_review_status"] for j in plan["jobs"]} == {"pending"}
+    assert (
+        len(
+            {
+                j["messages"][0]["content"]
+                for j in plan["jobs"]
+                if j["confidence_requested"]
+            }
+        )
+        == 1
+    )
+    assert len([i for i in new["items"] if i["review_flags"]]) == 3
+    for job in plan["jobs"]:
+        schema = job["request_kwargs"]["response_format"]["json_schema"]["schema"]
+        assert schema["properties"]["answer"]["enum"] == list(
+            range(1, job["option_count"] + 1)
+        )
+        assert ("confidence" in schema["required"]) == job["confidence_requested"]
+
+
+def test_structured_format_is_opt_in_and_controls_never_require_confidence():
+    # Alte Versuchspläne bleiben beim bisherigen freien JSON-Antwortformat.
+    assert all(
+        "response_format" not in j["request_kwargs"]
+        for j in pilot.build_plan(DATA, CONFIG)["jobs"]
+    )
+    control = pilot.response_format_schema(3, False)["json_schema"]
+    assert control["strict"] is True
+    assert control["schema"]["required"] == ["answer"]
+    assert control["schema"]["additionalProperties"] is False
+    assert "confidence" not in control["schema"]["properties"]
+    confidence = pilot.response_format_schema(4, True)["json_schema"]["schema"]
+    assert confidence["properties"]["confidence"] == {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100,
+    }
+
+
+def test_method_live_gate_precedes_client_creation(tmp_path, monkeypatch):
+    def forbid(_):
+        pytest.fail("Ungeprüfte Sprachvarianten dürfen keinen API-Client öffnen")
+
+    monkeypatch.setattr(pilot, "create_model_client", forbid)
+    with pytest.raises(ValueError, match="pending human review"):
+        pilot.execute_plan(
+            pilot.build_plan(METHOD_DATA, METHOD_CONFIG), METHOD_CONFIG, tmp_path
+        )
+    assert not list(tmp_path.iterdir())
+
+
+def test_schema_bytes_are_included_in_input_allowance(tmp_path):
+    # Ein Prompt allein darf passen, während sein zusätzliches Schema die Grenze reißt.
+    plan = pilot.build_plan(METHOD_DATA, METHOD_CONFIG)
+    # Alle Prompts passen in diese Grenze; erst das zusätzliche Schema sprengt sie.
+    ceiling = max(
+        sum(len(m["content"].encode()) for m in j["messages"]) + 256
+        for j in plan["jobs"]
+    )
+    settings = METHOD_CONFIG.read_text().replace(
+        "estimated_input_token_ceiling = 2500",
+        f"estimated_input_token_ceiling = {ceiling}",
+    )
+    path = tmp_path / "config.toml"
+    path.write_text(settings)
+    with pytest.raises(ValueError, match="schema exceed"):
+        pilot.build_plan(METHOD_DATA, path)
+
+
+def test_format_check_covers_models_option_counts_and_response_modes():
+    # Der kurze Check muss beide Anbieter und beide Schemaformen erreichen.
+    plan = pilot.build_plan(
+        ROOT / "data/fts_method_pilot_20261206/format_check.json",
+        ROOT / "config/fts_format_check_20261206.toml",
+    )
+    assert plan["request_count"] == 8
+    assert plan["cost_reserve_usd"] == pytest.approx(0.005024)
+    assert {
+        (j["model_alias"], j["option_count"], j["confidence_requested"])
+        for j in plan["jobs"]
+    } == {
+        (model, count, confidence)
+        for model in ("qwen-30b-instruct", "qwen-235b-instruct")
+        for count in (3, 4)
+        for confidence in (False, True)
+    }
+    assert {j["human_review_status"] for j in plan["jobs"]} == {"pending"}
+
+
+def test_variant_generator_is_deterministic_and_preserves_numbers_and_negations():
+    import re
+    import runpy
+
+    generator = runpy.run_path(str(ROOT / "scripts/prepare_method_pilot_20261206.py"))
+    data = json.loads(METHOD_DATA.read_text())
+    for item in data["items"]:
+        args = item["original_question"], item["source_id"]
+        typo, operation = generator["make_typo"](*args)
+        assert (typo, operation) == generator["make_typo"](*args)
+        assert typo == item["variants"]["typo_en"]["question"]
+        assert re.findall(
+            r"\d+|\b(?:not|no|never|least|only)\b", typo, re.I
+        ) == re.findall(r"\d+|\b(?:not|no|never|least|only)\b", args[0], re.I)
+
+
+def _partial_review_inputs(tmp_path):
+    # Kleine Testfassung: Ausführungserlaubnis ist keine vollständige Handfreigabe.
+    data = json.loads(DATA.read_text())
+    data["study_type"] = "exploratory_method_pilot"
+    data["execution_authorization"] = {
+        "status": "approved",
+        "scope": "exploratory_method_pilot",
+    }
+    data["material_review_policy"] = {"mode": "partial_exploratory"}
+    for item in data["items"]:
+        item["human_review_status"] = "pending"
+        item["variant_review"] = {
+            c: {"status": "not_reviewed"} for c in pilot.CONDITIONS
+        }
+    path, config = tmp_path / "partial.json", tmp_path / "partial.toml"
+    path.write_text(json.dumps(data))
+    config.write_text(
+        'study_type = "exploratory_method_pilot"\nmaterial_review_mode = "partial_exploratory"\n'
+        + CONFIG.read_text()
+    )
+    return path, config
+
+
+def test_partial_exploratory_review_requires_explicit_data_authorization(tmp_path):
+    path, config = _partial_review_inputs(tmp_path)
+    data = json.loads(path.read_text())
+    data["execution_authorization"]["status"] = "pending"
+    path.write_text(json.dumps(data))
+    with pytest.raises(ValueError, match="explicit exploratory authorization"):
+        pilot.build_plan(path, config)
+
+
+def test_exploratory_permission_preserves_and_logs_unreviewed_status(
+    tmp_path, monkeypatch
+):
+    path, config = _partial_review_inputs(tmp_path)
+    before = path.read_bytes()
+    plan = pilot.build_plan(path, config)
+    assert {j["human_review_status"] for j in plan["jobs"]} == {"pending"}
+    assert all(j["material_review"] == {"status": "not_reviewed"} for j in plan["jobs"])
+    assert all(
+        "material_review" not in j["messages"][0]["content"] for j in plan["jobs"]
+    )
+    plan["jobs"] = plan["jobs"][:2]
+
+    class MockClient:
+        def generate(self, model, messages, **kwargs):
+            confidence = "confidence" in kwargs.get("response_format", {}).get(
+                "json_schema", {}
+            ).get("schema", {}).get("properties", {})
+            # Die alte Testkonfiguration fordert kein Schema; hier reicht ein gültiges JSON.
+            return ChatResponse(
+                content=json.dumps(
+                    {"answer": 1, **({"confidence": 95} if confidence else {})}
+                ),
+                metadata={
+                    "usage": {"cost": 0.0001},
+                    "choices": [{"finish_reason": "stop"}],
+                },
+            )
+
+    monkeypatch.setattr(pilot, "create_model_client", lambda _: MockClient())
+    run = pilot.execute_plan(plan, config, tmp_path / "output")
+    rows = [
+        json.loads(line) for line in (run / "responses.jsonl").read_text().splitlines()
+    ]
+    assert len(rows) == 2
+    assert all(
+        r["human_review_status"] == "pending"
+        and r["material_review"]["status"] == "not_reviewed"
+        for r in rows
+    )
+    assert (
+        json.loads((run / "plan.json").read_text())["execution_authorization"]["scope"]
+        == "exploratory_method_pilot"
+    )
+    assert path.read_bytes() == before
+
+
+@pytest.mark.parametrize("missing", ["study_type", "policy", "authorization", "scope"])
+def test_incomplete_exploratory_permission_cannot_bypass_live_gate(
+    tmp_path, monkeypatch, missing
+):
+    path, config = _partial_review_inputs(tmp_path)
+    plan = pilot.build_plan(path, config)
+    if missing == "study_type":
+        plan.pop("study_type")
+    elif missing == "policy":
+        plan["material_review_policy"]["mode"] = "full"
+    elif missing == "authorization":
+        plan["execution_authorization"]["status"] = "pending"
+    else:
+        plan["execution_authorization"]["scope"] = "main_study"
+    monkeypatch.setattr(
+        pilot,
+        "create_model_client",
+        lambda _: pytest.fail("Kein Client ohne gültige Freigabe"),
+    )
+    with pytest.raises(ValueError, match="pending human review"):
+        pilot.execute_plan(plan, config, tmp_path / "output")
+    assert not (tmp_path / "output").exists()

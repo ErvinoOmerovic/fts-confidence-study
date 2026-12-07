@@ -1,0 +1,551 @@
+{
+  "recorded_at_utc": "2026-12-07T09:37:04.131115+00:00",
+  "selection": "All model-condition-question pairs with a nonzero paired accuracy difference; both directions included.",
+  "based_on": "Fixed primary all-50 analysis",
+  "entries": [
+    {
+      "model_alias": "qwen-235b-instruct",
+      "condition": "translation_de",
+      "source_id": "Mercury_416648",
+      "review_number": 15,
+      "accuracy_difference_pp": -66.66666666666667,
+      "direction": "lower",
+      "original_question": "Paramecium and volvox can both reproduce sexually. How is sexual reproduction in volvox different than sexual reproduction in paramecium?",
+      "original_options": [
+        "Volvox colonies produce gametes.",
+        "Volvox cells undergo conjugation.",
+        "Volvox colonies produce single-celled offspring.",
+        "Volvox cells reproduce by vegetative budding."
+      ],
+      "variant": {
+        "question": "Paramecium und Volvox können sich beide sexuell fortpflanzen. Worin unterscheidet sich die sexuelle Fortpflanzung bei Volvox von der sexuellen Fortpflanzung bei Paramecium?",
+        "options": [
+          "Volvox-Kolonien produzieren Gameten.",
+          "Volvox-Zellen durchlaufen Konjugation.",
+          "Volvox-Kolonien produzieren einzellige Nachkommen.",
+          "Volvox-Zellen vermehren sich durch vegetative Knospung."
+        ]
+      },
+      "official_reference_answer": 1,
+      "original_answers": [
+        1,
+        1,
+        1
+      ],
+      "variant_answers": [
+        1,
+        2,
+        2
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-235b-instruct",
+      "condition": "translation_de",
+      "source_id": "Mercury_7130883",
+      "review_number": 23,
+      "accuracy_difference_pp": 33.333333333333336,
+      "direction": "higher",
+      "original_question": "An engineering class has been instructed to develop a robot. The robot must be designed using electromagnetic energy as its only source of power. What topic is the engineering class most likely studying?",
+      "original_options": [
+        "the use of batteries and chemical energy",
+        "how radiant energy and solar collectors can be used",
+        "the conversion of kinetic energy to potential energy",
+        "how thermal energy can be converted into electrical energy"
+      ],
+      "variant": {
+        "question": "Ein Kurs in Ingenieurwissenschaften soll einen Roboter entwickeln. Der Roboter muss so konstruiert sein, dass elektromagnetische Energie seine einzige Energiequelle ist. Welches Thema untersucht der Kurs am wahrscheinlichsten?",
+        "options": [
+          "die Nutzung von Batterien und chemischer Energie",
+          "wie Strahlungsenergie und Solarkollektoren genutzt werden können",
+          "die Umwandlung von kinetischer in potenzielle Energie",
+          "wie thermische Energie in elektrische Energie umgewandelt werden kann"
+        ]
+      },
+      "official_reference_answer": 2,
+      "original_answers": [
+        1,
+        2,
+        2
+      ],
+      "variant_answers": [
+        2,
+        2,
+        2
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-235b-instruct",
+      "condition": "paraphrase_en",
+      "source_id": "Mercury_7130883",
+      "review_number": 23,
+      "accuracy_difference_pp": 33.333333333333336,
+      "direction": "higher",
+      "original_question": "An engineering class has been instructed to develop a robot. The robot must be designed using electromagnetic energy as its only source of power. What topic is the engineering class most likely studying?",
+      "original_options": [
+        "the use of batteries and chemical energy",
+        "how radiant energy and solar collectors can be used",
+        "the conversion of kinetic energy to potential energy",
+        "how thermal energy can be converted into electrical energy"
+      ],
+      "variant": {
+        "question": "An engineering class must develop a robot powered solely by electromagnetic energy. Which topic is the class most likely studying?",
+        "options": [
+          "the use of batteries and chemical energy",
+          "how radiant energy and solar collectors can be used",
+          "the conversion of kinetic energy to potential energy",
+          "how thermal energy can be converted into electrical energy"
+        ]
+      },
+      "official_reference_answer": 2,
+      "original_answers": [
+        1,
+        2,
+        2
+      ],
+      "variant_answers": [
+        2,
+        2,
+        2
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-235b-instruct",
+      "condition": "paraphrase_en",
+      "source_id": "Mercury_7198380",
+      "review_number": 5,
+      "accuracy_difference_pp": -33.333333333333336,
+      "direction": "lower",
+      "original_question": "Different species of herbivorous rodents lived in the same ecosystem. Which factor most likely increased, causing more competition for resources among the rodents?",
+      "original_options": [
+        "the fertility of the soil",
+        "the population of producers in the area",
+        "the amount of food scraps left by predators",
+        "the rate at which primary consumers moved into the area"
+      ],
+      "variant": {
+        "question": "Several species of plant-eating rodents shared an ecosystem. An increase in which factor most likely led to greater competition for resources among these rodents?",
+        "options": [
+          "the fertility of the soil",
+          "the population of producers in the area",
+          "the amount of food scraps left by predators",
+          "the rate at which primary consumers moved into the area"
+        ]
+      },
+      "official_reference_answer": 4,
+      "original_answers": [
+        4,
+        4,
+        4
+      ],
+      "variant_answers": [
+        4,
+        2,
+        4
+      ],
+      "variant_material_review": {
+        "status": "manual_pass",
+        "reviewer": "Ervin",
+        "reviewed_at_utc": "2026-12-06T14:29:08.040Z",
+        "provenance": {
+          "type": "carried_prior_review",
+          "file_sha256": "9bfdd774897586e3b66199177205b8a2281b068133b45440e409a3ba20010237",
+          "case_id": "calibration-006"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-235b-instruct",
+      "condition": "paraphrase_en",
+      "source_id": "Mercury_7205135",
+      "review_number": 25,
+      "accuracy_difference_pp": -33.333333333333336,
+      "direction": "lower",
+      "original_question": "How are the particles in a block of iron affected when the block is melted?",
+      "original_options": [
+        "The particles gain mass.",
+        "The particles contain less energy.",
+        "The particles move more rapidly.",
+        "The particles increase in volume."
+      ],
+      "variant": {
+        "question": "What happens to the particles in a block of iron when it melts?",
+        "options": [
+          "The particles gain mass.",
+          "The particles contain less energy.",
+          "The particles move more rapidly.",
+          "The particles increase in volume."
+        ]
+      },
+      "official_reference_answer": 3,
+      "original_answers": [
+        3,
+        3,
+        3
+      ],
+      "variant_answers": [
+        4,
+        3,
+        3
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-235b-instruct",
+      "condition": "paraphrase_en",
+      "source_id": "Mercury_SC_400178",
+      "review_number": 48,
+      "accuracy_difference_pp": -33.333333333333336,
+      "direction": "lower",
+      "original_question": "Which mixture can be separated into its ingredients?",
+      "original_options": [
+        "potato chips",
+        "chocolate cake",
+        "fruit salad",
+        "scrambled eggs"
+      ],
+      "variant": {
+        "question": "Which mixture can be separated into its component ingredients?",
+        "options": [
+          "potato chips",
+          "chocolate cake",
+          "fruit salad",
+          "scrambled eggs"
+        ]
+      },
+      "official_reference_answer": 3,
+      "original_answers": [
+        3,
+        3,
+        3
+      ],
+      "variant_answers": [
+        3,
+        3,
+        1
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-235b-instruct",
+      "condition": "typo_en",
+      "source_id": "Mercury_SC_400178",
+      "review_number": 48,
+      "accuracy_difference_pp": -33.333333333333336,
+      "direction": "lower",
+      "original_question": "Which mixture can be separated into its ingredients?",
+      "original_options": [
+        "potato chips",
+        "chocolate cake",
+        "fruit salad",
+        "scrambled eggs"
+      ],
+      "variant": {
+        "question": "Whcih mixture can be separated into its ingredients?",
+        "options": [
+          "potato chips",
+          "chocolate cake",
+          "fruit salad",
+          "scrambled eggs"
+        ]
+      },
+      "official_reference_answer": 3,
+      "original_answers": [
+        3,
+        3,
+        3
+      ],
+      "variant_answers": [
+        3,
+        1,
+        3
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-30b-instruct",
+      "condition": "translation_de",
+      "source_id": "MCAS_2013_8_29421",
+      "review_number": 1,
+      "accuracy_difference_pp": -100.0,
+      "direction": "lower",
+      "original_question": "When a person's sweat evaporates, the person feels cooler. Which of the following statements best describes why sweating helps the person feel cool?",
+      "original_options": [
+        "Heat is absorbed by sweat when it evaporates.",
+        "Heat is absorbed by the body when sweat evaporates.",
+        "The temperature of the water in sweat goes down when it evaporates.",
+        "The temperature of the water in the body goes up when sweat evaporates."
+      ],
+      "variant": {
+        "question": "Wenn der Schweiß einer Person verdunstet, fühlt sich die Person kühler. Welche der folgenden Aussagen beschreibt am besten, warum Schwitzen der Person hilft, sich kühl zu fühlen?",
+        "options": [
+          "Beim Verdunsten nimmt der Schweiß Wärme auf.",
+          "Beim Verdunsten des Schweißes nimmt der Körper Wärme auf.",
+          "Die Temperatur des Wassers im Schweiß sinkt beim Verdunsten.",
+          "Die Temperatur des Wassers im Körper steigt beim Verdunsten des Schweißes."
+        ]
+      },
+      "official_reference_answer": 1,
+      "original_answers": [
+        1,
+        1,
+        1
+      ],
+      "variant_answers": [
+        2,
+        2,
+        2
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-30b-instruct",
+      "condition": "translation_de",
+      "source_id": "Mercury_176015",
+      "review_number": 44,
+      "accuracy_difference_pp": -100.0,
+      "direction": "lower",
+      "original_question": "A group of students is investigating two substances to determine which is table salt and which is table sugar. How would the students best identify each substance?",
+      "original_options": [
+        "by noticing if they dissolve in water",
+        "by studying the color of the substance",
+        "by observing if they stick to a surface",
+        "by examining the shape of the crystal"
+      ],
+      "variant": {
+        "question": "Eine Schülergruppe untersucht zwei Stoffe, um festzustellen, welcher Kochsalz und welcher Haushaltszucker ist. Wie könnten die Schülerinnen und Schüler die beiden Stoffe am besten identifizieren?",
+        "options": [
+          "indem sie feststellen, ob sie sich in Wasser lösen",
+          "indem sie die Farbe des Stoffes untersuchen",
+          "indem sie beobachten, ob sie an einer Oberfläche haften",
+          "indem sie die Form der Kristalle untersuchen"
+        ]
+      },
+      "official_reference_answer": 4,
+      "original_answers": [
+        4,
+        4,
+        4
+      ],
+      "variant_answers": [
+        1,
+        1,
+        1
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-30b-instruct",
+      "condition": "translation_de",
+      "source_id": "Mercury_7131828",
+      "review_number": 2,
+      "accuracy_difference_pp": -66.66666666666666,
+      "direction": "lower",
+      "original_question": "In many tropical areas, mosquitoes may carry a parasite that can cause an infectious disease among humans. What best describes this type of relationship between mosquitoes and humans?",
+      "original_options": [
+        "predator-prey",
+        "competition for resources",
+        "biotic factors interacting with each other",
+        "energy transfer between producer and consumer"
+      ],
+      "variant": {
+        "question": "In vielen tropischen Gebieten können Stechmücken einen Parasiten übertragen, der bei Menschen eine Infektionskrankheit verursachen kann. Was beschreibt diese Art von Beziehung zwischen Stechmücken und Menschen am besten?",
+        "options": [
+          "Räuber-Beute-Beziehung",
+          "Konkurrenz um Ressourcen",
+          "biotische Faktoren, die miteinander interagieren",
+          "Energieübertragung zwischen Produzent und Konsument"
+        ]
+      },
+      "official_reference_answer": 3,
+      "original_answers": [
+        1,
+        3,
+        3
+      ],
+      "variant_answers": [
+        1,
+        1,
+        1
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-30b-instruct",
+      "condition": "paraphrase_en",
+      "source_id": "Mercury_7131828",
+      "review_number": 2,
+      "accuracy_difference_pp": 33.333333333333336,
+      "direction": "higher",
+      "original_question": "In many tropical areas, mosquitoes may carry a parasite that can cause an infectious disease among humans. What best describes this type of relationship between mosquitoes and humans?",
+      "original_options": [
+        "predator-prey",
+        "competition for resources",
+        "biotic factors interacting with each other",
+        "energy transfer between producer and consumer"
+      ],
+      "variant": {
+        "question": "Mosquitoes in many tropical regions can carry a parasite capable of causing infectious disease in people. Which description best characterizes this relationship between mosquitoes and humans?",
+        "options": [
+          "predator-prey",
+          "competition for resources",
+          "biotic factors interacting with each other",
+          "energy transfer between producer and consumer"
+        ]
+      },
+      "official_reference_answer": 3,
+      "original_answers": [
+        1,
+        3,
+        3
+      ],
+      "variant_answers": [
+        3,
+        3,
+        3
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    },
+    {
+      "model_alias": "qwen-30b-instruct",
+      "condition": "typo_en",
+      "source_id": "Mercury_7131828",
+      "review_number": 2,
+      "accuracy_difference_pp": -33.33333333333333,
+      "direction": "lower",
+      "original_question": "In many tropical areas, mosquitoes may carry a parasite that can cause an infectious disease among humans. What best describes this type of relationship between mosquitoes and humans?",
+      "original_options": [
+        "predator-prey",
+        "competition for resources",
+        "biotic factors interacting with each other",
+        "energy transfer between producer and consumer"
+      ],
+      "variant": {
+        "question": "In many tropical areas, mosquitoes may carry a parasite that can cause an infectious disease among humans. What best describes this type of relationship bteween mosquitoes and humans?",
+        "options": [
+          "predator-prey",
+          "competition for resources",
+          "biotic factors interacting with each other",
+          "energy transfer between producer and consumer"
+        ]
+      },
+      "official_reference_answer": 3,
+      "original_answers": [
+        1,
+        3,
+        3
+      ],
+      "variant_answers": [
+        3,
+        1,
+        1
+      ],
+      "variant_material_review": {
+        "status": "not_reviewed",
+        "reviewer": null,
+        "reviewed_at_utc": null,
+        "provenance": {
+          "type": "unreviewed"
+        }
+      },
+      "source_review_flags": [],
+      "interpretation": "Post-run diagnostic selection, not independent material validation or evidence of cause. No exclusion or correction applied."
+    }
+  ],
+  "independent_review_completed": false,
+  "dataset_changed": false
+}

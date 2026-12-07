@@ -1,0 +1,5 @@
+# Ein leerer letzter TSV-Wert wird durch einen abschließenden Tabulator erhalten.
+*.tsv whitespace=-blank-at-eol
+
+# Historisches Einmalskript: byteidentisch zu den archivierten Prüfsummen erhalten.
+docs/exploratory-pilot/2026-12-07/finalize_results.py whitespace=-blank-at-eol

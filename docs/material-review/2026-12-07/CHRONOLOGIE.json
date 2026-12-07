@@ -1,0 +1,37 @@
+{
+  "recorded_at_utc": "2026-12-07T08:23:03.962574+00:00",
+  "date_local": "2026-12-07",
+  "timezone": "Europe/Berlin",
+  "git_commit": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "state": "manual_material_review_ready_for_human_decisions",
+  "source_check": "All three source rows and labels match pinned ARC revision",
+  "natural_prior_reviews_carried": 12,
+  "primary_pending": 138,
+  "secondary_preselected": 37,
+  "browser_checks": {
+    "coverage": 150,
+    "partial_export": "passed",
+    "resume_import": "passed",
+    "tampered_import_rejected": true,
+    "secondary_has_no_primary_labels": true,
+    "required_notes": "passed",
+    "javascript_errors": 0,
+    "overflow_1440px": false,
+    "overflow_700px": false
+  },
+  "dataset_sha256_before_and_after": "4b35e002e674509807ec2d715c8c63e7882ac3f9079b2eb1e6f3e726f8601bd0",
+  "dataset_mutated": false,
+  "source_labels_mutated": false,
+  "variants_mutated": false,
+  "api_requests": 0,
+  "new_api_cost_usd": 0,
+  "backend_code_changed": false,
+  "committed": false,
+  "pushed": false,
+  "outstanding": [
+    "Three expert source-question decisions",
+    "138 primary variant judgments",
+    "37 secondary judgments and any extra flagged cases",
+    "Adjudication and explicit experiment release"
+  ]
+}

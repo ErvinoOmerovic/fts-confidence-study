@@ -1,0 +1,22 @@
+{
+  "started_at_utc": "2026-12-07T08:56:49.713892+00:00",
+  "state": "stopped_provider_error",
+  "source_plan_sha256": "5e989f7c897f672a8bf0e11bc62ada02007a237ce506abdf0e9b35570435cd18",
+  "run_directories": [
+    "backend/output/fts_exploratory_2026-12-07/20261207T084726_bb739d8a",
+    "backend/output/fts_exploratory_2026-12-07_continuation/20261207T085649_b6099cf4"
+  ],
+  "attempts": 847,
+  "known_cost_usd": 0.01663591,
+  "global_budget_usd": 1,
+  "failed_sequences": [
+    249,
+    847
+  ],
+  "repeat_failed_requests": false,
+  "continuation_code_sha256": "bdbbe13fd18bcc044b2f89d1a007599ae09e00d8931877a13e9bb419096639bc",
+  "next_sequence": 250,
+  "unknown_cost_reserve_usd": 0.001256,
+  "ended_at_utc": "2026-12-07T09:10:55.829918+00:00",
+  "successful_responses": 845
+}

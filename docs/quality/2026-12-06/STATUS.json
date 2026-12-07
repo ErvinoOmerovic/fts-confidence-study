@@ -1,0 +1,80 @@
+{
+  "recorded_at_utc": "2026-12-06T14:14:25.570770+00:00",
+  "date_local": "2026-12-06",
+  "timezone": "Europe/Berlin",
+  "state": "implemented_offline_tested_empirical_validation_pending",
+  "git_head": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "commit_created": false,
+  "pushed": false,
+  "judge_proposal": {
+    "model": "openai/gpt-4.1-mini",
+    "endpoint": "openai",
+    "user_confirmed": true,
+    "live_enabled": false
+  },
+  "preparation": {
+    "natural_questions": 50,
+    "natural_variants": 150,
+    "calibration_natural_pairs": 12,
+    "calibration_control_pairs": 12,
+    "calibration_requests": 24,
+    "screening_requests": 150,
+    "source_mutated": false,
+    "technical_flags": 0
+  },
+  "reserves_usd": {
+    "calibration": 0.0674304,
+    "screening": 0.42144,
+    "combined": 0.4888704,
+    "separate_quality_budget": 0.5
+  },
+  "actual_new_api_requests": 0,
+  "actual_new_api_cost_usd": 0,
+  "checks": {
+    "pytest_passed": 251,
+    "quality_tests": 21,
+    "pytest_report": "setup-checks/pytest-quality-2026-12-06.xml",
+    "ruff_check": "passed",
+    "ruff_check_fix": "passed",
+    "mypy_source_files": 100,
+    "mypy": "passed",
+    "existing_warning": "Starlette/httpx deprecation",
+    "browser": {
+      "cases": 24,
+      "columns": 48,
+      "required_fields_gate": "passed",
+      "export": "passed",
+      "javascript_errors": 0,
+      "overflow_1440px": false,
+      "overflow_700px": false,
+      "scientific_assessment": false
+    }
+  },
+  "method_fingerprint": "a98dc33f0d47d37e60201de7307c072f6034329f6df34bb6d6d1379837f1d5aa",
+  "calibration_plan_sha256": "3c0fa28fb412273ced09c9a36bb9fe6e8108c0166f3aef431c2580f42195598c",
+  "screening_plan_sha256": "0a26426c2163d8fc5051aff10667a9663c62c7f05046620dcb13331b3e8147ad",
+  "chronology": [
+    {
+      "step": "Vorläufiges Prüfmodell und Rahmen vom Nutzer bestätigt; nur Vorbereitung, keine Live-Aufrufe."
+    },
+    {
+      "step": "Prüfrubrik, blinde Handprüfung, künstliche Kontrollen und Validierungskriterien implementiert."
+    },
+    {
+      "step": "Offline-Pläne erzeugt; unveränderte Quellauswahl und ausbleibende technische Hinweise geprüft."
+    },
+    {
+      "step": "Backend-Tests sowie Browserprüfung mit Testeinträgen erfolgreich; keine menschlichen Urteile vorweggenommen."
+    },
+    {
+      "step": "Dokumentation und lokale Sicherung erstellt; Git-Stand unverändert."
+    }
+  ],
+  "limitations": [
+    "No live judge responses",
+    "No completed independent human review",
+    "No empirical reliability claim",
+    "No automatic source correction or experiment release"
+  ],
+  "next_step": "Complete and export blind human review before inspecting judge outputs or case key"
+}

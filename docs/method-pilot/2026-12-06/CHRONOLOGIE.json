@@ -1,0 +1,62 @@
+{
+  "recorded_at_utc": "2026-12-06T13:17:22.609079+00:00",
+  "date_local": "2026-12-06",
+  "timezone": "Europe/Berlin",
+  "git_head_before_and_after": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "origin_main_local_ref": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "status": "prepared_not_run_not_committed_not_pushed",
+  "new_api_requests": 0,
+  "new_api_cost_usd": 0,
+  "decisions": [
+    {
+      "decision": "Gleiche 50 Quellfragen ohne ergebnisgeleitete Auswahl",
+      "evidence": "backend/data/fts_method_pilot_20261206/questions.json"
+    },
+    {
+      "decision": "Neues JSON-Schema nur optional; erneute Originalmessung notwendig",
+      "evidence": "backend/config/fts_method_pilot_20261206.toml"
+    },
+    {
+      "decision": "Alle Varianten und Formatcheck für Live-Ausführung gesperrt",
+      "evidence": "pending in data; test_method_live_gate_precedes_client_creation"
+    },
+    {
+      "decision": "Quellfragen 3, 20 und 35 markieren, Lösungen unverändert lassen",
+      "evidence": "review_flags; PRUEFPROTOKOLL.json"
+    }
+  ],
+  "checks": {
+    "pytest": {
+      "passed": 230,
+      "warning": "Existing Starlette/httpx deprecation",
+      "report": "setup-checks/pytest-method-preparation-2026-12-06.xml"
+    },
+    "ruff_check": "passed",
+    "ruff_check_fix": "passed",
+    "mypy": {
+      "passed": true,
+      "source_files": 98
+    },
+    "browser": {
+      "question_groups": 50,
+      "variants": 200,
+      "notes_export": "passed",
+      "js_errors": 0,
+      "horizontal_overflow": false
+    }
+  },
+  "planned_not_executed": {
+    "method_requests": 1500,
+    "method_reserve_usd": 0.942,
+    "format_requests": 8,
+    "format_reserve_usd": 0.005024
+  },
+  "remaining": [
+    "independent_semantic_review",
+    "source_question_adjudication",
+    "authorized_live_format_check",
+    "pilot_execution_approval"
+  ],
+  "plan_sha256": "770d5c251460584e19a05058c40db9bf2da9e9693fd2952b48e9c13db503e781",
+  "python_version": "3.12.15"
+}

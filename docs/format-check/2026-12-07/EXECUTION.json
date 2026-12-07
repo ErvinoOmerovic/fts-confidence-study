@@ -1,0 +1,13 @@
+{
+  "started_at_utc": "2026-12-07T08:02:20.706337+00:00",
+  "state": "complete",
+  "planned_requests": 8,
+  "budget_usd": 0.01,
+  "source_archive": "/Users/ervin2/Documents/ChatGPT/FTS/results/FTS_Formatcheck_2026-12-07_Source.zip",
+  "source_archive_sha256": "7255724864cb72d4d7ba24e41b24b74c5503e0291efc98e09268247f345af21a",
+  "plan_sha256": "a626c49ad2750135d558d75e868a90ddff7da7659e8d3cc040089f04f73182c2",
+  "paid_requests_completed": 8,
+  "ended_at_utc": "2026-12-07T08:02:29.518620+00:00",
+  "run_directory": "backend/output/fts_format_check_2026-12-07/20261207T080220_ea93bffd",
+  "known_cost_usd": 0.00013477
+}

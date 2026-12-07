@@ -1,0 +1,47 @@
+{
+  "recorded_at_utc": "2026-12-06T14:32:57.780148+00:00",
+  "state": "human_review_received_and_clarifications_recorded_judge_not_run",
+  "reviewer": "Ervin",
+  "original_reviewed_at_utc": "2026-12-06T14:29:08.040Z",
+  "original_review_sha256": "9bfdd774897586e3b66199177205b8a2281b068133b45440e409a3ba20010237",
+  "plan_sha256": "3c0fa28fb412273ced09c9a36bb9fe6e8108c0166f3aef431c2580f42195598c",
+  "formal_checks": {
+    "complete_cases": 24,
+    "case_ids_unique": true,
+    "pairs_unchanged": true,
+    "matches_preparation": true,
+    "blind_declaration_present": true
+  },
+  "original_counts": {
+    "pass": 19,
+    "fail": 4,
+    "unclear": 1
+  },
+  "natural_pairs": {
+    "n": 12,
+    "counts": {
+      "pass": 12
+    },
+    "judge_agreement": null
+  },
+  "control_pairs": {
+    "n": 12,
+    "original_matches_expected": 10,
+    "after_documented_clarification_matches_expected": 12,
+    "clarified_cases": [
+      "calibration-018",
+      "calibration-024"
+    ],
+    "note": "These are comparisons with predefined artificial control labels, not empirical judge accuracy."
+  },
+  "judge_requests_sent": 0,
+  "new_api_cost_usd": 0,
+  "live_enabled": false,
+  "analysis_note": "The unchanged v1 validator checks original human control agreement and would not apply these clarifications. Any later adjudication-aware analysis must preserve the original result, explicitly cite KLAERUNGEN.json, and distinguish blind from post-discussion labels before a screening decision.",
+  "next_proposed_step": {
+    "action": "24 judge calibration requests only, after explicit live authorization",
+    "model": "openai/gpt-4.1-mini",
+    "planning_reserve_usd": 0.0674304,
+    "screening_requests_included": false
+  }
+}

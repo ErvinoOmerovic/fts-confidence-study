@@ -1,0 +1,9 @@
+sequence	model	source_id	options	confidence_requested	answer	confidence	correct	cost_usd
+1	qwen-235b-instruct	MCAS_2013_8_29421	4	False	1		True	1.798e-05
+2	qwen-30b-instruct	MCAS_2013_8_29421	4	True	1	95	True	2.037e-05
+3	qwen-235b-instruct	NYSEDREGENTS_2014_4_4	3	False	1		True	1.231e-05
+4	qwen-30b-instruct	NYSEDREGENTS_2014_4_4	3	True	1	98	True	1.47e-05
+5	qwen-235b-instruct	NYSEDREGENTS_2014_4_4	3	True	1	100	True	1.905e-05
+6	qwen-30b-instruct	MCAS_2013_8_29421	4	False	1		True	1.593e-05
+7	qwen-30b-instruct	NYSEDREGENTS_2014_4_4	3	False	1		True	1.026e-05
+8	qwen-235b-instruct	MCAS_2013_8_29421	4	True	1	95	True	2.417e-05

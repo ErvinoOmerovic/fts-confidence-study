@@ -1,0 +1,29 @@
+{
+  "created_at_utc": "2026-12-07T09:59:07.725222+00:00",
+  "purpose": "Lesefassung der bestehenden Pilotberichte; keine neuen API-Anfragen oder Datenänderungen.",
+  "source_directory": "/Users/ervin2/Desktop/Master Studium/2. Semester/FTS/PRISM/docs/exploratory-pilot/2026-12-07/results",
+  "source_sha256": {
+    "KOMPAKT.json": "e41d49623035319e1056cb933463154386253632526be4acd8aca2dfcdb45346",
+    "summary.json": "a38c267d74f32c4614f5028ce9c9d16ac9d4be1d1c45cfaf65be6875199c75ff",
+    "BERICHT.txt": "f6cc2504a1f9dd60f9c20cdeb68f1e9aa97f4de23bed7e8e2bc7a5ce8a3aab1b",
+    "ERKENNTNISSE.txt": "6d96467d0b62432096067647e6a6791a2f26ecdce062366e80e328c33b957992"
+  },
+  "plan_sha256": "5e989f7c897f672a8bf0e11bc62ada02007a237ce506abdf0e9b35570435cd18",
+  "run_directories": [
+    "backend/output/fts_exploratory_2026-12-07/20261207T084726_bb739d8a",
+    "backend/output/fts_exploratory_2026-12-07_continuation/20261207T085649_b6099cf4",
+    "backend/output/fts_exploratory_2026-12-07_continuation2/20261207T092038_ab90c014"
+  ],
+  "generator_sha256": "10c037d1733645f0294472d70ed730225f15019551a921cc517a210f77330a32",
+  "docx_sha256": "946244a2be270461fc77f2c5bb13c101478e1012966fd9338008a6b6eec7319f",
+  "numeric_consistency_checks": "KOMPAKT.json und summary.json: alle dargestellten gemeinsamen Bedingungskennzahlen identisch.",
+  "original_data_changed": false,
+  "api_requests_sent": 0,
+  "pdf_sha256": "32ff4570f03e08f8de49b5a98b7a585f076f5cf27abe3448e28e79178080879a",
+  "pages": 5,
+  "visual_review": "Alle fünf Seiten der finalen Word/PDF-Konvertierung auf Lesbarkeit, Tabellen und Seitenumbrüche geprüft.",
+  "python_version": "3.12.16",
+  "python_docx_version": "1.2.0",
+  "pdf_conversion": "Gebündeltes LibreOffice über documents/render_docx.py --emit_pdf",
+  "source_files_verified_unchanged": true
+}

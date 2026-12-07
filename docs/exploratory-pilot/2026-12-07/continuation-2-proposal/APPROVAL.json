@@ -1,0 +1,8 @@
+{
+  "recorded_at_utc": "2026-12-07T09:20:33.430736+00:00",
+  "approved": true,
+  "user_answer": "ja mach das",
+  "source_plan_sha256": "5e989f7c897f672a8bf0e11bc62ada02007a237ce506abdf0e9b35570435cd18",
+  "continuation_plan_sha256": "61af32cb6708a6d205fa37970e3d534d2c65e56631a3e7721b75ae23c886d635",
+  "scope": "Only unattempted sequences 848-1500; no repeated failed requests. Isolated HTTP 5xx, timeout or connection errors retained as missing; three consecutive or ten total transient errors stop; other errors stop. Total budget remains 1 USD."
+}

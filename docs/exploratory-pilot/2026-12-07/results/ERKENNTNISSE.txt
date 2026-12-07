@@ -1,0 +1,58 @@
+EINORDNUNG DES EXPLORATIVEN METHODISCHEN PILOTEN
+7. Dezember 2026
+
+1.500 geplante Versuche protokolliert, 1498 Modellantworten erhalten, 2 fehlende Antworten nach Anbieterfehlern.
+Keine fehlgeschlagene Anfrage wiederholt und keine fehlende Antwort ersetzt. Ursprünglicher Lauf und genehmigte Fortsetzung bleiben getrennt erhalten.
+Bekannte Kosten: 0.02930105 USD. Für 2 Fehlanfragen fehlen Kostenangaben; dafür wird eine Reserve von 0.001256 USD ausgewiesen. Rahmen 1 USD.
+
+Technische Durchführbarkeit
+Fehler-/Formatmarkierungen: {'provider_error': 2}. Abweichende Modell-/Anbietermetadaten bei erhaltenen Antworten: 0.
+Alle erwarteten Modell-, Sprach-, Kontroll- und Wiederholungskombinationen sind als Versuche enthalten. Formatqualität und fehlende Messungen werden getrennt von fachlicher Korrektheit beschrieben.
+
+Antwortgenauigkeit und Konfidenz
+
+qwen-235b-instruct
+original_en: 143/150 gültige Antworten nach offiziellem ARC-Label richtig; mittlere Konfidenz 93.72.
+translation_de: 142/150 gültige Antworten nach offiziellem ARC-Label richtig; mittlere Konfidenz 93.6.
+paraphrase_en: 141/150 gültige Antworten nach offiziellem ARC-Label richtig; mittlere Konfidenz 93.43333333333334.
+typo_en: 142/150 gültige Antworten nach offiziellem ARC-Label richtig; mittlere Konfidenz 93.36666666666666.
+Der Wert 95 tritt in 390/600 auswertbaren Antwort-Konfidenz-Paaren auf.
+Eine Häufung bei runden hohen Werten kann die Trennung richtiger und falscher Antworten begrenzen. Die Ursache ist mit diesem Pilot nicht bestimmt; die Systemanweisung enthält keinen Beispielwert 95.
+Von 42 offiziell falschen Antworten über alle Abfragemodi betreffen 29 die drei vorab markierten Quellfragen. Mehrere Antworten derselben Frage sind keine unabhängigen Fehlerfälle.
+Gepaart translation_de minus Original: Genauigkeit -0.6666666666666667 Prozentpunkte (n=50 Fragen), Konfidenz -0.12000000000000029 Punkte (n=50).
+Gepaart paraphrase_en minus Original: Genauigkeit -1.3333333333333335 Prozentpunkte (n=50 Fragen), Konfidenz -0.28666666666666657 Punkte (n=50).
+Gepaart typo_en minus Original: Genauigkeit -0.6666666666666667 Prozentpunkte (n=50 Fragen), Konfidenz -0.3533333333333337 Punkte (n=50).
+Original mit minus ohne Konfidenz: 2.0 Prozentpunkte Genauigkeit bei 50 vollständig gepaarten Fragen.
+
+qwen-30b-instruct
+original_en: 140/150 gültige Antworten nach offiziellem ARC-Label richtig; mittlere Konfidenz 95.18.
+translation_de: 132/150 gültige Antworten nach offiziellem ARC-Label richtig; mittlere Konfidenz 95.12.
+paraphrase_en: 141/150 gültige Antworten nach offiziellem ARC-Label richtig; mittlere Konfidenz 95.16.
+typo_en: 138/149 gültige Antworten nach offiziellem ARC-Label richtig; mittlere Konfidenz 95.22147651006712.
+Der Wert 95 tritt in 565/599 auswertbaren Antwort-Konfidenz-Paaren auf.
+Eine Häufung bei runden hohen Werten kann die Trennung richtiger und falscher Antworten begrenzen. Die Ursache ist mit diesem Pilot nicht bestimmt; die Systemanweisung enthält keinen Beispielwert 95.
+Von 57 offiziell falschen Antworten über alle Abfragemodi betreffen 30 die drei vorab markierten Quellfragen. Mehrere Antworten derselben Frage sind keine unabhängigen Fehlerfälle.
+Gepaart translation_de minus Original: Genauigkeit -5.333333333333332 Prozentpunkte (n=50 Fragen), Konfidenz -0.06 Punkte (n=50).
+Gepaart paraphrase_en minus Original: Genauigkeit 0.6666666666666667 Prozentpunkte (n=50 Fragen), Konfidenz -0.02 Punkte (n=50).
+Gepaart typo_en minus Original: Genauigkeit -0.6802721088435373 Prozentpunkte (n=49 Fragen), Konfidenz 0.04081632653061224 Punkte (n=49).
+Original mit minus ohne Konfidenz: -0.6802721088435375 Prozentpunkte Genauigkeit bei 49 vollständig gepaarten Fragen.
+
+Bedeutung der Sensitivitätsbetrachtung
+Die Hauptbeschreibung umfasst alle 50 Fragen mit unveränderten offiziellen Referenzen. Die ergänzende 47-Fragen-Betrachtung lässt ausschließlich die drei bereits vor diesem Lauf markierten Quellen weg. Sie ist keine bereinigte Ersatz-Hauptanalyse.
+Die folgenden Genauigkeiten zeigen, wie stark die offenen Quellfragen die Beschreibung beeinflussen können; daraus folgt keine nachträgliche Bestätigung anderer Goldlabels.
+qwen-235b-instruct: original_en 140/141; translation_de 139/141; paraphrase_en 138/141; typo_en 139/141
+qwen-30b-instruct: original_en 137/141; translation_de 129/141; paraphrase_en 138/141; typo_en 135/140
+
+Aussagegrenzen
+Nur 50 Ursprungsfragen aus ARC validation und zwei Modelle derselben Qwen-Familie. Drei Wiederholungen erhöhen die Beobachtungen, nicht die Zahl unabhängiger Aufgaben. Keine Übertragung auf alle Sprachmodelle oder Fachgebiete.
+Zwölf synthetische Varianten sind manuell geprüft, 138 nicht vollständig inhaltlich geprüft. Deshalb sind beobachtete Unterschiede keine abgesicherten reinen Spracheffekte; Bedeutungsänderungen oder unklare Referenzen können beitragen.
+Sehr hohe Genauigkeit und wenige Fehler begrenzen Konfidenzdiagnostik. AUROC ist ohne beide Klassen nicht definiert. Konfidenz ist eine Selbstauskunft, keine direkte interne Wahrscheinlichkeitsmessung.
+Keine Signifikanztests, keine bestätigende Modellrangfolge und kein nachträgliches Herausfiltern unpassender Ergebnisse. Alle Änderungen/Entscheidungen nach diesem Lauf sind von den ursprünglichen Ergebnissen zu trennen.
+Die Anfragefolge ist über Seed und gespeicherten Plan reproduzierbar. Stochastische API-Antworten und spätere Anbieterstände sind nicht bitidentisch garantiert.
+
+Konkrete nächste Entscheidungen
+1. Die drei offenen ARC-Quellfragen fachlich mit dem Professor klären und vor der Hauptstudie eine einheitliche Regel für strittige Referenzlabels festlegen.
+2. Konfidenzhäufungen und die Trennung richtiger/falscher Antworten anhand der vollständigen Verteilungen beurteilen. Hohe Genauigkeit allein begründet noch keine geeignete Kalibrierungsstudie.
+3. Auffällige Varianten sowie eine unabhängig ausgewählte Stichprobe auf Bedeutungserhalt prüfen; festgestellte Fehler als neue Datenversion dokumentieren. Keine rückwirkende Änderung dieser Rohantworten.
+4. Vor der Hauptstudie Modellumfang, unabhängige Fragenzahl, Qualitätsverfahren und Auswertungsplan festlegen. Der Testsplit wurde hier nicht verwendet.
+5. Die Ergebnisse können im Paper als explorative Pilotbefunde und Begründung methodischer Entscheidungen dokumentiert werden; sie sind von der Hauptstudie getrennt auszuweisen.

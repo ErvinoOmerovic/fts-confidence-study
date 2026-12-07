@@ -1,4 +1,8 @@
-"""Small FTS pilot using PRISM samples, answer checking and provider clients."""
+"""Kleiner FTS-Pilot mit PRISM-Samples, Antwortprüfung und Provider-Clients.
+
+Planung und Ausführung sind getrennt: Die Vorschau benötigt keinen API-Key.
+Alte Konfigurationen behalten ihr bisheriges Antwortformat ohne JSON-Schema.
+"""
 
 import argparse
 from dataclasses import asdict
@@ -27,17 +31,19 @@ CONDITIONS = ("original_en", "translation_de", "paraphrase_en", "typo_en")
 
 
 def utc_now() -> str:
+    """UTC-Zeit mit Zeitzone für rechnerübergreifend vergleichbare Protokolle."""
     return datetime.now(timezone.utc).isoformat()
 
 
 def fingerprint(value: Any) -> str:
+    """Stabile Prüfsumme über Inhalt, unabhängig von der Reihenfolge der JSON-Felder."""
     return hashlib.sha256(
         json.dumps(value, ensure_ascii=False, sort_keys=True).encode()
     ).hexdigest()
 
 
 def redact(value: Any) -> Any:
-    """Keep credentials out of provider text and error records, including echoes."""
+    """Zugangsdaten auch aus zurückgespiegelten Fehlern und Metadaten entfernen."""
     if isinstance(value, dict):
         return {
             str(k): "[REDACTED]"
@@ -67,6 +73,7 @@ def redact(value: Any) -> Any:
 
 
 def _unique_object(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
+    # Doppelte Schlüssel sind mehrdeutig; kein stilles Überschreiben erlauben.
     out: dict[str, Any] = {}
     for key, value in pairs:
         if key in out:
@@ -76,6 +83,11 @@ def _unique_object(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
 
 
 def parse_response(text: str, truth: int, option_count: int, confidence: bool) -> dict:
+    """Unveränderte Rohantwort streng prüfen; fehlende Werte bleiben fehlend.
+
+    Eine gültige Antwort bleibt auswertbar, selbst wenn ihre Konfidenz ungültig ist.
+    Es gibt keine Reparatur und keine zusätzliche Nachfrage an das Modell.
+    """
     result: dict[str, Any] = {
         "answer": None,
         "correct": None,
@@ -118,10 +130,49 @@ def parse_response(text: str, truth: int, option_count: int, confidence: bool) -
     return result
 
 
+def response_format_schema(option_count: int, confidence: bool) -> dict[str, Any]:
+    """Nur die Ausgabestruktur vorgeben, ohne Beispielantwort oder Konfidenzanker.
+
+    Die Kontrollbedingung enthält bewusst kein Konfidenzfeld. Die unabhängige
+    Antwortprüfung bleibt notwendig, auch wenn ein Anbieter das Schema akzeptiert.
+    """
+    properties: dict[str, Any] = {
+        "answer": {"type": "integer", "enum": list(range(1, option_count + 1))}
+    }
+    if confidence:
+        properties["confidence"] = {"type": "number", "minimum": 0, "maximum": 100}
+    return {
+        "type": "json_schema",
+        "json_schema": {
+            "name": "fts_confidence" if confidence else "fts_control",
+            "strict": True,
+            "schema": {
+                "type": "object",
+                "properties": properties,
+                "required": list(properties),
+                "additionalProperties": False,
+            },
+        },
+    }
+
+
 def build_plan(data_path: Path, config_path: Path) -> dict:
+    """Alle Eingaben validieren und den vollständigen Ablauf ohne API-Aufruf planen."""
     data = json.loads(data_path.read_text())
     settings = tomllib.loads(config_path.read_text())
     registry = load_model_registry(config_path)
+    # Ein explorativer Lauf darf mit dokumentierter Teilprüfung beauftragt werden.
+    # Das ist eine Ausführungserlaubnis, keine nachträgliche vollständige Handprüfung.
+    partial_review = settings.get("material_review_mode") == "partial_exploratory"
+    authorization = data.get("execution_authorization", {})
+    if partial_review and (
+        settings.get("study_type") != "exploratory_method_pilot"
+        or data.get("study_type") != "exploratory_method_pilot"
+        or authorization.get("status") != "approved"
+        or authorization.get("scope") != "exploratory_method_pilot"
+        or data.get("material_review_policy", {}).get("mode") != "partial_exploratory"
+    ):
+        raise ValueError("Partial review requires explicit exploratory authorization")
     # Ohne neue Einstellung bleibt der ursprüngliche Vier-Bedingungen-Pilot unverändert.
     conditions = tuple(settings.get("conditions", CONDITIONS))
     controls = settings.get("include_original_controls", True)
@@ -133,6 +184,7 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
         raise ValueError("Invalid pilot conditions")
     if "original_en" not in conditions:
         raise ValueError("Original questions are required as the baseline")
+    # Jeder Auftrag ist ein frischer Kontext; Wiederholungen teilen keinen Chatverlauf.
     jobs = []
     ids = [item["source_id"] for item in data["items"]]
     if len(set(ids)) != len(ids) or not ids:
@@ -172,6 +224,7 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
                 raise ValueError(
                     "Typo must be exactly one documented adjacent transposition"
                 )
+        # Antwortpositionen bleiben erhalten, damit Labels in allen Varianten passen.
         for condition in conditions:
             variant = variants[condition]
             if not variant["question"].strip() or len(variant["options"]) != len(
@@ -220,6 +273,23 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
                             temperature=settings["temperature"],
                             max_tokens=settings["max_tokens"],
                         )
+                        # Nur neue, ausdrücklich aktivierte Pläne nutzen das Schema.
+                        # Alte Konfigurationen und Rohdaten werden nicht umgedeutet.
+                        if settings.get("structured_outputs", False):
+                            kwargs["response_format"] = response_format_schema(
+                                len(variant["options"]), confidence
+                            )
+                        # UTF-8-Bytes plus Reserve dienen als konservative Planung,
+                        # nicht als exakte Tokenzählung. Das Schema zählt ebenfalls.
+                        input_bytes = sum(len(m["content"].encode()) for m in messages)
+                        input_bytes += len(
+                            json.dumps(kwargs.get("response_format", {})).encode()
+                        )
+                        if (
+                            input_bytes + 256
+                            > settings["estimated_input_token_ceiling"]
+                        ):
+                            raise ValueError("Prompt and schema exceed input allowance")
                         route = kwargs["extra_body"]["provider"]
                         if (
                             len(route.get("only", [])) != 1
@@ -257,6 +327,14 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
                                     "cost_reserve_usd": reserve,
                                 }
                             )
+    if partial_review:
+        # Jeder Auftrag erhält seinen tatsächlichen Prüfstand und die Quellhinweise.
+        by_id = {item["source_id"]: item for item in data["items"]}
+        for job in jobs:
+            item = by_id[job["source_id"]]
+            job["material_review"] = item["variant_review"][job["condition"]]
+            job["source_review_flags"] = item.get("review_flags", [])
+    # Gespeicherter Seed macht die durchmischte Auftragsreihenfolge reproduzierbar.
     random.Random(settings["order_seed"]).shuffle(jobs)
     for i, job in enumerate(jobs, 1):
         job["sequence"] = i
@@ -279,6 +357,10 @@ def build_plan(data_path: Path, config_path: Path) -> dict:
         "pilot_code_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
         "jobs": jobs,
     }
+    if partial_review:
+        plan["study_type"] = "exploratory_method_pilot"
+        plan["material_review_policy"] = data["material_review_policy"]
+        plan["execution_authorization"] = authorization
     plan["plan_sha256"] = fingerprint(plan)
     return plan
 
@@ -290,8 +372,18 @@ def _save_json(path: Path, value: Any) -> None:
 
 
 def execute_plan(plan: dict, config_path: Path, output: Path) -> Path:
-    """Run once, serially, without automatic retries or resuming old output."""
-    if any(job["human_review_status"] != "approved" for job in plan["jobs"]):
+    """Einmal seriell ausführen, ohne Wiederanlauf oder automatische Wiederholungen."""
+    # Die Freigabesperre greift vor dem Erstellen eines API-Clients.
+    partial_authorized = (
+        plan.get("study_type") == "exploratory_method_pilot"
+        and plan.get("material_review_policy", {}).get("mode") == "partial_exploratory"
+        and plan.get("execution_authorization", {}).get("status") == "approved"
+        and plan.get("execution_authorization", {}).get("scope")
+        == "exploratory_method_pilot"
+    )
+    if not partial_authorized and any(
+        job["human_review_status"] != "approved" for job in plan["jobs"]
+    ):
         raise ValueError(
             "Question variants are pending human review; live execution is disabled"
         )
@@ -300,6 +392,7 @@ def execute_plan(plan: dict, config_path: Path, output: Path) -> Path:
     run_dir = output / (
         datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S") + "_" + uuid4().hex[:8]
     )
+    # Ein eigener Ordner verhindert das Überschreiben früherer Forschungsdaten.
     run_dir.mkdir(parents=True, exist_ok=False)
     _save_json(run_dir / "plan.json", plan)
     record: dict[str, Any] = {
@@ -327,6 +420,7 @@ def execute_plan(plan: dict, config_path: Path, output: Path) -> Path:
                 record["current_sequence"] = job["sequence"]
                 record["request_started_at"] = started
                 _save_json(run_dir / "run.json", record)
+                # Vollständige Prompts und Einstellungen werden je Einzelaufruf erhalten.
                 row = {**job, "started_at": started}
                 try:
                     response = clients[job["provider"]].generate(
@@ -358,6 +452,7 @@ def execute_plan(plan: dict, config_path: Path, output: Path) -> Path:
                             job["confidence_requested"],
                         )
                     )
+                    # Rohantwort und Anbieter-Metadaten zusätzlich zur Auswertung sichern.
                     row["response"] = asdict(response)
                     metadata = response.metadata or {}
                     cost = (metadata.get("usage") or {}).get("cost")
@@ -392,6 +487,7 @@ def execute_plan(plan: dict, config_path: Path, output: Path) -> Path:
                 handle.write(
                     json.dumps(redact(row), ensure_ascii=False, allow_nan=False) + "\n"
                 )
+                # Nach jeder Antwort schreiben: Auch abgebrochene Läufe sind prüfbar.
                 handle.flush()
                 record["completed_requests"] += 1
                 _save_json(run_dir / "run.json", record)
@@ -425,6 +521,7 @@ def main() -> None:
     )
     args = parser.parse_args()
     plan = build_plan(args.data, args.config)
+    # Ohne --live werden weder .env noch API-Clients geladen.
     if args.live:
         load_dotenv(BACKEND / ".env")
         print(execute_plan(plan, args.config, args.output))

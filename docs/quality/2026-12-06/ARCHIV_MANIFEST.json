@@ -1,0 +1,178 @@
+{
+  "recorded_at_utc": "2026-12-06T14:14:25.570770+00:00",
+  "git_base_commit": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "uncommitted_snapshot": true,
+  "method_fingerprint": "a98dc33f0d47d37e60201de7307c072f6034329f6df34bb6d6d1379837f1d5aa",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "b7949aed36b16c283e40ac77583982d0ffffd5355013c321346ae8f1094427de",
+      "bytes": 317
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "9c6e0c2f7f80bbc105e0d91fea6ed98fb853933a2f8bc2edc94c86323bdf26f9",
+      "bytes": 1300
+    },
+    {
+      "path": "README.md",
+      "sha256": "c2b5efb7d22b759e6562ccfb37aa419e3473cefdb18339bbbcc1bb22be3de62f",
+      "bytes": 18878
+    },
+    {
+      "path": "backend/config/fts_format_check_20261206.toml",
+      "sha256": "194dd0f13e2ba68a99acb9ea796a75e2d2f63e52fc3adf92d916f83b20207093",
+      "bytes": 1599
+    },
+    {
+      "path": "backend/config/fts_method_pilot_20261206.toml",
+      "sha256": "d3e994315d9e48d4ebe2d2e5001983682f8af570bda415f4cf76be593b864a6f",
+      "bytes": 1661
+    },
+    {
+      "path": "backend/config/fts_quality_20261206.toml",
+      "sha256": "9ae57c167d616a235849484234e040664160b2e3b11e067f35088ce174892d00",
+      "bytes": 727
+    },
+    {
+      "path": "backend/data/fts_method_pilot_20261206/format_check.json",
+      "sha256": "d2c9cc233bf1e753970745c51194bb553e19d36af30d2d2a7ee6a872e6157ab0",
+      "bytes": 2500
+    },
+    {
+      "path": "backend/data/fts_method_pilot_20261206/questions.json",
+      "sha256": "4b35e002e674509807ec2d715c8c63e7882ac3f9079b2eb1e6f3e726f8601bd0",
+      "bytes": 127769
+    },
+    {
+      "path": "backend/data/fts_screening_20261206/questions.json",
+      "sha256": "e3ebe65ea32ff8c2af256196abcef7d0f596c9b58c9730d629bcd03430a76bcc",
+      "bytes": 52770
+    },
+    {
+      "path": "backend/pyproject.toml",
+      "sha256": "9dfa77dea41323599819154082491939fea154c6f829df060d4aa4863c8cad5e",
+      "bytes": 579
+    },
+    {
+      "path": "backend/scripts/prepare_method_pilot_20261206.py",
+      "sha256": "0d4a554494c09ce85266faa2d777c3512d61fb4c2aad31151f057b28b59dd8d2",
+      "bytes": 32709
+    },
+    {
+      "path": "backend/src/fts_pilot.py",
+      "sha256": "92d3d6ae139e25c837085cd814534bfc836311b343a165fb01b14ac0e4fa93f3",
+      "bytes": 21677
+    },
+    {
+      "path": "backend/src/fts_quality.py",
+      "sha256": "5bb0c40e7663612a8acb78fef1404e1354989f3b2c3a562893c4cadc8c043641",
+      "bytes": 41430
+    },
+    {
+      "path": "backend/tests/test_fts_pilot.py",
+      "sha256": "ac1f29485552ddf5009f937d777bdeab399a368b0bd94fe7d0e3eb88502caadc",
+      "bytes": 15057
+    },
+    {
+      "path": "backend/tests/test_fts_quality.py",
+      "sha256": "d6f2c0f01bb279689610661eddfb0e57b5acb2133fe634e841056eb36ef9ace4",
+      "bytes": 14885
+    },
+    {
+      "path": "backend/uv.lock",
+      "sha256": "dfa71e6922ed2a97299b0a1c01b734477164817570b0a396a8611cb3472ac812",
+      "bytes": 538298
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/ARCHIV_MANIFEST.json",
+      "sha256": "75f43d9ed32619318d92d8f2a1891c877a0f40bac03e0f52b58a7a1fd0aab709",
+      "bytes": 3739
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/CHRONOLOGIE.json",
+      "sha256": "ab4b8a019a57055079a98540683712945437f388ad456383cd3acadb439c38e0",
+      "bytes": 1973
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/PRUEFPROTOKOLL.json",
+      "sha256": "7b011798e14d26dccf020f9878a8a8cb3f79d0a569f004676572324e4b4f864e",
+      "bytes": 16022
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/PRUEFUNG.html",
+      "sha256": "2942e7dc08e1ddd582833763c7317e863084047d8a4050a3ca7cca829698fc1a",
+      "bytes": 106548
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/STATUS.txt",
+      "sha256": "239397da34ad3297857d99c4ba616722690fc672898b9a60bfad3104a850887d",
+      "bytes": 3365
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/VORABPLAN.txt",
+      "sha256": "7ce3ab99debef621c97ba778d0346c9b08f353a5414bf79c0572fe9299350876",
+      "bytes": 5705
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/format-check-plan.json",
+      "sha256": "3a5c8beb144598314cb282224fb37c1f285ad875eeb8e8a103e6da075e916ddc",
+      "bytes": 20954
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/plan.json",
+      "sha256": "3f4cc778d5cddf8a6aacd42c8926efbdbbbefab8f7370d3537e6133fc891ff1d",
+      "bytes": 3967257
+    },
+    {
+      "path": "docs/quality/2026-12-06/ANLEITUNG.txt",
+      "sha256": "97a6fedaa51446617c27990e5e54dbd0a681ea6879e21fb07307a76b169551e7",
+      "bytes": 3701
+    },
+    {
+      "path": "docs/quality/2026-12-06/METHODIK.txt",
+      "sha256": "3867d5afeae11a79206202b45e7e991bbaa6ebd0fb547479bb539d7c2cd7554b",
+      "bytes": 10941
+    },
+    {
+      "path": "docs/quality/2026-12-06/STATUS.json",
+      "sha256": "74708df4b1cd5e00242ec5b27a5ad717801cc81306d47e49eddd190114aa85ed",
+      "bytes": 2703
+    },
+    {
+      "path": "docs/quality/2026-12-06/preparation-v1/BLINDPRUEFUNG.html",
+      "sha256": "b7384604316c7f236de2b768785e5cf30c1ea1d1ac14d064fe6e4ea93226564b",
+      "bytes": 38712
+    },
+    {
+      "path": "docs/quality/2026-12-06/preparation-v1/calibration-plan.json",
+      "sha256": "da51cdab4897ff3f18382cdbe1ffef34891e8361c6afe9de3f34e31394b7e127",
+      "bytes": 99684
+    },
+    {
+      "path": "docs/quality/2026-12-06/preparation-v1/case-key.json",
+      "sha256": "df64de3bcfd3e77232d75ddc17c96595e5e8ee7189ebb5fdadd53ddfb87b4397",
+      "bytes": 37384
+    },
+    {
+      "path": "docs/quality/2026-12-06/preparation-v1/human-blind-review.json",
+      "sha256": "4b9f7bc7abdf37191ceb529dcd4407d0cffafb892cfefb839bc9efe90cfc0ab3",
+      "bytes": 19245
+    },
+    {
+      "path": "docs/quality/2026-12-06/preparation-v1/screening-plan.json",
+      "sha256": "ad16bc70b2a15001ef2a01e9ca678342dcd953151d53470a88f80f1be42d6a5a",
+      "bytes": 647171
+    },
+    {
+      "path": "setup-checks/pytest-method-preparation-2026-12-06.xml",
+      "sha256": "524afb5f342ee8d8d56790cf9d5f0c484b1b00d77cbc1c395280877c0a50de55",
+      "bytes": 28378
+    },
+    {
+      "path": "setup-checks/pytest-quality-2026-12-06.xml",
+      "sha256": "395eba7aa06643ecd360794fb3721242656eac0628bbceb835e4201fa19f115b",
+      "bytes": 31778
+    }
+  ]
+}

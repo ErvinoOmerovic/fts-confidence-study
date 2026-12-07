@@ -1,0 +1,40 @@
+{
+  "recorded_at_utc": "2026-12-07T09:38:19.403834+00:00",
+  "date_local": "2026-12-07",
+  "timezone": "Europe/Berlin",
+  "study_type": "exploratory_method_pilot",
+  "started_at_utc": "2026-12-07T08:47:32.134077+00:00",
+  "ended_at_utc": "2026-12-07T09:33:17.726192+00:00",
+  "original_plan_sha256": "5e989f7c897f672a8bf0e11bc62ada02007a237ce506abdf0e9b35570435cd18",
+  "planned_attempts": 1500,
+  "received_responses": 1498,
+  "provider_error_attempts": 2,
+  "failed_sequences": [
+    249,
+    847
+  ],
+  "known_cost_usd": "0.02930105",
+  "unknown_failure_cost_reserve_usd": 0.001256,
+  "resumed_only_unattempted": true,
+  "failed_requests_repeated": false,
+  "original_run_files_unchanged": true,
+  "pre_run_software_tests": 257,
+  "post_analysis_software_tests": 265,
+  "ruff_check": "passed",
+  "ruff_check_fix": "passed",
+  "mypy_source_files": 101,
+  "existing_warning": "Starlette/httpx deprecation",
+  "response_ids_unique": true,
+  "material_review": {
+    "manual_variants": 12,
+    "not_manually_reviewed": 138,
+    "legacy_human_status": "pending",
+    "exploratory_execution_authorized": true
+  },
+  "official_labels_unchanged": true,
+  "source_selection_unchanged": true,
+  "main_study_test_split_used": false,
+  "git_commit_before_and_after": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "commit_created": false,
+  "pushed": false
+}

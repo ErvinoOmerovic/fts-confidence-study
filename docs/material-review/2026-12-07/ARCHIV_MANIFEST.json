@@ -1,0 +1,86 @@
+{
+  "recorded_at_utc": "2026-12-07T08:23:03.962574+00:00",
+  "git_base_commit": "0aae3cd29850028fdb1e1dcae0d863eb271b1ec1",
+  "files": [
+    {
+      "path": "docs/material-review/2026-12-07/CHRONOLOGIE.json",
+      "sha256": "71d5a2d9886a8631944f9342621982dee380605843a233d34e9fd67ab098035b",
+      "bytes": 1264
+    },
+    {
+      "path": "docs/material-review/2026-12-07/PRUEFPLAN.txt",
+      "sha256": "9c063d4dce1bfb3c216538634ef2aaba4432b85e9c95fb5e01c3fbf59db3dacd",
+      "bytes": 7931
+    },
+    {
+      "path": "docs/material-review/2026-12-07/arc-source-check.json",
+      "sha256": "dcc9113826abee32436ed0e1ce2e72c475c991c8a553f484c34171615d964022",
+      "bytes": 1996
+    },
+    {
+      "path": "docs/material-review/2026-12-07/prepare_material_review.py",
+      "sha256": "3493b82e2270605eb83a6250d959d974e8da626ee488a78be46e1f3e4411f891",
+      "bytes": 22442
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/ERSTPRUEFUNG_1.html",
+      "sha256": "e9b9e581f15b91543824b03660eca8c760e7ecba7fa62cbfe5d51608343633f2",
+      "bytes": 116298
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/ERSTPRUEFUNG_2.html",
+      "sha256": "6658846d2b6b202340af11607644466c165a55d4e41ec8388b47e8d24695d373",
+      "bytes": 129854
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/ERSTPRUEFUNG_3.html",
+      "sha256": "238035075b7f27e1b8fb3d3c9278d999db5ff1801d2ea48e619337f78bf15a5d",
+      "bytes": 120419
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/PRUEFREGISTER.json",
+      "sha256": "390c4bb556f4ad3b398c9cf202b86e704b2396da16d3927a1e24ee585e2ca473",
+      "bytes": 206922
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/QUELLFRAGEN_ENTSCHEIDUNGEN.json",
+      "sha256": "8244522a07e42508031e3e1d361eee06151cedbf1669093a123f97931726abaa",
+      "bytes": 720
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/SOURCE_VERIFICATION.json",
+      "sha256": "dcc9113826abee32436ed0e1ce2e72c475c991c8a553f484c34171615d964022",
+      "bytes": 1996
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/START.html",
+      "sha256": "c694c8a080d6ce05f9554bcdbb648cedeeea6d666faeb47e86e94300b2a23ba8",
+      "bytes": 10165
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/STATUS.json",
+      "sha256": "f16b1463783085aace5e073f22be5fe9b8b31863d5aab1f702e7a1a60cbbbd49",
+      "bytes": 2646
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/ZWEITPRUEFUNG.html",
+      "sha256": "c9572d43e153774d3cb8299c21ba7fec10916d56012af9b8b44268b1264d8436",
+      "bytes": 88609
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/ZWEITPRUEFUNG_AUSWAHL.json",
+      "sha256": "b386cab0ea0cfa4a1da5edba36e821c2bd8b27851cbacd41bbca697e8eb02f0e",
+      "bytes": 3085
+    },
+    {
+      "path": "docs/material-review/2026-12-07/review-v1/questions_snapshot.json",
+      "sha256": "4b35e002e674509807ec2d715c8c63e7882ac3f9079b2eb1e6f3e726f8601bd0",
+      "bytes": 127769
+    },
+    {
+      "path": "README.md",
+      "sha256": "b787033316358d7a510b37e87563a6599de6459a1742b0bcdb68e01d2f9d5f8d",
+      "bytes": 22590
+    }
+  ]
+}
