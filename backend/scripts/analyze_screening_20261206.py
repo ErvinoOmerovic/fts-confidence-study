@@ -8,6 +8,8 @@ import os
 from pathlib import Path
 import zipfile
 
+from scripts.markdown_reports import render_report
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -244,13 +246,13 @@ def main():
         "",
         "DATEIEN",
         "selection.json: gezogene IDs, ausgeschlossene Fragen, Seeds und Python-Version.",
-        "plan.json und VORABPLAN.txt: vorab festgehaltener vollständiger Plan und Auswertung.",
+        "plan.json und VORABPLAN.md: vorab festgehaltener vollständiger Plan und Auswertung.",
         "Lokaler Laufordner: vollständige Prompts, Rohantworten, Token, Kosten, Metadaten und UTC-Zeitstempel.",
         "summary.json: alle Gruppen und Werte jeder einzelnen Wiederholung.",
         "Ein zusätzliches ZIP-Archiv mit Rohdaten und Eingaben wird mit SHA256 verifiziert.",
         "Die lokale ZIP-Kopie ersetzt keine unabhängige gemeinsame Datensicherung.",
     ]
-    (output / "BERICHT.txt").write_text("\n".join(lines) + "\n")
+    (output / "BERICHT.md").write_text(render_report("\n".join(lines)))
     # Rohdaten und verwendete Eingaben bleiben unverändert; jede Datei erhält eine Prüfsumme.
     archive_dir = Path(
         os.environ.get("FTS_ARCHIVE_DIR", str(ROOT / "backend/output/archives"))
@@ -272,6 +274,7 @@ def main():
             "backend/scripts/prepare_screening_20261206.py",
             "backend/scripts/run_screening_20261206.py",
             "backend/scripts/analyze_screening_20261206.py",
+            "backend/scripts/markdown_reports.py",
             "backend/uv.lock",
             "backend/pyproject.toml",
             "setup-checks/pytest-screening-2026-12-06.xml",

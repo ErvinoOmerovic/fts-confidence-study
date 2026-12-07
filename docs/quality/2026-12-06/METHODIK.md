@@ -1,6 +1,6 @@
 # FTS – PROTOKOLL DER KI-GESTÜTZTEN VARIANTENPRÜFUNG, VERSION 1
 
-> Lesefassung des dokumentierten Stands in [METHODIK.txt](METHODIK.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [METHODIK.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/quality/2026-12-06/METHODIK.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Stand: 6. Dezember 2026. Vor echten Prüfergebnissen dokumentiert; explorative
 Folgeplanung nach Kenntnis der früheren Screeningantworten. Keine externe

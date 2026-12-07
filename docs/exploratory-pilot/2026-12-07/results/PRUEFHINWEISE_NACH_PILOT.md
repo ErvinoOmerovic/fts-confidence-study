@@ -1,6 +1,6 @@
 # DIAGNOSTISCHE PRÜFLISTE NACH DEM PILOTEN
 
-> Lesefassung des dokumentierten Stands in [PRUEFHINWEISE_NACH_PILOT.txt](PRUEFHINWEISE_NACH_PILOT.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [PRUEFHINWEISE_NACH_PILOT.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/results/PRUEFHINWEISE_NACH_PILOT.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Alle gepaarten Frage-Bedingungs-Kombinationen mit höherer oder niedrigerer Genauigkeit sind enthalten. Auswahl erst nach dem Lauf anhand der Ergebnisse; keine unabhängige Bestätigung oder Ursache festgestellt. Keine Frage ausgeschlossen oder geändert.
 

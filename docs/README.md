@@ -31,14 +31,14 @@ Die HTML-Prüfmappen enthalten lokale Notiz- und Exportfunktionen. Dafür die Da
 ## Dateiformate und Verbindlichkeit
 
 - **Markdown (`.md`):** Lesefassungen, Projektübersicht und Anleitungen. GitHub zeigt sie formatiert an.
-- **TXT:** Unveränderte historische Berichte, Vorabpläne und Quellen der Markdown-Exporte. Bestehende Prüfsummen bleiben gültig.
+- **Historische TXT-Originale:** Nicht mehr im aktuellen Projektbaum. Die Originale sind extern archiviert und im früheren Git-Stand erhalten; bestehende Archivmanifeste dokumentieren weiterhin genau diesen damaligen Stand.
 - **JSON / JSONL / TSV:** Maschinenlesbare Pläne, Metadaten, Einzelmessungen und Auswertung. Die Rohantworten liegen lokal unter `backend/output/` und in den Forschungsarchiven.
 - **Word / PDF:** Optionale Lesefassung im [Exportordner](exports/README.md).
 - **XML und Prüf-Logs:** Datierte Softwareprüfungen unter [setup-checks](../setup-checks/README.md).
 
 Für den aktuellen Abschlussstatus gilt [STATUS_FINAL.json](exploratory-pilot/2026-12-07/STATUS_FINAL.json). Frühere `EXECUTION.json`, `INTERIM_STATUS.json` und `ZWISCHENSTAND.md` beschreiben bewusst die damaligen Laufabschnitte. Sie sind keine zusätzlichen Experimente und kein aktueller unvollständiger Stand.
 
-Die `.md`-Berichte können mit [dem lokalen Exportwerkzeug](../tools/README.md) wieder erzeugt und geprüft werden. Historische Vorabpläne werden dabei formatiert, aber nicht inhaltlich auf heutige Entscheidungen umgeschrieben.
+Die beiden aktuellen Pilotberichte können mit [dem lokalen Exportwerkzeug](../tools/README.md) aus JSON-Kennzahlen wieder erzeugt und geprüft werden. Historische Vorabpläne sind eigenständige Markdown-Dateien und werden nicht auf heutige Entscheidungen umgeschrieben. Dateinamen mit `.txt` in alten Protokollen beziehen sich auf den archivierten Stand, nicht auf zusätzliche aktuelle Dateien.
 
 ## Wissenschaftliche Nachweise erhalten
 

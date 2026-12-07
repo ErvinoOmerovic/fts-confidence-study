@@ -1,6 +1,6 @@
 # FTS PROJEKTSTAND
 
-> Lesefassung des dokumentierten Stands in [FTS_STATUS_bis_2026-12-06.txt](FTS_STATUS_bis_2026-12-06.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [FTS_STATUS_bis_2026-12-06.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/archive/project-history/FTS_STATUS_bis_2026-12-06.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Stand: 27. November 2026
 

@@ -10,6 +10,11 @@ import json
 import os
 import zipfile
 
+try:
+    from scripts.markdown_reports import render_report
+except ModuleNotFoundError:
+    from markdown_reports import render_report
+
 root = Path(__file__).resolve().parents[2]
 base = root / "backend/output/fts_pilot_2026-12-04"
 states = []
@@ -193,7 +198,7 @@ lines += (
         "Eine lokale ZIP-Datei ist keine unabhängige externe Datensicherung.",
     ]
 )
-(target / "BERICHT.txt").write_text("\n".join(lines) + "\n")
+(target / "BERICHT.md").write_text(render_report("\n".join(lines)))
 
 # Das Archiv enthält Rohdaten und die exakt verwendeten Eingaben, keine .env-Datei.
 archive_root = Path(
@@ -204,6 +209,7 @@ archive = archive_root / "FTS_Pilot_2026-12-04.zip"
 assert not archive.exists()
 inputs = [
     Path(__file__),
+    root / "backend/scripts/markdown_reports.py",
     root / "backend/config/fts_pilot.toml",
     root / "backend/data/fts_pilot/questions.json",
     root / "backend/src/fts_pilot.py",
@@ -255,7 +261,7 @@ print(
             "requests": 150,
             "cost_usd": str(cost),
             "groups": summary,
-            "report": str(target / "BERICHT.txt"),
+            "report": str(target / "BERICHT.md"),
             "archive": str(archive),
             "issues": result["issues"],
         },

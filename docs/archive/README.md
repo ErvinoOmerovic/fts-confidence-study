@@ -1,15 +1,17 @@
 # Historische Projektstände und Planungen
 
-Diese Unterlagen dokumentieren frühere Stände. Aktuelle Ergebnisse stehen in der [Dokumentationsübersicht](../README.md), aktuelle Aufgaben in [NEXT_STEPS.md](../NEXT_STEPS.md).
+Aktuelle Ergebnisse: [Dokumentationsübersicht](../README.md). Aktuelle Aufgaben: [NEXT_STEPS.md](../NEXT_STEPS.md).
 
-| Historischer Stand | Lesefassung | Unveränderte Quelle |
-| --- | --- | --- |
-| Gesammelter Projektstatus bis 06.12.2026 | [Markdown](project-history/FTS_STATUS_bis_2026-12-06.md) | [TXT](project-history/FTS_STATUS_bis_2026-12-06.txt) |
-| Planung vom 27.11.2026 | [Markdown](project-history/FTS_NEXT_STEPS_2026-11-27.md) | [TXT](project-history/FTS_NEXT_STEPS_2026-11-27.txt) |
-| Ursprüngliche ARC-Importdokumentation | [Markdown](project-history/ARC_CHALLENGE_2026-11-27.md) | [TXT](project-history/ARC_CHALLENGE_2026-11-27.txt) |
+| Historischer Stand | Markdown-Datei |
+| --- | --- |
+| Projektstatus bis 06.12.2026 | [Projektstatus](project-history/FTS_STATUS_bis_2026-12-06.md) |
+| Planung vom 27.11.2026 | [Frühere Planung](project-history/FTS_NEXT_STEPS_2026-11-27.md) |
+| Ursprüngliche ARC-Importdokumentation | [Importstand](project-history/ARC_CHALLENGE_2026-11-27.md) |
 
-Die Dateien wurden am 07.12.2026 unverändert hier eingeordnet. Alte Preisangaben, Vorschläge und Aussagen über noch nicht ausgeführte Läufe gelten für ihren damaligen Zeitpunkt. Sie sind keine aktuelle Modellberatung oder erneute Ausführungsfreigabe.
+Die aktuellen Unterlagen liegen ausschließlich als Markdown vor. Alle 29 früheren TXT-Dateien wurden vor ihrer Entfernung byteidentisch extern gesichert. Sie sind außerdem im [unveränderten Git-Stand `ed76c4f`](https://github.com/ErvinoOmerovic/fts-confidence-study/tree/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312) erhalten. Es wurde keine Git-Historie umgeschrieben.
 
-Die vorherige umfangreiche Haupt-README ist byteidentisch als `project-history/README_vor_aufraeumen_2026-12-07.source` gesichert. Darin enthaltene relative Pfade beziehen sich auf ihren früheren Ort in der Projektwurzel. Sie wird als Quellstand und nicht als aktuelle Navigation aufbewahrt.
+Das [Migrationsprotokoll](../maintenance/2026-12-07/markdown-migration.json) enthält für jede entfernte Datei den bisherigen Pfad, ihre SHA256-Prüfsumme, die Markdown-Datei und den direkten Link zur ursprünglichen Fassung. Das lokale Archiv heißt `FTS_TXT_Originale_2026-12-07.zip` und liegt außerhalb des PRISM-Repositorys unter `Documents/ChatGPT/FTS/results/`.
 
-Die datierten TXT-Berichte in den jeweiligen Laufordnern bleiben an ihren ursprünglichen Pfaden, weil bestehende Archivmanifeste, Analyseprogramme und Reproduktionsprüfungen darauf verweisen. Die Markdown-Lesefassungen stehen daneben. Pläne und Laufabschnitte werden nicht nachträglich als abgeschlossene Validierung umgedeutet.
+Historische Archivmanifeste und Quellenprüfsummen bleiben unverändert. Ihre alten Dateipfade bezeichnen den damaligen Stand und sind über das Migrationsprotokoll auflösbar. Historische Einmalskripte unter den datierten Dokumentationsordnern gehören ebenfalls zu diesem Quellstand; für eine exakte historische Reproduktion den archivierten Code verwenden. Sie sind keine aktuellen Experimentstarter.
+
+Die vorherige umfangreiche Haupt-README ist unter `project-history/README_vor_aufraeumen_2026-12-07.source` erhalten. Darin enthaltene relative Pfade beziehen sich auf ihren damaligen Ort in der Projektwurzel.

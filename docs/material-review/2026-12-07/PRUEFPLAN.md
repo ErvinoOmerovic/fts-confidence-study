@@ -1,6 +1,6 @@
 # MENSCHLICHE MATERIALPRÜFUNG – 7. DEZEMBER 2026
 
-> Lesefassung des dokumentierten Stands in [PRUEFPLAN.txt](PRUEFPLAN.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [PRUEFPLAN.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/material-review/2026-12-07/PRUEFPLAN.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Vorbereitung abgeschlossen; menschliche Prüfung noch nicht vollständig.
 

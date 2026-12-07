@@ -281,7 +281,8 @@ def test_full_analysis_keeps_all_planned_attempts_and_missing_control(
     )
     assert result["sensitivity_without_three_preflagged_questions"]["questions"] == 47
     assert (docs / "results/FRAGEGRUPPEN.json").exists()
-    assert (docs / "results/BERICHT.txt").exists()
+    assert (docs / "results/BERICHT.md").read_text().startswith("# ")
+    assert not (docs / "results/BERICHT.txt").exists()
     # Wiederholung der Analyse benötigt keinen API-Aufruf und überschreibt nichts.
     analysis.main(docs / "results-reproduction")
     repeated = json.loads((docs / "results-reproduction/summary.json").read_text())

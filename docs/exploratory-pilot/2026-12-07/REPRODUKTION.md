@@ -1,6 +1,6 @@
 # REPRODUKTION UND DATENHERKUNFT DES EXPLORATIVEN PILOTEN
 
-> Lesefassung des dokumentierten Stands in [REPRODUKTION.txt](REPRODUKTION.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [REPRODUKTION.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/REPRODUKTION.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 ## Datengrundlage
 
@@ -87,3 +87,9 @@ Zwölf synthetische Varianten sind manuell geprüft, 138 nicht vollständig gepr
 Die Hauptstudie und die abschließende Materialvalidierung stehen weiterhin aus.
 
 <!-- TXT-SHA256: 7d350304a9df4a82c7e31413c5685c0e16e46d312437972e55a49ad2c333ffc4 -->
+
+## Ausgabeformat seit der Markdown-Umstellung
+
+Die aktuelle Auswertung schreibt `BERICHT.md` und keine zusätzliche TXT-Datei. Die Zahlenberechnung bleibt unverändert. Ein neu erzeugtes `summary.json` enthält den aktuellen Analysecode-Hash und einen neuen Erstellungszeitstempel; diese Herkunftsangaben unterscheiden sich daher vom historischen Original. Die fachlichen Kennzahlen und Einzelmessungen müssen unverändert übereinstimmen.
+
+Die frühere byteidentische TXT-Ausgabe gehört zum archivierten Quellstand. Für deren exakte Reproduktion diesen Git-Stand verwenden; Details stehen im [Archivverzeichnis](../../archive/README.md).

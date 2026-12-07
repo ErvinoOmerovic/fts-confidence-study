@@ -1,6 +1,6 @@
 # VORSCHLAG ZUR DOKUMENTIERTEN FORTSETZUNG
 
-> Lesefassung des dokumentierten Stands in [PROTOKOLL.txt](PROTOKOLL.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [PROTOKOLL.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/continuation-proposal/PROTOKOLL.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Die erste Ausführung hat bei Anfrage 249 wegen HTTP 502 von SiliconFlow angehalten.
 

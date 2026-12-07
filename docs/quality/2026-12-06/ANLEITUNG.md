@@ -1,6 +1,6 @@
 # FTS – QUALITÄTSPRÜFUNG, STAND 6. DEZEMBER 2026
 
-> Lesefassung des dokumentierten Stands in [ANLEITUNG.txt](ANLEITUNG.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [ANLEITUNG.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/quality/2026-12-06/ANLEITUNG.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Was jetzt zu tun ist
 1. preparation-v1/BLINDPRUEFUNG.html im Browser öffnen.

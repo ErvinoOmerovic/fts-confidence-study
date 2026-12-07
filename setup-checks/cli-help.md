@@ -1,3 +1,8 @@
+# Historischer Einrichtungsnachweis: cli-help
+
+Dieser Nachweis beschreibt einen früheren Einrichtungsstand und ist kein aktuelles Prüfergebnis.
+
+```text
 usage: main.py [-h] [--list-models] [--list-benchmarks] [--model-config]
                [--benchmark-path]
                {server,benchmark,evaluate} ...
@@ -20,3 +25,6 @@ options:
                         config/models.toml)
   --benchmark-path      Path to the benchmark database (default:
                         output/benchmarks.db)
+```
+
+[Ursprünglicher Quellstand](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/setup-checks/cli-help.txt)

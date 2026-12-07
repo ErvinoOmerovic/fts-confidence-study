@@ -7,6 +7,7 @@ import random
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts.markdown_reports import render_report
 from src import Benchmark
 from src.fts_pilot import build_plan, utc_now
 
@@ -103,7 +104,7 @@ include_original_controls = false
     (target / "selection.json").write_text(
         json.dumps(selection, ensure_ascii=False, indent=2) + "\n"
     )
-    (target / "VORABPLAN.txt").write_text("""EXPLORATIVER VORTEST AM 6. DEZEMBER 2026
+    (target / "VORABPLAN.md").write_text(render_report("""EXPLORATIVER VORTEST AM 6. DEZEMBER 2026
 Vor dem ersten Modellaufruf dokumentiert, keine formale externe Präregistrierung.
 50 unbenutzte ARC-Challenge-Validierungsfragen, gleichwahrscheinliche Ziehung
 ohne Zurücklegen aus 294 Fragen. Die fünf Fragen des Technikpiloten ausgeschlossen.
@@ -122,7 +123,7 @@ Keine Signifikanztests, keine Spracheffektanalyse. Wiederholungen sind verschach
 n=50 Ursprungsfragen; 150 Aufrufe je Modell sind keine 150 unabhängigen Fragen.
 Keine nachträgliche Auswahl nur falsch beantworteter Fragen für die Hauptstudie.
 Weitere Studienentscheidungen werden nach der Auswertung separat dokumentiert.
-""")
+"""))
     print(
         json.dumps(
             {

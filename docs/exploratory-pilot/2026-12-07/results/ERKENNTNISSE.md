@@ -45,7 +45,7 @@ Ohne diese drei Quellen verbleiben besonders beim größeren Modell sehr wenige 
 ## Daten und Nachweise
 
 - [Ergebnistabellen einschließlich Kontrollen, gepaarter Vergleiche und Sensitivität](BERICHT.md)
-- [Vollständige Kennzahlen](summary.json) und [unveränderte ursprüngliche Einordnung](ERKENNTNISSE.txt)
+- [Vollständige Kennzahlen](summary.json) und [archivierte ursprüngliche Einordnung](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/results/ERKENNTNISSE.txt)
 - [Gezielte Prüfliste](PRUEFHINWEISE_NACH_PILOT.md) und [aktueller Arbeitsplan](../../../NEXT_STEPS.md)
 
 <!-- summary.json SHA256: a38c267d74f32c4614f5028ce9c9d16ac9d4be1d1c45cfaf65be6875199c75ff -->

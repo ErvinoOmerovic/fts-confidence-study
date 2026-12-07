@@ -1,0 +1,31 @@
+{
+  "result": "passed",
+  "unchanged_numeric_results_and_input_metadata": true,
+  "allowed_metadata_differences": [
+    "recorded_at_utc",
+    "analysis_code_sha256"
+  ],
+  "byte_identical_outputs": [
+    "EINZELERGEBNISSE.tsv",
+    "FRAGEGRUPPEN.json"
+  ],
+  "markdown_report_created": true,
+  "txt_reports_created": 0,
+  "api_requests_sent": 0,
+  "checked_at_utc": "2026-12-07T13:34:16.106837+00:00",
+  "txt_files_removed_and_archived": 29,
+  "historical_git_sources_verified": true,
+  "existing_machine_readable_files_verified_unchanged": 111,
+  "raw_response_files_verified": 3,
+  "local_markdown_links_verified": 95,
+  "candidate_files_scanned_for_keys": 419,
+  "secret_matches": 0,
+  "backend_checks": {
+    "pytest": "265 passed",
+    "ruff": "passed",
+    "ruff_fix": "passed without further changes",
+    "mypy": "passed; 101 source files"
+  },
+  "meeting_pdf_stored_outside_repository": true,
+  "meeting_pdf_excluded_by_gitignore": true
+}

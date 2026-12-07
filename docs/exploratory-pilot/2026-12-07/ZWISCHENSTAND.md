@@ -1,6 +1,6 @@
 # EXPLORATIVER PILOT – ZWISCHENSTAND AM 7. DEZEMBER 2026
 
-> Lesefassung des dokumentierten Stands in [ZWISCHENSTAND.txt](ZWISCHENSTAND.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [ZWISCHENSTAND.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/ZWISCHENSTAND.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 > **Historischer Zwischenstand.** Der abgeschlossene Lauf ist in [STATUS_FINAL.json](STATUS_FINAL.json) dokumentiert.
 

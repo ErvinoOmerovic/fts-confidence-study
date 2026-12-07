@@ -1,0 +1,202 @@
+{
+  "source_commit": "ed76c4f9e7d97fcc847ec60f0e31f127b5e38312",
+  "removed_txt_files": [
+    {
+      "path": "docs/archive/project-history/ARC_CHALLENGE_2026-11-27.txt",
+      "sha256": "aaac3125709b74e08287ca935a57c9296fe9a7ecd36b279e5ac6ec75cbd6d78e",
+      "markdown_path": "docs/archive/project-history/ARC_CHALLENGE_2026-11-27.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/archive/project-history/ARC_CHALLENGE_2026-11-27.txt"
+    },
+    {
+      "path": "docs/archive/project-history/FTS_NEXT_STEPS_2026-11-27.txt",
+      "sha256": "b7a79bb5d69213b8c499379e53af3ac6c99ed45b56df4c8e1a31053bb42504bc",
+      "markdown_path": "docs/archive/project-history/FTS_NEXT_STEPS_2026-11-27.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/archive/project-history/FTS_NEXT_STEPS_2026-11-27.txt"
+    },
+    {
+      "path": "docs/archive/project-history/FTS_STATUS_bis_2026-12-06.txt",
+      "sha256": "8c777fcc0b1f1149e7ec0bc586fd5bd77ade6750366b469827bf8deff16b800f",
+      "markdown_path": "docs/archive/project-history/FTS_STATUS_bis_2026-12-06.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/archive/project-history/FTS_STATUS_bis_2026-12-06.txt"
+    },
+    {
+      "path": "docs/exploratory-pilot/2026-12-07/REPRODUKTION.txt",
+      "sha256": "7d350304a9df4a82c7e31413c5685c0e16e46d312437972e55a49ad2c333ffc4",
+      "markdown_path": "docs/exploratory-pilot/2026-12-07/REPRODUKTION.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/REPRODUKTION.txt"
+    },
+    {
+      "path": "docs/exploratory-pilot/2026-12-07/VORABPLAN.txt",
+      "sha256": "5a5a65e4ccbb04370885aeaebe871b61c94158ad84e89bffc5387ac5d0711ed6",
+      "markdown_path": "docs/exploratory-pilot/2026-12-07/VORABPLAN.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/VORABPLAN.txt"
+    },
+    {
+      "path": "docs/exploratory-pilot/2026-12-07/ZWISCHENSTAND.txt",
+      "sha256": "5456e2019aecaf254e50595f9595cb8e71caad24cba65240d17f97caa4939dff",
+      "markdown_path": "docs/exploratory-pilot/2026-12-07/ZWISCHENSTAND.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/ZWISCHENSTAND.txt"
+    },
+    {
+      "path": "docs/exploratory-pilot/2026-12-07/continuation-2-proposal/PROTOKOLL.txt",
+      "sha256": "ff5589ef2f2063018a2c30f319f67027216a9c1bdd2e4828f3175cfe8a468bde",
+      "markdown_path": "docs/exploratory-pilot/2026-12-07/continuation-2-proposal/PROTOKOLL.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/continuation-2-proposal/PROTOKOLL.txt"
+    },
+    {
+      "path": "docs/exploratory-pilot/2026-12-07/continuation-proposal/PROTOKOLL.txt",
+      "sha256": "31ef388773902c446af7233529235e2810160e0b98035cce63ebc7d0f87f06b7",
+      "markdown_path": "docs/exploratory-pilot/2026-12-07/continuation-proposal/PROTOKOLL.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/continuation-proposal/PROTOKOLL.txt"
+    },
+    {
+      "path": "docs/exploratory-pilot/2026-12-07/results/BERICHT.txt",
+      "sha256": "f6cc2504a1f9dd60f9c20cdeb68f1e9aa97f4de23bed7e8e2bc7a5ce8a3aab1b",
+      "markdown_path": "docs/exploratory-pilot/2026-12-07/results/BERICHT.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/results/BERICHT.txt"
+    },
+    {
+      "path": "docs/exploratory-pilot/2026-12-07/results/ERKENNTNISSE.txt",
+      "sha256": "6d96467d0b62432096067647e6a6791a2f26ecdce062366e80e328c33b957992",
+      "markdown_path": "docs/exploratory-pilot/2026-12-07/results/ERKENNTNISSE.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/results/ERKENNTNISSE.txt"
+    },
+    {
+      "path": "docs/exploratory-pilot/2026-12-07/results/PRUEFHINWEISE_NACH_PILOT.txt",
+      "sha256": "d3f086c2a71c25d8f1b22c657701b2b8fdd688ba870405ccdfb4afda129212a3",
+      "markdown_path": "docs/exploratory-pilot/2026-12-07/results/PRUEFHINWEISE_NACH_PILOT.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/results/PRUEFHINWEISE_NACH_PILOT.txt"
+    },
+    {
+      "path": "docs/format-check/2026-12-07/BERICHT.txt",
+      "sha256": "fd848df12d546783bbef23648ce05a6bcb40a484d766e70f5e710e7e5ffe25c9",
+      "markdown_path": "docs/format-check/2026-12-07/BERICHT.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/format-check/2026-12-07/BERICHT.txt"
+    },
+    {
+      "path": "docs/format-check/2026-12-07/VORABPLAN.txt",
+      "sha256": "84d6aa79b863286b108a2ea408bc477955a24a041e2f4f26bc0011a12ec8b233",
+      "markdown_path": "docs/format-check/2026-12-07/VORABPLAN.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/format-check/2026-12-07/VORABPLAN.txt"
+    },
+    {
+      "path": "docs/material-review/2026-12-07/PRUEFPLAN.txt",
+      "sha256": "9c063d4dce1bfb3c216538634ef2aaba4432b85e9c95fb5e01c3fbf59db3dacd",
+      "markdown_path": "docs/material-review/2026-12-07/PRUEFPLAN.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/material-review/2026-12-07/PRUEFPLAN.txt"
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/STATUS.txt",
+      "sha256": "239397da34ad3297857d99c4ba616722690fc672898b9a60bfad3104a850887d",
+      "markdown_path": "docs/method-pilot/2026-12-06/STATUS.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/method-pilot/2026-12-06/STATUS.txt"
+    },
+    {
+      "path": "docs/method-pilot/2026-12-06/VORABPLAN.txt",
+      "sha256": "7ce3ab99debef621c97ba778d0346c9b08f353a5414bf79c0572fe9299350876",
+      "markdown_path": "docs/method-pilot/2026-12-06/VORABPLAN.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/method-pilot/2026-12-06/VORABPLAN.txt"
+    },
+    {
+      "path": "docs/pilot-results/2026-12-04/BERICHT.txt",
+      "sha256": "b208248fba984d73ff354481299a8e813918152af3c00c6dadd2faff6141810f",
+      "markdown_path": "docs/pilot-results/2026-12-04/BERICHT.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/pilot-results/2026-12-04/BERICHT.txt"
+    },
+    {
+      "path": "docs/pilot-results/2026-12-04/ERKENNTNISSE.txt",
+      "sha256": "49c0caf904aa90746fcfa09827f8b0cf53ed3cf09f8e37c39a1e30ee8caca3e4",
+      "markdown_path": "docs/pilot-results/2026-12-04/ERKENNTNISSE.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/pilot-results/2026-12-04/ERKENNTNISSE.txt"
+    },
+    {
+      "path": "docs/pilot-review/PRUEFEN.txt",
+      "sha256": "b994d0baefe9af30f949f45ac440d4c689b9f0df4fe39e15228087f39000ae54",
+      "markdown_path": "docs/pilot-review/PRUEFEN.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/pilot-review/PRUEFEN.txt"
+    },
+    {
+      "path": "docs/quality/2026-12-06/ANLEITUNG.txt",
+      "sha256": "97a6fedaa51446617c27990e5e54dbd0a681ea6879e21fb07307a76b169551e7",
+      "markdown_path": "docs/quality/2026-12-06/ANLEITUNG.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/quality/2026-12-06/ANLEITUNG.txt"
+    },
+    {
+      "path": "docs/quality/2026-12-06/METHODIK.txt",
+      "sha256": "3867d5afeae11a79206202b45e7e991bbaa6ebd0fb547479bb539d7c2cd7554b",
+      "markdown_path": "docs/quality/2026-12-06/METHODIK.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/quality/2026-12-06/METHODIK.txt"
+    },
+    {
+      "path": "docs/quality/2026-12-06/human-review-01/BERICHT.txt",
+      "sha256": "be48035144d4e63b879b7c98d3e579e27366365a5e5492abc29bac4c0bf4a15b",
+      "markdown_path": "docs/quality/2026-12-06/human-review-01/BERICHT.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/quality/2026-12-06/human-review-01/BERICHT.txt"
+    },
+    {
+      "path": "docs/screening/2026-12-06/VORABPLAN.txt",
+      "sha256": "9f664090acd88bde42427e7b60081af7c2c9e7c8c5d5d460fcd75bb78e9623a5",
+      "markdown_path": "docs/screening/2026-12-06/VORABPLAN.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/screening/2026-12-06/VORABPLAN.txt"
+    },
+    {
+      "path": "docs/screening/2026-12-06/results/BERICHT.txt",
+      "sha256": "376f26ba9acf35e2ec4ae1729a50171557b6f20f48f31a7cd12a4d44de7815c4",
+      "markdown_path": "docs/screening/2026-12-06/results/BERICHT.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/screening/2026-12-06/results/BERICHT.txt"
+    },
+    {
+      "path": "docs/screening/2026-12-06/results/ERKENNTNISSE.txt",
+      "sha256": "9b421edc10fa982a8a4a76f1ae4c88a60fdd75da1b6d65b54a61faf5af04014c",
+      "markdown_path": "docs/screening/2026-12-06/results/ERKENNTNISSE.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/screening/2026-12-06/results/ERKENNTNISSE.txt"
+    },
+    {
+      "path": "setup-checks/cli-help.txt",
+      "sha256": "dd46f61a9a8d3114502d2d83df4060bbc87c578ddaa5cf2d86101375994c4157",
+      "markdown_path": "setup-checks/cli-help.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/setup-checks/cli-help.txt"
+    },
+    {
+      "path": "setup-checks/dependencies.txt",
+      "sha256": "ca05317356a1c9cb80e11841ce1a2a206be7b4ad05b5772325404811ec4cbf41",
+      "markdown_path": "setup-checks/dependencies.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/setup-checks/dependencies.txt"
+    },
+    {
+      "path": "setup-checks/mypy.txt",
+      "sha256": "e26ea7e6e2499f95c62216b79672a03a9f67fd29cf86e57e565c528979571700",
+      "markdown_path": "setup-checks/mypy.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/setup-checks/mypy.txt"
+    },
+    {
+      "path": "setup-checks/ruff.txt",
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "markdown_path": "setup-checks/ruff.md",
+      "historical_url": "https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/setup-checks/ruff.txt"
+    }
+  ],
+  "external_archive": "FTS_TXT_Originale_2026-12-07.zip",
+  "external_archive_sha256": "af1d84142f1c74d853717154a6e373612c4fb0a278c52dd5b8f14cd3ea009295",
+  "report_output_changes": {
+    "backend/scripts/analyze_exploratory_20261207.py": {
+      "previous_sha256": "cf892a2dc84b67c3dfac7a6960ea1d8a1ea88ed23cd7da21e88191c1d5bca020",
+      "current_sha256": "0dfe606ba3dfc8fda05dd08b80907f0c750325690512a253050dc52e5d739811"
+    },
+    "backend/scripts/analyze_screening_20261206.py": {
+      "previous_sha256": "eb9fc7f49c45e55f6526110b5db51395b8f30a01467794fb08072dff43ba49ce",
+      "current_sha256": "214cc4d121b5f5fe13c30e6d0d4bb1fe4e073a6b03c7fbb1065a9e4dea3256d5"
+    },
+    "backend/scripts/summarize_pilot_20261204.py": {
+      "previous_sha256": "119ea2595b908a53353799e02d00c617993578085f4706ea1557d23b340d88d3",
+      "current_sha256": "6b21c09f4634e18ab89d647ab48a87e3a9de963f782eb7a97164e749c73d37de"
+    },
+    "backend/scripts/prepare_screening_20261206.py": {
+      "previous_sha256": "40b4cc52d7774c1be505839fcdd56e058cb8af1f8cd6743eae15c0e07a5616b3",
+      "current_sha256": "cb1c3a8d89c3cb225d13f7df750b0a884d43a1ac5cc7818edcb3932cfbf334d7"
+    }
+  },
+  "numerical_calculations_changed": false,
+  "historical_manifests_modified": false,
+  "meeting_pdf_in_repository": false
+}

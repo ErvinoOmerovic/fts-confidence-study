@@ -8,6 +8,7 @@ import json
 from pathlib import Path
 
 from scripts.analyze_screening_20261206 import describe
+from scripts.markdown_reports import render_report
 from src.fts_pilot import fingerprint, parse_response, utc_now
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -523,7 +524,7 @@ def main(output_override=None):
         "Vor der Hauptstudie Materialkontrolle, Modellauswahl, Stichprobe und Analyseplan anhand der Pilotgrenzen festlegen.",
         "Alle ursprünglichen Rohdaten, Prompts, Metadaten, Prüfsummen und Fehler bleiben erhalten. Keine Veröffentlichung oder Push in diesem Schritt.",
     ]
-    (output / "BERICHT.txt").write_text("\n".join(lines) + "\n")
+    (output / "BERICHT.md").write_text(render_report("\n".join(lines)))
     print(
         json.dumps(
             {

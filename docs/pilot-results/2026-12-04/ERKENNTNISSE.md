@@ -1,6 +1,6 @@
 # WISSENSCHAFTLICHE EINORDNUNG DES TECHNISCHEN PILOTEN
 
-> Lesefassung des dokumentierten Stands in [ERKENNTNISSE.txt](ERKENNTNISSE.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [ERKENNTNISSE.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/pilot-results/2026-12-04/ERKENNTNISSE.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 4. Dezember 2026
 

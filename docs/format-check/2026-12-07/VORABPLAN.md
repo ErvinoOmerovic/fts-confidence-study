@@ -1,6 +1,6 @@
 # FORMATCHECK – 7. DEZEMBER 2026
 
-> Lesefassung des dokumentierten Stands in [VORABPLAN.txt](VORABPLAN.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [VORABPLAN.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/format-check/2026-12-07/VORABPLAN.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Vor der ersten Anfrage dokumentiert, keine externe Präregistrierung.
 

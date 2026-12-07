@@ -35,3 +35,6 @@ backend/output/
 
 .env
 .env.*
+
+# Meeting-Updates bleiben lokal und werden nicht auf GitHub veröffentlicht.
+FTS_Projektupdate_Meeting_*.pdf

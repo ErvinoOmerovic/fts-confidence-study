@@ -40,7 +40,7 @@ Untersucht wurden `qwen/qwen3-30b-a3b-instruct-2507` über `siliconflow/fp8` und
 
 ## Dokumentation und Projektstruktur
 
-Berichte und Anleitungen werden als **Markdown** dargestellt. Die zugehörigen TXT-Dateien bleiben als unveränderte historische Quellen und für bestehende Prüfsummen erhalten. Neueinstieg und aktueller Arbeitsplan stehen in dieser README und der [Dokumentationsübersicht](docs/README.md).
+Berichte und Anleitungen liegen ausschließlich als **Markdown** vor. Frühere TXT-Originale sind außerhalb des Repositorys archiviert und über den damaligen Git-Stand nachvollziehbar; sie werden nicht mehr als Doppeldateien mitgeführt. Einstieg und aktueller Arbeitsplan stehen in dieser README und der [Dokumentationsübersicht](docs/README.md).
 
 ```text
 backend/
@@ -92,7 +92,7 @@ uv run python ../tools/export_markdown_reports.py
 uv run python ../tools/export_markdown_reports.py --check
 ```
 
-Dieser Export liest vorhandene TXT-/JSON-Ergebnisse, verändert keine Messdaten und versendet keine Modellanfragen. Die Auswertungsmodule bleiben für die numerischen Ergebnisse zuständig. [Weitere Hinweise zum Export](tools/README.md).
+Dieser Export aktualisiert die beiden aktuellen Pilotberichte aus vorhandenen JSON-Kennzahlen, verändert keine Messdaten und versendet keine Modellanfragen. Historische Markdown-Unterlagen bleiben eigenständige Dateien. Die Auswertungsmodule bleiben für die numerischen Ergebnisse zuständig. [Weitere Hinweise zum Export](tools/README.md).
 
 ### Softwareprüfungen
 

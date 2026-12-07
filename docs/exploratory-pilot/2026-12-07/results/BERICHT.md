@@ -110,7 +110,7 @@ Hier werden ausschließlich die drei bereits vor diesem Lauf markierten Quellen 
 
 ## Nachweise
 
-- [Unveränderter TXT-Bericht](BERICHT.txt) und [vollständige Auswertung](summary.json)
+- [Archivierter Originalbericht](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/results/BERICHT.txt) und [vollständige Auswertung](summary.json)
 - [Alle Einzelversuche](EINZELERGEBNISSE.tsv) und [Fragegruppen](FRAGEGRUPPEN.json)
 - [Vorabplan](../VORABPLAN.md), [Chronologie](../CHRONOLOGIE.json) und [Endstatus](../STATUS_FINAL.json)
 - [Gezielte Prüfliste nach dem Lauf](PRUEFHINWEISE_NACH_PILOT.md)

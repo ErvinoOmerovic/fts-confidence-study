@@ -1,6 +1,6 @@
 # AKTUALISIERUNG ZUR PRUEFFASSUNG AM 27. NOVEMBER 2026
 
-> Lesefassung des dokumentierten Stands in [FTS_NEXT_STEPS_2026-11-27.txt](FTS_NEXT_STEPS_2026-11-27.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [FTS_NEXT_STEPS_2026-11-27.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/archive/project-history/FTS_NEXT_STEPS_2026-11-27.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 ARC ist festgelegt und integriert. Die beiden nachfolgend vorgeschlagenen
 Qwen-Modelle und die vier Bedingungen sind als Basis der Pilot-Vorbereitung

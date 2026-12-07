@@ -1,6 +1,6 @@
 # EINGANG DER HANDPRÜFUNG – 6. DEZEMBER 2026
 
-> Lesefassung des dokumentierten Stands in [BERICHT.txt](BERICHT.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [BERICHT.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/quality/2026-12-06/human-review-01/BERICHT.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Die eingereichte JSON-Datei wurde formal gegen die unveränderte Prüffassung
 geprüft und bytegleich archiviert. 24 vollständige, eindeutige Bewertungen;

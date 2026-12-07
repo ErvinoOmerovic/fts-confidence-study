@@ -1,7 +1,7 @@
-"""Erzeugt Markdown-Lesefassungen vorhandener FTS-Berichte, ohne Modellaufrufe.
+"""Erzeugt die aktuellen Markdown-Pilotberichte aus JSON-Kennzahlen, ohne Modellaufrufe.
 
-Die TXT-Dateien bleiben unveränderte historische Quellen. Es werden nur die
-zugehörigen MD-Dateien aktualisiert. Der Parameter --check prüft die Aktualität,
+Historische Markdown-Unterlagen werden nicht überschrieben. Der Parameter
+--check prüft die beiden erzeugten Berichte auf Aktualität,
 ohne etwas zu schreiben. Die numerische Auswertung wird nicht erneut berechnet.
 """
 
@@ -10,7 +10,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import re
 from pathlib import Path
 
 
@@ -23,17 +22,7 @@ CONDITIONS = {
     "paraphrase_en": "Umformulierung EN",
     "typo_en": "Tippfehler EN",
 }
-HEADINGS = {
-    "Ergebnis", "Kosten", "Was daraus folgt", "Was offen bleibt", "Nachvollziehbarkeit",
-    "Stand des größeren Piloten", "Datengrundlage", "Konfiguration", "Quellstand",
-    "Laufabschnitte und Fehler", "Neue Datenerhebung", "Wissenschaftliche Einordnung",
-    "Datenbasis und Auswertung", "Primäre Beschreibung: alle 50 Fragen",
-    "Ergänzende Sensitivitätsbetrachtung: 47 Fragen", "Grenzen und weiteres Vorgehen",
-    "Technische Durchführbarkeit", "Antwortgenauigkeit und Konfidenz",
-    "Bedeutung der Sensitivitätsbetrachtung", "Aussagegrenzen", "Konkrete nächste Entscheidungen",
-    "Reproduktion im PyCharm-Terminal, Arbeitsordner backend",
-    "Kostenlose Auswertung bereits gespeicherter Rohdaten",
-}
+
 
 
 def sha(path: Path) -> str:
@@ -62,48 +51,6 @@ def md_table(headers: list[str], rows: list[list], numeric: tuple[int, ...] = ()
     lines.append("| " + " | ".join("---:" if i in numeric else "---" for i in range(len(headers))) + " |")
     lines.extend("| " + " | ".join(cell(c) for c in row) + " |" for row in rows)
     return "\n".join(lines) + "\n"
-
-
-def historical_markdown(source: Path) -> str:
-    # Inhaltliche Aussagen bleiben dem datierten Original zugeordnet, auch wenn
-    # spätere Projektentscheidungen einen damaligen Plan inzwischen überholt haben.
-    lines = source.read_text(encoding="utf-8").splitlines()
-    title = lines[0].strip()
-    result = [f"# {title}", "", f"> Lesefassung des dokumentierten Stands in [{source.name}]({source.name}). "
-              "Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.", ""]
-    if source.name == "ZWISCHENSTAND.txt":
-        result += ["> **Historischer Zwischenstand.** Der abgeschlossene Lauf ist in [STATUS_FINAL.json](STATUS_FINAL.json) dokumentiert.", ""]
-    code = False
-    for line in lines[1:]:
-        clean = line.strip()
-        command = clean.startswith(("uv run ", "uv sync ", "python ", "python3 ", "cd "))
-        if command and not code:
-            result += ["", "```bash"]
-            code = True
-        if not command and code:
-            result += ["```", ""]
-            code = False
-        if command:
-            result.append(clean)
-        elif clean in HEADINGS or clean in MODELS:
-            result += ["", "## " + MODELS.get(clean, clean), ""]
-        elif clean and clean.isupper() and len(clean) < 110 and not clean.startswith(("http", "SHA", "API-")):
-            result += ["", "## " + clean, ""]
-        elif re.match(r"^\d+ [A-ZÄÖÜ]", clean):
-            result += ["", "## " + clean, ""]
-        elif clean.startswith("qwen-") and "Frage " in clean:
-            result += ["", "### " + clean, ""]
-        elif re.match(r"^(original_en|translation_de|paraphrase_en|typo_en):", clean):
-            label, rest = clean.split(":", 1)
-            result += ["", f"**{CONDITIONS[label]}:**{rest}  "]
-        else:
-            # Bestehende Listen und Absatzgrenzen bleiben erhalten; normale
-            # Zeilenumbrüche innerhalb eines Absatzes werden in Markdown umbrochen.
-            result.append(line)
-    if code:
-        result += ["```", ""]
-    result += ["", f"<!-- TXT-SHA256: {sha(source)} -->", ""]
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(result))
 
 
 def pilot_report(root: Path) -> str:
@@ -190,7 +137,7 @@ def pilot_report(root: Path) -> str:
               "- Frühere Screeningantworten wurden nicht als aktuelle Originalbedingung übernommen. Ein kausaler Effekt des JSON-Schemas wurde nicht untersucht.\n"
               "- Reihenfolge und Auswertung sind nachvollziehbar; spätere stochastische API-Antworten sind nicht bitidentisch garantiert.", "",
               "## Nachweise", "",
-              "- [Unveränderter TXT-Bericht](BERICHT.txt) und [vollständige Auswertung](summary.json)\n"
+              "- [Archivierter Originalbericht](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/results/BERICHT.txt) und [vollständige Auswertung](summary.json)\n"
               "- [Alle Einzelversuche](EINZELERGEBNISSE.tsv) und [Fragegruppen](FRAGEGRUPPEN.json)\n"
               "- [Vorabplan](../VORABPLAN.md), [Chronologie](../CHRONOLOGIE.json) und [Endstatus](../STATUS_FINAL.json)\n"
               "- [Gezielte Prüfliste nach dem Lauf](PRUEFHINWEISE_NACH_PILOT.md)\n"
@@ -200,16 +147,11 @@ def pilot_report(root: Path) -> str:
 
 
 def outputs(root: Path) -> dict[Path, str]:
-    # Technische Prüf-Logs und archivierte Projektstände werden nicht als aktuelle
-    # Berichte aufbereitet. Historische Vorabpläne behalten ihren damaligen Inhalt.
-    result = {}
-    for source in sorted((root / "docs").rglob("*.txt")):
-        relative = source.relative_to(root)
-        if "archive" not in relative.parts or "project-history" in relative.parts:
-            result[relative.with_suffix(".md")] = historical_markdown(source)
-    result[PILOT / "results/BERICHT.md"] = pilot_report(root)
-    result[PILOT / "results/ERKENNTNISSE.md"] = pilot_insights(root)
-    return result
+    # Historische Markdown-Berichte sind eigenständige, versionierte Unterlagen.
+    return {
+        PILOT / "results/BERICHT.md": pilot_report(root),
+        PILOT / "results/ERKENNTNISSE.md": pilot_insights(root),
+    }
 
 
 def pilot_insights(root: Path) -> str:
@@ -265,7 +207,7 @@ def pilot_insights(root: Path) -> str:
         "Die automatische KI-Qualitätsprüfung bleibt vorerst zurückgestellt; es wurde keine Anfrage an GPT-4.1 mini gesendet.", "",
         "## Daten und Nachweise", "",
         "- [Ergebnistabellen einschließlich Kontrollen, gepaarter Vergleiche und Sensitivität](BERICHT.md)\n"
-        "- [Vollständige Kennzahlen](summary.json) und [unveränderte ursprüngliche Einordnung](ERKENNTNISSE.txt)\n"
+        "- [Vollständige Kennzahlen](summary.json) und [archivierte ursprüngliche Einordnung](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/exploratory-pilot/2026-12-07/results/ERKENNTNISSE.txt)\n"
         "- [Gezielte Prüfliste](PRUEFHINWEISE_NACH_PILOT.md) und [aktueller Arbeitsplan](../../../NEXT_STEPS.md)", "",
         f"<!-- summary.json SHA256: {sha(r / 'summary.json')} -->", "",
     ])

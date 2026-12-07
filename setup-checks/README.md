@@ -12,8 +12,12 @@ Hier liegen datierte technische Nachweise. Erfolgreiche Softwaretests prüfen Co
 | 27.11.2026 Datenimport | [arc-import-2026-11-27.json](arc-import-2026-11-27.json) | Quell-IDs, Reihenfolge und Prüfsummen der ARC-Bestände |
 | 27.11.2026 Ausgangsstand | [pytest-baseline-2026-11-27.xml](pytest-baseline-2026-11-27.xml) | Ursprünglicher PRISM-Import |
 
-Weitere XML-Dateien dokumentieren Zwischenschritte. Die undatierten Dateien `pytest.xml`, `ruff.txt`, `mypy.txt`, `dependencies.txt` und `cli-help.txt` sind ältere Einrichtungsnachweise und kein automatischer aktueller Status.
+Weitere XML-Dateien dokumentieren Zwischenschritte. Die undatierten Dateien `pytest.xml`, `ruff.md`, `mypy.md`, `dependencies.md` und `cli-help.md` sind ältere Einrichtungsnachweise und kein automatischer aktueller Status.
 
 Die letzten dokumentierten Prüfungen umfassen außerdem Ruff ohne Befund und Mypy ohne Fehler in 101 Quelldateien. Eine bestehende Warnung betrifft die Starlette/httpx-TestClient-Kompatibilität. Bei neuen Backend-Änderungen die in [AGENTS.md](../AGENTS.md) vorgeschriebenen Prüfungen erneut ausführen.
 
 Die [Abschlussprüfung vom 07.12.2026](pre-push-2026-12-07.json) enthält zusätzlich die erneute Offline-Reproduktion der Pilotanalyse sowie die Dokumentations-, Integritäts- und Git-Ausschlussprüfungen.
+
+Die früheren TXT-Prüflogs wurden ohne Inhaltsänderung als Markdown-Codeblöcke übernommen; Originale und Prüfsummen sind im [Migrationsprotokoll](../docs/maintenance/2026-12-07/markdown-migration.json) nachgewiesen.
+
+Nach der Umstellung auf ausschließlich Markdown: [265 bestandene Tests](pytest-markdown-only-2026-12-07.xml) und [Nachweis identischer Kennzahlen bei reiner Markdown-Ausgabe](markdown-only-2026-12-07.json). Ruff und Mypy erfolgreich; die bekannte Starlette/httpx-Warnung besteht weiter.

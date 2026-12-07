@@ -1,6 +1,6 @@
 # ARC CHALLENGE IM FTS PROJEKT
 
-> Lesefassung des dokumentierten Stands in [ARC_CHALLENGE_2026-11-27.txt](ARC_CHALLENGE_2026-11-27.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
+> Historischer Stand; ursprüngliche Fassung: [ARC_CHALLENGE_2026-11-27.txt](https://github.com/ErvinoOmerovic/fts-confidence-study/blob/ed76c4f9e7d97fcc847ec60f0e31f127b5e38312/docs/archive/project-history/ARC_CHALLENGE_2026-11-27.txt). Spätere Entscheidungen ersetzen diesen historischen Stand nicht rückwirkend.
 
 Stand: 27. November 2026
 
